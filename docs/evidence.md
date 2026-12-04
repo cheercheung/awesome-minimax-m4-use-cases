@@ -1,0 +1,39 @@
+# MiniMax M4 sources and evaluations
+
+[Return to the use-case gallery](../README.md)
+
+Figures and links checked on **2026-12-04**. The release gallery attributes each case to its source and labels the two community examples as early-access runs. The catalog verifies published artifacts and links. Performance and workflow details come from the people who ran the work.
+
+## Release facts
+
+| Measure | Published value |
+| --- | --- |
+| Release notes entry | December 3, 2026 |
+| Total and active parameters | 2.74T total and 66B active per token |
+| Context window | 1 million tokens |
+| MiniMax API list price per million tokens | $0.80 input, $3.10 output and $0.05 cache read |
+| Weight status on December 4 | MiniMax says public weights will follow its safety evaluations |
+
+[Read the release notes](https://platform.minimax.io/docs/release-notes/models) · [Read the MiniMax announcement](https://www.minimax.io/blog/m4) · [Check current MiniMax pricing](https://platform.minimax.io/docs/pricing/overview) · [Check the publisher’s Hugging Face organization](https://huggingface.co/MiniMaxAI)
+
+The Code to Video examples concern workflows where M4 writes code for scenes, rendering or editing and the production tools render the finished video. [Read the official workflow examples](https://www.minimax.io/blog/m4)
+
+## Independent evaluations
+
+| Published evaluation | MiniMax M4 result | Scope |
+| --- | --- | --- |
+| [Vals Index](https://www.vals.ai/models/minimax_MiniMax-M4) | 61.65% ± 1.28 percentage points | Aggregate across the tests selected by Vals AI |
+| [Vals Vibe Code Bench v1.1.1](https://www.vals.ai/benchmarks/vibe-code-v1-1-1) | 76.43% | Vals’ OpenHands harness run |
+
+Each score reflects the evaluator’s tasks, settings and harness. Read the case gallery for individual examples and the benchmarks for scores under each evaluator’s setup.
+
+## Early usage
+
+OpenCode reported 3,427 completed sessions and 6.7 billion tokens on December 3. These are OpenCode usage figures from the first day shown on its model page. [Open the OpenCode usage snapshot](https://opencode.ai/data/minimax/minimax-m4)
+
+## Original artifacts and previews
+
+- The [official showcase](https://www.minimax.io/blog/m4) publishes the first-party examples. Each linked video opens its source file and every interactive case opens the original demo.
+- The community case pages link the author’s original posts. The early-access label preserves the conditions disclosed by the creator.
+- Animated previews use short excerpts from the linked videos. Browser-demo cards use screenshots of the original live sites. Media rights and original credits stay with the respective creators.
+- The 41.9-second Chinese-language film introduces [Awesome Code2Video](https://github.com/cheercheung/awesome-code2video), the companion project whose layout inspired this gallery.

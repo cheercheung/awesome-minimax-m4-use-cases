@@ -1,0 +1,16 @@
+name: Propose or correct a use case
+description: Share a MiniMax M4 example or correct a case already in the gallery.
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original source URL
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Case description and evidence
+      description: Include the creator, publication date, viewable artifact and evidence identifying MiniMax M4.
+    validations:
+      required: true

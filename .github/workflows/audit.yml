@@ -1,0 +1,16 @@
+name: Catalog audit
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check case sources, translations, navigation and assets
+        run: python3 scripts/audit.py
