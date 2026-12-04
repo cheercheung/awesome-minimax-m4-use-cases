@@ -36,4 +36,4 @@ OpenCode reported 3,427 completed sessions and 6.7 billion tokens on December 3.
 - The [official showcase](https://www.minimax.io/blog/m4) publishes the first-party examples. Each linked video opens its source file and every interactive case opens the original demo.
 - The community case pages link the author’s original posts. The early-access label preserves the conditions disclosed by the creator.
 - Animated previews use short excerpts from the linked videos. Browser-demo cards use screenshots of the original live sites. Media rights and original credits stay with the respective creators.
-- The 41.9-second Chinese-language film introduces [Awesome Code2Video](https://github.com/cheercheung/awesome-code2video), the companion project whose layout inspired this gallery.
+- The 19.3-second MiniMax M4 launch film comes from the public EvoLink model page. [Watch the launch film](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [Open MiniMax M4 on EvoLink](https://evolink.ai/minimax-m4)

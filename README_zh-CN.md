@@ -18,11 +18,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 
 **16** 条案例 · 官方演示 14 · 社区内测 2
 
-### 观看 Code2Video 项目宣传片
+### MiniMax M4 上线宣传片
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"><img src="assets/code2video-project-film.webp" alt="观看 Code2Video 项目宣传片" width="240"></a>
+<a href="https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4"><img src="assets/minimax-m4-launch-film.webp" alt="MiniMax M4 上线宣传片" width="480"></a>
 
-[观看 Code2Video 项目宣传片](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4) · 42 秒中文版，带你浏览相关案例库。
+[播放上线宣传片](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [在 EvoLink 查看 MiniMax M4](https://evolink.ai/minimax-m4)
 
 <a id="quick-start"></a>
 
@@ -38,7 +38,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 
 ## 更新
 
-- **2026-12-04** · 首版收录可追溯的演示、社区内测作品与相关项目宣传片。
+- **2026-12-04** · 首版收录可追溯的演示、社区内测作品和 EvoLink 上线宣传片。
 
 <a id="menu"></a>
 

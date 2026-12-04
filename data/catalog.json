@@ -23,17 +23,17 @@
   ],
   "official_release": "https://www.minimax.io/blog/m4",
   "cover": "assets/m4-cover.webp",
-  "project_film": {
-    "title": "Awesome Code2Video project film",
-    "project": "https://github.com/cheercheung/awesome-code2video",
-    "language": "zh-CN",
-    "cover": "assets/code2video-project-film.webp",
-    "sha256": "680346c09304daa758bc95352a7a1176278616117cc06554d003222f8d4ac598",
-    "duration": 41.9,
-    "bytes": 39052939,
-    "width": 1080,
-    "height": 1350,
-    "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"
+  "launch_film": {
+    "title": "MiniMax M4 launch film",
+    "publisher": "EvoLink AI",
+    "model_url": "https://evolink.ai/minimax-m4",
+    "url": "https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4",
+    "cover": "assets/minimax-m4-launch-film.webp",
+    "cover_sha256": "5e76116c3c5bdc9a9a7189252c650cf4772de72c334031a2146d24e685149596",
+    "duration": 19.306,
+    "width": 1280,
+    "height": 720,
+    "sha256": "e50d01b778a5796e5fe7287671b83ac827c8cbfd6ea9fdcbb270f61df0f39cfa"
   },
   "cases": [
     {

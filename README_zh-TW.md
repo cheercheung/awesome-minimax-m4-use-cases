@@ -18,11 +18,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 **16** 個案例 · 官方展示 14 · 社群早期測試 2
 
-### 觀看 Code2Video 專案宣傳片
+### MiniMax M4 上線宣傳片
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"><img src="assets/code2video-project-film.webp" alt="觀看 Code2Video 專案宣傳片" width="240"></a>
+<a href="https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4"><img src="assets/minimax-m4-launch-film.webp" alt="MiniMax M4 上線宣傳片" width="480"></a>
 
-[觀看 Code2Video 專案宣傳片](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4) · 42 秒中文版，帶你瀏覽相關案例庫。
+[播放上線宣傳片](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [在 EvoLink 查看 MiniMax M4](https://evolink.ai/minimax-m4)
 
 <a id="quick-start"></a>
 
@@ -38,7 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
-- **2026-12-04** · 首版收錄來源可追溯的展示、社群早期測試與相關專案宣傳片。
+- **2026-12-04** · 首版收錄來源可追溯的展示、社群早期測試與 EvoLink 上線宣傳片。
 
 <a id="menu"></a>
 

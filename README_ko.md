@@ -18,11 +18,11 @@
 
 **16** 개 사례 · 공식 데모 14 · 커뮤니티 사전 체험 2
 
-### Code2Video 프로젝트 소개 영상 보기
+### MiniMax M4 출시 영상
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"><img src="assets/code2video-project-film.webp" alt="Code2Video 프로젝트 소개 영상 보기" width="240"></a>
+<a href="https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4"><img src="assets/minimax-m4-launch-film.webp" alt="MiniMax M4 출시 영상" width="480"></a>
 
-[Code2Video 프로젝트 소개 영상 보기](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4) · 관련 갤러리를 소개하는 42초 중국어 영상입니다.
+[출시 영상 보기](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [EvoLink에서 MiniMax M4 보기](https://evolink.ai/minimax-m4)
 
 <a id="quick-start"></a>
 
@@ -38,7 +38,7 @@
 
 ## 업데이트
 
-- **2026-12-04** · 공식 데모, 사전 체험 사례와 관련 프로젝트 영상을 담은 첫 공개입니다.
+- **2026-12-04** · 공식 데모, 사전 체험 사례와 EvoLink 출시 영상을 담은 첫 공개입니다.
 
 <a id="menu"></a>
 

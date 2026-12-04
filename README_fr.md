@@ -18,11 +18,11 @@ Des cas d’usage de MiniMax M4 accompagnés de vidéos originales, de démos in
 
 **16** cas · Démo officielle 14 · Accès anticipé de la communauté 2
 
-### Regarder la vidéo du projet Code2Video
+### Vidéo de lancement de MiniMax M4
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"><img src="assets/code2video-project-film.webp" alt="Regarder la vidéo du projet Code2Video" width="240"></a>
+<a href="https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4"><img src="assets/minimax-m4-launch-film.webp" alt="Vidéo de lancement de MiniMax M4" width="480"></a>
 
-[Regarder la vidéo du projet Code2Video](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4) · Une visite de 42 secondes de la galerie associée, en chinois.
+[Regarder la vidéo de lancement](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [Ouvrir MiniMax M4 sur EvoLink](https://evolink.ai/minimax-m4)
 
 <a id="quick-start"></a>
 
@@ -38,7 +38,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 
 ## Actualités
 
-- **2026-12-04** · Première édition avec des démos, des essais en accès anticipé et la vidéo du projet associé.
+- **2026-12-04** · Première édition avec des démos, des essais en accès anticipé et la vidéo de lancement d’EvoLink.
 
 <a id="menu"></a>
 

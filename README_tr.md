@@ -18,11 +18,11 @@ Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşiml
 
 **16** örnek · Resmî demo 14 · Topluluk erken erişimi 2
 
-### Code2Video proje filmini izle
+### MiniMax M4 lansman filmi
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4"><img src="assets/code2video-project-film.webp" alt="Code2Video proje filmini izle" width="240"></a>
+<a href="https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4"><img src="assets/minimax-m4-launch-film.webp" alt="MiniMax M4 lansman filmi" width="480"></a>
 
-[Code2Video proje filmini izle](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-minimax-m4-use-cases/code2video-project-film-680346c09304daa7.mp4) · İlgili galerinin Çince, 42 saniyelik tanıtımı.
+[Lansman filmini izle](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [MiniMax M4’ü EvoLink’te aç](https://evolink.ai/minimax-m4)
 
 <a id="quick-start"></a>
 
@@ -38,7 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
-- **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve ilgili proje filmi yer alır.
+- **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve EvoLink lansman filmi yer alır.
 
 <a id="menu"></a>
 

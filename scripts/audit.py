@@ -54,7 +54,6 @@ class Gallery(HTMLParser):
         self.tables = []
         self.anchors = []
         self.images = []
-        self.refs = []
         self.table = None
         self.cell = None
         self.row = None
@@ -77,10 +76,8 @@ class Gallery(HTMLParser):
             self.cell={'ids':[],'images':[],'links':[]}
             self.row.append(self.cell)
         elif tag=='a':
-            if attributes.get('href'):
-                self.refs.append(attributes['href'])
-                if self.cell is not None:
-                    self.cell['links'].append(attributes['href'])
+            if self.cell is not None and attributes.get('href'):
+                self.cell['links'].append(attributes['href'])
             if self.cell is not None and attributes.get('id'):
                 self.cell['ids'].append(attributes['id'])
         elif tag=='img':
@@ -121,9 +118,16 @@ def check_inventory(data):
         require(path.is_file() and path.parent==ROOT/'assets' and path.stem==row['id'] and file_hash(path)==row['preview_sha256'],f'Preview content mismatch for {row["id"]}')
         sig=path.read_bytes()[:12]
         require(sig[:6] in (b'GIF87a',b'GIF89a') if row.get('source_video') else sig[:4]==b'RIFF' and sig[8:12]==b'WEBP',f'Unexpected preview format in {row["id"]}')
-    film=data['project_film']
-    require(film['project']==data['reference_repository'] and film['language']=='zh-CN','Companion film identity changed')
-    require(film['sha256'][:16] in film['url'] and film['url'].endswith('.mp4') and film['duration']>0,'Companion film release link mismatch')
+    film=data['launch_film']
+    require(film['publisher']=='EvoLink AI' and film['model_url']=='https://evolink.ai/minimax-m4',
+            'Unexpected MiniMax M4 film publisher or model page')
+    asset=urlsplit(film['url'])
+    require(asset.scheme=='https' and asset.netloc=='cdn.evolink.ai'
+            and asset.path.startswith('/model-cards/minimax-m4/') and asset.path.endswith('/minimax-m4-launch-720p.mp4'),
+            'Launch film must use the EvoLink MiniMax M4 video asset')
+    require(re.fullmatch(r'[a-f0-9]{64}',film['sha256']) and film['duration']>0,'Missing launch film source metadata')
+    poster=ROOT/film['cover']
+    require(poster.is_file() and file_hash(poster)==film['cover_sha256'],'Launch film poster content mismatch')
 
 
 def check_edition(data, locale, english):
@@ -136,16 +140,20 @@ def check_edition(data, locale, english):
     require(body.startswith('<div align="center">') and '## ' in body,f'{name}: missing front door')
     expected_anchors=nav[:4]+[anchor for category in categories for anchor in (category,*[f'case-{row["number"]}' for row in rows if row['category']==category])]+nav[-2:]
     require(parsed.anchors==expected_anchors,f'{name}: unexpected section or case anchor order')
-    require(f'**{len(rows)}**' in body.split('<a id="quick-start">',1)[0],f'{name}: wrong headline case count')
+    intro=body.split('<a id="quick-start">',1)[0]
+    require(f'**{len(rows)}**' in intro,f'{name}: wrong headline case count')
     all_badges=re.findall(r'\[!\[[^\]]+\]\(https://img\.shields\.io/badge/[^)]+\)\]\((README[^)]+)\)',body)
     require(all_badges==[edition(item) for item in data['locales']],f'{name}: missing language badges')
-    require(data['cover'] in parsed.images and data['project_film']['cover'] in parsed.images,f'{name}: cover or film poster missing')
-    require(data['project_film']['url'] in parsed.refs and data['project_film']['url'] in links(body),f'{name}: film links missing')
+    film=data['launch_film']
+    require(data['cover'] in parsed.images and film['cover'] in parsed.images,f'{name}: cover or film poster missing')
+    poster_link=f'<a href="{film["url"]}"><img src="{film["cover"]}" '
+    require(poster_link in intro and film['model_url'] in MARKDOWN_LINK.findall(intro)
+            and film['url'] in MARKDOWN_LINK.findall(intro),f'{name}: incorrect launch-film or EvoLink model link')
     require(data['reference_repository'] in links(body),f'{name}: reference project missing')
     require(len(parsed.tables)==len(categories),f'{name}: category table count differs')
     if locale!='en':
-        intro=r'<a id="introduction"></a>\s*## [^\n]+\s*([^\n]+)'
-        require(re.search(intro,body)[1]!=re.search(intro,english)[1],f'{name}: edition text repeats English')
+        intro_pattern=r'<a id="introduction"></a>\s*## [^\n]+\s*([^\n]+)'
+        require(re.search(intro_pattern,body)[1]!=re.search(intro_pattern,english)[1],f'{name}: edition text repeats English')
     counts=Counter(row['category'] for row in rows)
     for table,category in zip(parsed.tables,categories):
         require(all(len(row)==3 for row in table),f'{name}: {category} grid must have three cells per row')
@@ -194,7 +202,7 @@ def main():
         check_edition(data,locale,english)
     for path in SUPPORT_FILES:
         require((ROOT/path).is_file() and (ROOT/path).stat().st_size>35,f'Missing community or evidence file {path}')
-    for path in (data['cover'],data['project_film']['cover']):
+    for path in (data['cover'],data['launch_film']['cover']):
         require((ROOT/path).is_file() and (ROOT/path).read_bytes()[8:12]==b'WEBP',f'Invalid cover {path}')
     page_count,checked=check_links()
     print(f'PASS · {len(data["cases"])} cases · {len(data["locales"])} editions · {page_count} Markdown files · {checked} internal destinations')
