@@ -14,6 +14,7 @@ MARKDOWN_LINK = re.compile(r'\]\(([^\s)]+)\)')
 HTML_LINK = re.compile(r'\b(?:href|src)="([^"]+)"')
 ANCHOR = re.compile(r'\bid="([\w-]+)"')
 POST = re.compile(r'https://x\.com/([A-Za-z0-9_]+)/status/[0-9]{15,22}$')
+HN_ITEM = re.compile(r'https://news\.ycombinator\.com/item\?id=\d+$')
 SAFE_ID = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*$')
 PRIVATE_SOURCE = re.compile(r'/Users/|slack\.com/archives|slack-files\.com|X-Amz-Signature=', re.I)
 SUPPORT_FILES = (
@@ -95,6 +96,18 @@ class Gallery(HTMLParser):
             self.cell=None
 
 
+def check_creator_link(source, author_url, platform):
+    if platform=='HN':
+        parsed=urlsplit(author_url)
+        require(HN_ITEM.fullmatch(source) and parsed.scheme=='https'
+                and parsed.netloc=='news.ycombinator.com' and parsed.path=='/user'
+                and parsed.query.startswith('id='),f'Invalid Hacker News attribution for {source}')
+        return
+    post=POST.fullmatch(source)
+    require(platform=='X' and post and author_url.lower()==f'https://x.com/{post[1]}'.lower(),
+            f'Invalid creator attribution for {source}')
+
+
 def check_inventory(data):
     rows=data['cases']
     categories=data['categories']
@@ -105,19 +118,32 @@ def check_inventory(data):
     require(date.fromisoformat(data['checked_on']).isoformat()==data['checked_on'],'Invalid snapshot date')
     for row in rows:
         require(SAFE_ID.fullmatch(row['id']),f'Invalid case id in {row}')
-        require(bool(row['title'] and row['takeaway'] and row['notes'] and row['author']),f'Incomplete case {row["id"]}')
+        require(bool(row['title'] and row['takeaway'] and row['author']),f'Incomplete case {row["id"]}')
         require(date.fromisoformat(row['date'])<=date.fromisoformat(data['checked_on']),f'Unexpected date in {row["id"]}')
         require(all(urlsplit(row[x]).scheme=='https' for x in ('source_url','output_url','author_url')),f'Insecure URL in {row["id"]}')
-        if row['origin']=='early-access':
-            post=POST.fullmatch(row['source_url'])
-            require(post and row['author_url']==f'https://x.com/{post[1]}' and row['output_url']==row['source_url'],f'Invalid creator attribution in {row["id"]}')
-        else:
-            require(row['origin']=='official' and row['source_url']==data['official_release'] and row['author']=='MiniMax',f'Unexpected release attribution in {row["id"]}')
+        if row['origin']=='official':
+            require(row['source_url']==data['official_release'] and row['author']=='MiniMax',f'Unexpected release attribution in {row["id"]}')
             require(row['output_url']==row.get('source_video') or urlsplit(row['output_url']).hostname.endswith('.space.mcode.cn'),f'Media does not lead to official artifact in {row["id"]}')
+        else:
+            require(row['origin'] in ('early-access','community') and row['output_url']==row['source_url'],f'Unexpected case provenance in {row["id"]}')
+            check_creator_link(row['source_url'],row['author_url'],row.get('source_platform','X'))
+        related=row.get('related_sources',[])
+        evidence_urls={item['source_url'] for item in related}
+        require(len(evidence_urls)==len(related) and row['source_url'] not in evidence_urls,f'Duplicate evidence in {row["id"]}')
+        for item in related:
+            check_creator_link(item['source_url'],item['author_url'],item['platform'])
         path=ROOT/row['preview']
         require(path.is_file() and path.parent==ROOT/'assets' and path.stem==row['id'] and file_hash(path)==row['preview_sha256'],f'Preview content mismatch for {row["id"]}')
+        kind=row.get('preview_kind')
+        if kind=='source-card':
+            require(row.get('source_platform')=='HN' and not row.get('source_video'),f'Invalid editorial preview in {row["id"]}')
+        if kind in ('video-excerpt','source-image'):
+            require(urlsplit(row['source_thumbnail']).netloc=='pbs.twimg.com',f'Invalid source thumbnail in {row["id"]}')
+        if kind=='video-excerpt':
+            require(urlsplit(row['source_video']).netloc=='video.twimg.com',f'Invalid source video in {row["id"]}')
+        animated=kind=='video-excerpt' or (kind is None and bool(row.get('source_video')))
         sig=path.read_bytes()[:12]
-        require(sig[:6] in (b'GIF87a',b'GIF89a') if row.get('source_video') else sig[:4]==b'RIFF' and sig[8:12]==b'WEBP',f'Unexpected preview format in {row["id"]}')
+        require(sig[:6] in (b'GIF87a',b'GIF89a') if animated else sig[:4]==b'RIFF' and sig[8:12]==b'WEBP',f'Unexpected preview format in {row["id"]}')
     film=data['launch_film']
     require(film['publisher']=='EvoLink AI' and film['model_url']=='https://evolink.ai/minimax-m4',
             'Unexpected MiniMax M4 film publisher or model page')
@@ -170,8 +196,10 @@ def check_edition(data, locale, english):
             require({item['source_url'],item['output_url'],item['author_url'],prefix+item['preview'],f'{prefix}{name}#case-{item["number"]}'}<=links(case_body),f'{detail}: missing evidence link')
             require(ANCHOR.findall(case_body)==[f'case-{item["number"]}'] and f' · {item["date"]}' in case_body,f'{detail}: incorrect stable id or source date')
             require(re.search(r'(?m)^\*\*[^\n]+\*\*$',case_body),f'{detail}: missing takeaway')
+            evidence={source['source_url'] for source in item.get('related_sources',[])}
+            require(evidence<=links(case_body),f'{detail}: missing grouped evidence link')
             if locale=='en':
-                require(item['notes'] in case_body and item['takeaway'] in case_body,f'{detail}: source notes differ from catalog')
+                require(item.get('notes','') in case_body and item['takeaway'] in case_body,f'{detail}: source notes differ from catalog')
             else:
                 require(item['takeaway'] not in case_body and prefix+detail_path('en',item) in links(case_body),f'{detail}: localized summary or English notes link missing')
 

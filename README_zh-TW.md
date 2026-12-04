@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**16** 個案例 · 官方展示 14 · 社群早期測試 2
+**77** 個案例 · 官方展示 14 · 社群案例 63
 
 ### MiniMax M4 上線宣傳片
 
@@ -30,7 +30,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 瀏覽案例卡片。按預覽開啟案例說明，按標題前往原始來源。
 
-[程式碼生成影片](#code-to-video) · [軟體工程](#software-engineering) · [3D 建模](#3d-modeling) · [互動網站](#interactive-web) · [遊戲](#games)
+[程式碼生成影片](#code-to-video) · [軟體工程](#software-engineering) · [3D 建模](#3d-modeling) · [互動網站](#interactive-web) · [遊戲](#games) · [產品與科學視覺化](#product-visualization) · [工作任務與同題評測](#evaluations)
 
 [查看來源與獨立評測](docs/evidence.md)
 
@@ -39,6 +39,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 ## 更新
 
 - **2026-12-04** · 首版收錄來源可追溯的展示、社群早期測試與 EvoLink 上線宣傳片。
+- **2026-12-04** · 補錄來自 X 與 Hacker News 的 61 個社群案例。
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (3)
+- [程式碼生成影片](#code-to-video) (21)
 - [軟體工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [互動網站](#interactive-web) (3)
-- [遊戲](#games) (4)
+- [互動網站](#interactive-web) (16)
+- [遊戲](#games) (17)
+- [產品與科學視覺化](#product-visualization) (15)
+- [工作任務與同題評測](#evaluations) (2)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -65,6 +68,36 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/zh-TW/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="圖靈與密碼戰" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>圖靈與密碼戰</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/turing-and-the-code-war.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/zh-TW/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="MiniMax M4 品牌影片" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>MiniMax M4 品牌影片</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/minimax-brand-film.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/zh-TW/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="二十四節氣" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>二十四節氣</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/24-solar-terms.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/zh-TW/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="把開源倉庫做成產品宣傳片" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>把開源倉庫做成產品宣傳片</b></a><br><sub>社群作品 · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/zh-TW/open-source-repo-promo.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/zh-TW/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="網際網路一秒鐘資料短片" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>網際網路一秒鐘資料短片</b></a><br><sub>社群作品 · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/zh-TW/one-second-of-internet-data.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/zh-TW/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="海獺與燈塔動畫短片" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>海獺與燈塔動畫短片</b></a><br><sub>社群作品 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/zh-TW/sea-otter-lighthouse-film.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/zh-TW/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="用視覺短文講光的歷史" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>用視覺短文講光的歷史</b></a><br><sub>社群作品 · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/zh-TW/history-of-light-visual-essay.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/zh-TW/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="B300 製造過程講解" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>B300 製造過程講解</b></a><br><sub>社群作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-TW/b300-manufacturing-explainer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/zh-TW/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="七個 Antigravity 外掛介紹" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>七個 Antigravity 外掛介紹</b></a><br><sub>社群作品 · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/zh-TW/antigravity-plugin-motion-graphics.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/zh-TW/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="畫素城市從黃昏到夜晚" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>畫素城市從黃昏到夜晚</b></a><br><sub>社群作品 · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/zh-TW/pixel-city-dusk-to-night.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/zh-TW/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="文字組成的悟空動畫" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>文字組成的悟空動畫</b></a><br><sub>社群作品 · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/zh-TW/wukong-text-animation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/zh-TW/code-music-video.md"><img src="assets/code-music-video.gif" alt="程式碼音樂影片" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>程式碼音樂影片</b></a><br><sub>社群作品 · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/zh-TW/code-music-video.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/zh-TW/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="短片的分鏡、剪輯與混音" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>短片的分鏡、剪輯與混音</b></a><br><sub>社群作品 · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/zh-TW/film-edit-and-mix.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/zh-TW/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="鯨魚躍出水面" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>鯨魚躍出水面</b></a><br><sub>社群作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-TW/whale-breach-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/zh-TW/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="火箭發射" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>火箭發射</b></a><br><sub>社群作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-TW/rocket-launch-animation.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/zh-TW/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="草原斑馬奔跑" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>草原斑馬奔跑</b></a><br><sub>社群作品 · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/zh-TW/zebra-motion-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/zh-TW/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="體素版搶餃子動畫" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>體素版搶餃子動畫</b></a><br><sub>社群作品 · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/zh-TW/voxel-dumpling-scene.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/zh-TW/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="小黃人追香蕉" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>小黃人追香蕉</b></a><br><sub>社群作品 · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/zh-TW/minion-banana-animation.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/zh-TW/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="中式莊園建造動畫" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>中式莊園建造動畫</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/voxel-manor-construction.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/zh-TW/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="秦始皇騎喜羊羊搖搖車" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>秦始皇騎喜羊羊搖搖車</b></a><br><sub>社群作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-TW/emperor-coin-ride-animation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/zh-TW/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="雙鵜鶘穿越藝術史" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>雙鵜鶘穿越藝術史</b></a><br><sub>社群作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-TW/pelicans-through-art-history.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/zh-TW/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="用程式碼繪製的城市" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>用程式碼繪製的城市</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/city-drawn-in-code.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/zh-TW/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="可步行的 3D 校園" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>可步行的 3D 校園</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/walkable-3d-campus.md">查看案例詳情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/zh-TW/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="《小王子》立體書" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>《小王子》立體書</b></a><br><sub>社群作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-TW/little-prince-pop-up-book.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/zh-TW/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="互動視覺小說" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>互動視覺小說</b></a><br><sub>社群作品 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/zh-TW/interactive-visual-novel.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/zh-TW/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="可步行的線上畫展" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>可步行的線上畫展</b></a><br><sub>社群作品 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/zh-TW/walkable-art-gallery.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/zh-TW/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="巴黎晝夜沙盤" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>巴黎晝夜沙盤</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/paris-day-and-night.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/zh-TW/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="泰姬陵的八種光線" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>泰姬陵的八種光線</b></a><br><sub>社群作品 · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/zh-TW/taj-mahal-lighting.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/zh-TW/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="冬日滑冰公園" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>冬日滑冰公園</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/winter-skating-park.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/zh-TW/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="夜間雪鎮漫遊" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>夜間雪鎮漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/zh-TW/walkable-snow-town.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/zh-TW/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="日本安土城與城下町" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>日本安土城與城下町</b></a><br><sub>社群作品 · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/zh-TW/azuchi-castle.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/zh-TW/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="參考圖轉黏土小屋" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>參考圖轉黏土小屋</b></a><br><sub>社群作品 · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/zh-TW/clay-cottage-from-image.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/zh-TW/floating-island.md"><img src="assets/floating-island.gif" alt="懸浮島" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>懸浮島</b></a><br><sub>社群作品 · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/zh-TW/floating-island.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/zh-TW/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="電影主題互動網站" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>電影主題互動網站</b></a><br><sub>社群作品 · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/zh-TW/film-inspired-website.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/zh-TW/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="敦煌壁畫互動打光" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>敦煌壁畫互動打光</b></a><br><sub>社群作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-TW/dunhuang-mural-lighting.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/zh-TW/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="網頁萬花筒" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>網頁萬花筒</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/browser-kaleidoscope.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/zh-TW/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="單一 HTML 的 Three.js 直線賽車" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>單一 HTML 的 Three.js 直線賽車</b></a><br><sub>社群早期測試 · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/zh-TW/threejs-drag-racer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/zh-TW/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="貓咪駕駛雙翼飛機" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>貓咪駕駛雙翼飛機</b></a><br><sub>社群作品 · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/zh-TW/cat-biplane.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/zh-TW/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="企鵝雪山滑行" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>企鵝雪山滑行</b></a><br><sub>社群作品 · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/zh-TW/penguin-snow-run.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/zh-TW/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="落日海面飛行" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>落日海面飛行</b></a><br><sub>社群作品 · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/zh-TW/sunset-jet-flight.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/zh-TW/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="畫素沙灘排球" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>畫素沙灘排球</b></a><br><sub>社群作品 · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/zh-TW/pixel-beach-volleyball.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/zh-TW/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="程式化賽車" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>程式化賽車</b></a><br><sub>社群作品 · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/zh-TW/procedural-racing.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/zh-TW/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="發條沙盤塔防" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>發條沙盤塔防</b></a><br><sub>社群作品 · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/zh-TW/clockwork-tower-defense.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/zh-TW/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="沙丘漫遊與登船" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>沙丘漫遊與登船</b></a><br><sub>社群作品 · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/zh-TW/dune-walk-and-flight.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/zh-TW/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="星月夜騎行" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>星月夜騎行</b></a><br><sub>社群作品 · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/zh-TW/starry-night-cycling.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/zh-TW/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="星月夜巫師冒險" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>星月夜巫師冒險</b></a><br><sub>社群作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-TW/starry-night-wizard.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/zh-TW/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="類 Terraria 遊戲" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>類 Terraria 遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/zh-TW/side-view-sandbox.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/zh-TW/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="屋頂丘位元" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>屋頂丘位元</b></a><br><sub>社群作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-TW/rooftop-cupid.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/zh-TW/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="雪球與雪人" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>雪球與雪人</b></a><br><sub>社群作品 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/zh-TW/snowballs-and-snowmen.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/zh-TW/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Run</b></a><br><sub>社群作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-TW/rooster-run.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## 產品與科學視覺化
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/zh-TW/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="拆解 Cybertruck" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>拆解 Cybertruck</b></a><br><sub>社群作品 · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/zh-TW/cybertruck-exploded-view.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/zh-TW/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="DDR5 記憶體工作原理" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>DDR5 記憶體工作原理</b></a><br><sub>社群作品 · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/zh-TW/ddr5-memory-explainer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/zh-TW/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="可操作的磁帶錄音機" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>可操作的磁帶錄音機</b></a><br><sub>社群作品 · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/zh-TW/interactive-cassette-recorder.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/zh-TW/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="威士忌杯即時光照" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>威士忌杯即時光照</b></a><br><sub>社群作品 · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/zh-TW/whisky-glass-lighting.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/zh-TW/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="帶氣泡的冰可樂" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>帶氣泡的冰可樂</b></a><br><sub>社群作品 · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/zh-TW/iced-cola-shader.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/zh-TW/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="蒸汽機車" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>蒸汽機車</b></a><br><sub>社群作品 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/zh-TW/interactive-steam-locomotive.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/zh-TW/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="歷史帆船" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>歷史帆船</b></a><br><sub>社群作品 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/zh-TW/historic-sailing-ship.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/zh-TW/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="槓桿式咖啡機" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>槓桿式咖啡機</b></a><br><sub>社群作品 · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/zh-TW/lever-espresso-machine.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/zh-TW/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="黑色 Xbox 手柄" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>黑色 Xbox 手柄</b></a><br><sub>社群作品 · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/zh-TW/xbox-controller-svg.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/zh-TW/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="機械與載具建模" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>機械與載具建模</b></a><br><sub>社群作品 · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/zh-TW/machines-and-vehicles.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/zh-TW/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="黃銅太陽系模擬" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>黃銅太陽系模擬</b></a><br><sub>社群作品 · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/zh-TW/brass-solar-system.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/zh-TW/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="黑洞模擬" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>黑洞模擬</b></a><br><sub>社群作品 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/zh-TW/black-hole-visualization.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/zh-TW/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="黃昏燈塔島" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>黃昏燈塔島</b></a><br><sub>社群作品 · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/zh-TW/dusk-lighthouse-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/zh-TW/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="雪景球" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>雪景球</b></a><br><sub>社群作品 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/zh-TW/snow-globe-studies.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/zh-TW/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="三檢視轉毛球模型" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>三檢視轉毛球模型</b></a><br><sub>社群作品 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/zh-TW/turnaround-to-furball.md">查看案例詳情</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## 工作任務與同題評測
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/zh-TW/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="鵜鶘騎車 SVG" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>鵜鶘騎車 SVG</b></a><br><sub>社群作品 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/zh-TW/pelican-svg-evaluation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/zh-TW/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="資料分析問答" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>資料分析問答</b></a><br><sub>社群作品 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/zh-TW/data-analysis-evaluation.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

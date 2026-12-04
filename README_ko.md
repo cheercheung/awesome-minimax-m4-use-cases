@@ -16,7 +16,7 @@
 
 개발자와 크리에이티브 코더를 위한 MiniMax M4 활용 사례 모음입니다. 원본 영상, 인터랙티브 데모와 제작자 기록을 볼 수 있습니다.
 
-**16** 개 사례 · 공식 데모 14 · 커뮤니티 사전 체험 2
+**77** 개 사례 · 공식 데모 14 · 커뮤니티 사례 63
 
 ### MiniMax M4 출시 영상
 
@@ -30,7 +30,7 @@
 
 카드를 둘러보세요. 미리보기를 누르면 사례 설명이, 제목을 누르면 원본 출처가 열립니다.
 
-[코드로 영상 제작](#code-to-video) · [소프트웨어 엔지니어링](#software-engineering) · [3D 모델링](#3d-modeling) · [인터랙티브 웹사이트](#interactive-web) · [게임](#games)
+[코드로 영상 제작](#code-to-video) · [소프트웨어 엔지니어링](#software-engineering) · [3D 모델링](#3d-modeling) · [인터랙티브 웹사이트](#interactive-web) · [게임](#games) · [제품과 과학의 시각화](#product-visualization) · [워크플로와 평가](#evaluations)
 
 [출처와 독립 평가 보기](docs/evidence.md)
 
@@ -39,6 +39,7 @@
 ## 업데이트
 
 - **2026-12-04** · 공식 데모, 사전 체험 사례와 EvoLink 출시 영상을 담은 첫 공개입니다.
+- **2026-12-04** · X와 Hacker News 출처가 있는 커뮤니티 사례 61개를 추가했습니다.
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@
 - [빠른 시작](#quick-start)
 - [업데이트](#news)
 - [목차](#menu)
-- [코드로 영상 제작](#code-to-video) (3)
+- [코드로 영상 제작](#code-to-video) (21)
 - [소프트웨어 엔지니어링](#software-engineering) (2)
 - [3D 모델링](#3d-modeling) (4)
-- [인터랙티브 웹사이트](#interactive-web) (3)
-- [게임](#games) (4)
+- [인터랙티브 웹사이트](#interactive-web) (16)
+- [게임](#games) (17)
+- [제품과 과학의 시각화](#product-visualization) (15)
+- [워크플로와 평가](#evaluations) (2)
 - [관련 저장소](#related-repositories)
 - [감사의 말](#acknowledge)
 
@@ -65,6 +68,36 @@
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/ko/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="튜링과 암호 전쟁" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>튜링과 암호 전쟁</b></a><br><sub>공식 데모 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ko/turing-and-the-code-war.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/ko/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="MiniMax M4 브랜드 필름" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>MiniMax M4 브랜드 필름</b></a><br><sub>공식 데모 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ko/minimax-brand-film.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/ko/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="24절기" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>24절기</b></a><br><sub>공식 데모 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ko/24-solar-terms.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/ko/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="오픈소스 리포시토에서 영화를 시작합니다." width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>오픈소스 리포시토에서 영화를 시작합니다.</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/ko/open-source-repo-promo.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/ko/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="1초 인터넷 데이터" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>1초 인터넷 데이터</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/ko/one-second-of-internet-data.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/ko/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="Sea Otter and Lighthouse 영화" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>Sea Otter and Lighthouse 영화</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ko/sea-otter-lighthouse-film.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/ko/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="빛의 시각적 역사" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>빛의 시각적 역사</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/ko/history-of-light-visual-essay.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/ko/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="B300 제조 공정 해설" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>B300 제조 공정 해설</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ko/b300-manufacturing-explainer.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/ko/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="7개의 안티그라비티 플러그인을 위한 모션 그래픽" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>7개의 안티그라비티 플러그인을 위한 모션 그래픽</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/ko/antigravity-plugin-motion-graphics.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/ko/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="픽셀 시티 - Dusk to Night" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>픽셀 시티 - Dusk to Night</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/ko/pixel-city-dusk-to-night.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/ko/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="WUKONG 텍스트" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>WUKONG 텍스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/ko/wukong-text-animation.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/ko/code-music-video.md"><img src="assets/code-music-video.gif" alt="코드-Made 음악 비디오" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>코드-Made 음악 비디오</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/ko/code-music-video.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/ko/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="스토리보딩, 편집 및 혼합" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>스토리보딩, 편집 및 혼합</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/ko/film-edit-and-mix.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/ko/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="Whale Breach 비교" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>Whale Breach 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/whale-breach-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/ko/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="Rocket Launch 애니메이션 비교" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>Rocket Launch 애니메이션 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/rocket-launch-animation.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/ko/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="Zebra 모션 비교" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>Zebra 모션 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/ko/zebra-motion-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/ko/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="Voxel Dumpling 장면" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>Voxel Dumpling 장면</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/ko/voxel-dumpling-scene.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/ko/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="미니온과 바나나 애니메이션" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>미니온과 바나나 애니메이션</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/ko/minion-banana-animation.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/ko/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor 건설" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor 건설</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/voxel-manor-construction.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/ko/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="황제가 동전으로 운전하는 여행" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>황제가 동전으로 운전하는 여행</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ko/emperor-coin-ride-animation.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/ko/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="두 개의 펠리칸은 예술 역사를 통해" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>두 개의 펠리칸은 예술 역사를 통해</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ko/pelicans-through-art-history.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/ko/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="코드로 그린 도시" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>코드로 그린 도시</b></a><br><sub>공식 데모 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ko/city-drawn-in-code.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/ko/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="걸어 다닐 수 있는 3D 캠퍼스" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>걸어 다닐 수 있는 3D 캠퍼스</b></a><br><sub>공식 데모 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ko/walkable-3d-campus.md">사례 상세 보기</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/ko/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="작은 왕자 팝업 책" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>작은 왕자 팝업 책</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ko/little-prince-pop-up-book.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/ko/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="인터랙티브 시각 소설" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>인터랙티브 시각 소설</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/ko/interactive-visual-novel.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/ko/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="Walkable 아트 갤러리" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>Walkable 아트 갤러리</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ko/walkable-art-gallery.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/ko/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="파리 낮과 밤에" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>파리 낮과 밤에</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ko/paris-day-and-night.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/ko/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="Taj Mahal을위한 8 개의 조명 조건" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>Taj Mahal을위한 8 개의 조명 조건</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/ko/taj-mahal-lighting.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/ko/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="겨울 스케이트 파크" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>겨울 스케이트 파크</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ko/winter-skating-park.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/ko/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="산책할 수 있는 스노우 도시" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>산책할 수 있는 스노우 도시</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ko/walkable-snow-town.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/ko/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="Azuchi 성과 성 도시" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>Azuchi 성과 성 도시</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/ko/azuchi-castle.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/ko/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="Clay Cottage에서 참조 이미지" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>Clay Cottage에서 참조 이미지</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/ko/clay-cottage-from-image.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/ko/floating-island.md"><img src="assets/floating-island.gif" alt="날아다니는 섬" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>날아다니는 섬</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/ko/floating-island.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/ko/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="영화 영감 인터랙티브 웹사이트" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>영화 영감 인터랙티브 웹사이트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/ko/film-inspired-website.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/ko/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="Dunhuang Murals에 대한 인터랙티브 조명" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>Dunhuang Murals에 대한 인터랙티브 조명</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ko/dunhuang-mural-lighting.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/ko/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="브라우저 카일리도스코프" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>브라우저 카일리도스코프</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/browser-kaleidoscope.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/ko/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="단일 HTML Three.js 드래그 레이스" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>단일 HTML Three.js 드래그 레이스</b></a><br><sub>커뮤니티 사전 체험 · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/ko/threejs-drag-racer.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/ko/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="복엽기를 모는 고양이" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>복엽기를 모는 고양이</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/ko/cat-biplane.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/ko/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="피곤 스노우 런" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>피곤 스노우 런</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/ko/penguin-snow-run.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/ko/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="Sunset Jet 항공편" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>Sunset Jet 항공편</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/ko/sunset-jet-flight.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/ko/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="픽셀 비치 볼리볼" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>픽셀 비치 볼리볼</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/ko/pixel-beach-volleyball.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/ko/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="경주 경주 게임" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>경주 경주 게임</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/ko/procedural-racing.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/ko/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="태엽 장난감 타워 디펜스" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>태엽 장난감 타워 디펜스</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/ko/clockwork-tower-defense.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/ko/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="Dune 걷기와 비행" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>Dune 걷기와 비행</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/ko/dune-walk-and-flight.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/ko/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="스타리 나이트 자전거" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>스타리 나이트 자전거</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/ko/starry-night-cycling.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/ko/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="스타리 밤 마법사" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>스타리 밤 마법사</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ko/starry-night-wizard.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/ko/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="측면 보기 Sandbox 프로토 타입" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>측면 보기 Sandbox 프로토 타입</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/ko/side-view-sandbox.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/ko/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="Rooftop 쿠피드" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>Rooftop 쿠피드</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ko/rooftop-cupid.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/ko/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="눈덩이와 눈사람" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>눈덩이와 눈사람</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/ko/snowballs-and-snowmen.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/ko/rooster-run.md"><img src="assets/rooster-run.gif" alt="루스테르 런" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>루스테르 런</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/rooster-run.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## 제품과 과학의 시각화
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/ko/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="사이버 트럭 폭발 전망" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>사이버 트럭 폭발 전망</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/ko/cybertruck-exploded-view.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/ko/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="DDR5 메모리가 작동하는 방법" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>DDR5 메모리가 작동하는 방법</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/ko/ddr5-memory-explainer.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/ko/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="인터랙티브 카세트 레코더" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>인터랙티브 카세트 레코더</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/ko/interactive-cassette-recorder.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/ko/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="위스키 유리에 대한 실시간 조명" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>위스키 유리에 대한 실시간 조명</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/ko/whisky-glass-lighting.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/ko/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="아이스크림 콜라 샤더" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>아이스크림 콜라 샤더</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/ko/iced-cola-shader.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/ko/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="인터랙티브 스테임 로코모티브" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>인터랙티브 스테임 로코모티브</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ko/interactive-steam-locomotive.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/ko/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="역사적인 항해선" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>역사적인 항해선</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ko/historic-sailing-ship.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/ko/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="에스프레소 기계" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>에스프레소 기계</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/ko/lever-espresso-machine.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/ko/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="Xbox 컨트롤러 SVG" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>Xbox 컨트롤러 SVG</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/ko/xbox-controller-svg.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/ko/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="기계 및 차량" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>기계 및 차량</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/ko/machines-and-vehicles.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/ko/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="브라스 태양계" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>브라스 태양계</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/ko/brass-solar-system.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/ko/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="블랙홀 시각화" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>블랙홀 시각화</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ko/black-hole-visualization.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/ko/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="Dusk Lighthouse 비교" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>Dusk Lighthouse 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/ko/dusk-lighthouse-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/ko/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="스노우 글로브 연구" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>스노우 글로브 연구</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/ko/snow-globe-studies.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/ko/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="세 방향 참고 이미지로 만든 털뭉치" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>세 방향 참고 이미지로 만든 털뭉치</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/ko/turnaround-to-furball.md">사례 상세 보기</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## 워크플로와 평가
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/ko/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG 평가" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/ko/pelican-svg-evaluation.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/ko/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="데이터 분석 질의응답" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>데이터 분석 질의응답</b></a><br><sub>커뮤니티 사례 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/ko/data-analysis-evaluation.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

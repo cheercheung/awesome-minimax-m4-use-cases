@@ -2,7 +2,7 @@
 
 [Return to the use-case gallery](../README.md)
 
-Figures and links checked on **2026-12-04**. The release gallery attributes each case to its source and labels the two community examples as early-access runs. The catalog verifies published artifacts and links. Performance and workflow details come from the people who ran the work.
+Figures and links checked on **2026-12-04**. The gallery attributes each case to its source and identifies the two early-access runs from the first release. The catalog verifies published artifacts and links. Performance and workflow details come from the people who ran the work.
 
 ## Release facts
 
@@ -34,6 +34,6 @@ OpenCode reported 3,427 completed sessions and 6.7 billion tokens on December 3.
 ## Original artifacts and previews
 
 - The [official showcase](https://www.minimax.io/blog/m4) publishes the first-party examples. Each linked video opens its source file and every interactive case opens the original demo.
-- The community case pages link the author’s original posts. The early-access label preserves the conditions disclosed by the creator.
-- Animated previews use short excerpts from the linked videos. Browser-demo cards use screenshots of the original live sites. Media rights and original credits stay with the respective creators.
+- The community case pages link the original X posts or Hacker News comments. The December 4 community collection covers 62 source-backed tasks from 327 public X posts and six Hacker News discussion trees. It adds 61 cases, and the Earth-to-Statue of Liberty case maps to the existing gallery entry. Related sources stay together on the case page.
+- Animated previews use short excerpts from the linked videos. Browser-demo cards use screenshots of the original live sites. The text-only analytics evaluation has an editorial label and links to the author’s report. Media rights and original credits stay with the respective creators.
 - The 19.3-second MiniMax M4 launch film comes from the public EvoLink model page. [Watch the launch film](https://cdn.evolink.ai/model-cards/minimax-m4/launch-e50d01b7/minimax-m4-launch-720p.mp4) · [Open MiniMax M4 on EvoLink](https://evolink.ai/minimax-m4)

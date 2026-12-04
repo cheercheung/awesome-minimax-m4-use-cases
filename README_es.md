@@ -16,7 +16,7 @@
 
 Casos de uso de MiniMax M4 con vídeos originales, demos interactivas y notas para quienes desarrollan software o crean con código.
 
-**16** casos · Demo oficial 14 · Acceso anticipado de la comunidad 2
+**77** casos · Demo oficial 14 · Casos de la comunidad 63
 
 ### Vídeo de lanzamiento de MiniMax M4
 
@@ -30,7 +30,7 @@ Casos de uso de MiniMax M4 con vídeos originales, demos interactivas y notas pa
 
 Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título para ir a la fuente.
 
-[Vídeo con código](#code-to-video) · [Ingeniería de software](#software-engineering) · [Modelado 3D](#3d-modeling) · [Sitios web interactivos](#interactive-web) · [Juegos](#games)
+[Vídeo con código](#code-to-video) · [Ingeniería de software](#software-engineering) · [Modelado 3D](#3d-modeling) · [Sitios web interactivos](#interactive-web) · [Juegos](#games) · [Visualización de productos y ciencia](#product-visualization) · [Flujos de trabajo y evaluaciones](#evaluations)
 
 [Consultar las fuentes y evaluaciones independientes](docs/evidence.md)
 
@@ -39,6 +39,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 ## Novedades
 
 - **2026-12-04** · Primera edición con demos, pruebas de acceso anticipado y el vídeo de lanzamiento de EvoLink.
+- **2026-12-04** · Se añadieron 61 casos de la comunidad con fuentes en X y Hacker News.
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 - [Inicio rápido](#quick-start)
 - [Novedades](#news)
 - [Índice](#menu)
-- [Vídeo con código](#code-to-video) (3)
+- [Vídeo con código](#code-to-video) (21)
 - [Ingeniería de software](#software-engineering) (2)
 - [Modelado 3D](#3d-modeling) (4)
-- [Sitios web interactivos](#interactive-web) (3)
-- [Juegos](#games) (4)
+- [Sitios web interactivos](#interactive-web) (16)
+- [Juegos](#games) (17)
+- [Visualización de productos y ciencia](#product-visualization) (15)
+- [Flujos de trabajo y evaluaciones](#evaluations) (2)
 - [Repositorios relacionados](#related-repositories)
 - [Agradecimientos](#acknowledge)
 
@@ -65,6 +68,36 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/es/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="Turing y la guerra de los códigos" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Turing y la guerra de los códigos</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/es/turing-and-the-code-war.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/es/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="Vídeo de marca de MiniMax M4" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Vídeo de marca de MiniMax M4</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/es/minimax-brand-film.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/es/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="Los 24 períodos solares" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Los 24 períodos solares</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/es/24-solar-terms.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/es/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="El lanzamiento de la película desde un repositorio de código abierto" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>El lanzamiento de la película desde un repositorio de código abierto</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/es/open-source-repo-promo.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/es/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="Un segundo de datos de Internet" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>Un segundo de datos de Internet</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/es/one-second-of-internet-data.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/es/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="Sea Otter y la película Lighthouse" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>Sea Otter y la película Lighthouse</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/es/sea-otter-lighthouse-film.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/es/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="Una historia visual de la luz" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>Una historia visual de la luz</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/es/history-of-light-visual-essay.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/es/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="Cómo se fabrica el B300" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>Cómo se fabrica el B300</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/es/b300-manufacturing-explainer.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/es/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="Graficos de movimiento para siete plugins de antigravidad" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>Graficos de movimiento para siete plugins de antigravidad</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/es/antigravity-plugin-motion-graphics.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/es/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="Pixel City desde Dusk a la noche" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>Pixel City desde Dusk a la noche</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/es/pixel-city-dusk-to-night.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/es/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="Wukong en el texto" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>Wukong en el texto</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/es/wukong-text-animation.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/es/code-music-video.md"><img src="assets/code-music-video.gif" alt="Video de música codificada" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>Video de música codificada</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/es/code-music-video.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/es/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="Storyboarding, Editar y Mezclar" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>Storyboarding, Editar y Mezclar</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/es/film-edit-and-mix.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/es/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="La comparación de la brecha de la balea" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>La comparación de la brecha de la balea</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/whale-breach-comparison.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/es/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="Animación Rocket Launch Comparativa" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>Animación Rocket Launch Comparativa</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/rocket-launch-animation.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/es/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="Comparativa de movimiento Zebra" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>Comparativa de movimiento Zebra</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/es/zebra-motion-comparison.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/es/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="Escena de Voxel Dumpling" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>Escena de Voxel Dumpling</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/es/voxel-dumpling-scene.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/es/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="Minion y Banana Animación" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>Minion y Banana Animación</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/es/minion-banana-animation.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/es/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Construcción de Voxel Manor" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Construcción de Voxel Manor</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/es/voxel-manor-construction.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/es/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Emperador en una rúa operada por monedas" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Emperador en una rúa operada por monedas</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/es/emperor-coin-ride-animation.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/es/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Dos Pelicans a través de la historia del arte" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Dos Pelicans a través de la historia del arte</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/es/pelicans-through-art-history.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/es/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="Una ciudad dibujada con código" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Una ciudad dibujada con código</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/es/city-drawn-in-code.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/es/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="Campus 3D explorable" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Campus 3D explorable</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/es/walkable-3d-campus.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/es/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="El Pequeño Príncipe Pop-Up" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>El Pequeño Príncipe Pop-Up</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/es/little-prince-pop-up-book.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/es/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="La novela visual interactiva" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>La novela visual interactiva</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/es/interactive-visual-novel.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/es/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="Galería de Arte Walkable" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>Galería de Arte Walkable</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/es/walkable-art-gallery.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/es/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="París por día y noche" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>París por día y noche</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/es/paris-day-and-night.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/es/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="Ocho condiciones de iluminación para el Taj Mahal" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>Ocho condiciones de iluminación para el Taj Mahal</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/es/taj-mahal-lighting.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/es/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="El parque de escándalos de invierno" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>El parque de escándalos de invierno</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/es/winter-skating-park.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/es/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="La ciudad de nieve caminable" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>La ciudad de nieve caminable</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/es/walkable-snow-town.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/es/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="Castillo de Azuchi y Ciudad del Castillo" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>Castillo de Azuchi y Ciudad del Castillo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/es/azuchi-castle.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/es/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="Clay Cottage desde una imagen de referencia" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>Clay Cottage desde una imagen de referencia</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/es/clay-cottage-from-image.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/es/floating-island.md"><img src="assets/floating-island.gif" alt="Islas flotantes" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>Islas flotantes</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/es/floating-island.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/es/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="Sitio web interactivo inspirado en películas" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>Sitio web interactivo inspirado en películas</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/es/film-inspired-website.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/es/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="Iluminación interactiva para las murallas de Dunhuang" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>Iluminación interactiva para las murallas de Dunhuang</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/es/dunhuang-mural-lighting.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/es/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="El navegador Kaleidoscope" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>El navegador Kaleidoscope</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/es/browser-kaleidoscope.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/es/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="Carreras de aceleración en un HTML" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>Carreras de aceleración en un HTML</b></a><br><sub>Acceso anticipado de la comunidad · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/es/threejs-drag-racer.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/es/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="Un gato en un biplano" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>Un gato en un biplano</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/es/cat-biplane.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/es/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="Pinguín de nieve" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>Pinguín de nieve</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/es/penguin-snow-run.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/es/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="El vuelo de Sunset Jet" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>El vuelo de Sunset Jet</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/es/sunset-jet-flight.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/es/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="El Pixel Beach Volleyball" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>El Pixel Beach Volleyball</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/es/pixel-beach-volleyball.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/es/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="Juego de carreras procedural" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>Juego de carreras procedural</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/es/procedural-racing.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/es/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="Defensa de torres mecánica" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>Defensa de torres mecánica</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/es/clockwork-tower-defense.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/es/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="Dune Walk y vuelo" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>Dune Walk y vuelo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/es/dune-walk-and-flight.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/es/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="Ciclismo de noche Starry" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>Ciclismo de noche Starry</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/es/starry-night-cycling.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/es/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="El mago de la noche Starry Night" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>El mago de la noche Starry Night</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/es/starry-night-wizard.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/es/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="Vista lateral del prototipo Sandbox" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>Vista lateral del prototipo Sandbox</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/es/side-view-sandbox.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/es/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="Rooftop Cupid" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>Rooftop Cupid</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/es/rooftop-cupid.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/es/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Bolas y muñecos de nieve" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Bolas y muñecos de nieve</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/es/snowballs-and-snowmen.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/es/rooster-run.md"><img src="assets/rooster-run.gif" alt="El Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>El Rooster Run</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/rooster-run.md">Ver el caso</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## Visualización de productos y ciencia
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/es/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="Cybertruck explotado vista" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>Cybertruck explotado vista</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/es/cybertruck-exploded-view.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/es/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="Cómo funciona la memoria DDR5" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>Cómo funciona la memoria DDR5</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/es/ddr5-memory-explainer.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/es/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="Recuerdo de Cassette Interactivo" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>Recuerdo de Cassette Interactivo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/es/interactive-cassette-recorder.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/es/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="Iluminación en tiempo real para un vidrio de whisky" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>Iluminación en tiempo real para un vidrio de whisky</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/es/whisky-glass-lighting.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/es/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="El Iced Cola Shader" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>El Iced Cola Shader</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/es/iced-cola-shader.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/es/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="Interactividad de Steam Locomotive" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>Interactividad de Steam Locomotive</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/es/interactive-steam-locomotive.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/es/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="Histórico barco de navegación" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>Histórico barco de navegación</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/es/historic-sailing-ship.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/es/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="Máquina Espresso" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>Máquina Espresso</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/es/lever-espresso-machine.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/es/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="Xbox Controller en SVG" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>Xbox Controller en SVG</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/es/xbox-controller-svg.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/es/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="Máquinas y vehículos" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>Máquinas y vehículos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/es/machines-and-vehicles.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/es/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="Sistema Solar Brass" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>Sistema Solar Brass</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/es/brass-solar-system.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/es/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="Visualización del agujero negro" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>Visualización del agujero negro</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/es/black-hole-visualization.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/es/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="Comparación de Dusk Lighthouse" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>Comparación de Dusk Lighthouse</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/es/dusk-lighthouse-comparison.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/es/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Estudios del Globo de nieve" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Estudios del Globo de nieve</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/es/snow-globe-studies.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/es/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Criatura peluda a partir de tres vistas" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Criatura peluda a partir de tres vistas</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/es/turnaround-to-furball.md">Ver el caso</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## Flujos de trabajo y evaluaciones
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/es/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Evaluación Pelican SVG" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Evaluación Pelican SVG</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/es/pelican-svg-evaluation.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/es/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Preguntas de análisis de datos" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Preguntas de análisis de datos</b></a><br><sub>Caso de la comunidad · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/es/data-analysis-evaluation.md">Ver el caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

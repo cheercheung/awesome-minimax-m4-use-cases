@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**16** örnek · Resmî demo 14 · Topluluk erken erişimi 2
+**77** örnek · Resmî demo 14 · Topluluk örnekleri 63
 
 ### MiniMax M4 lansman filmi
 
@@ -30,7 +30,7 @@ Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşiml
 
 Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için başlığı açın.
 
-[Kodla video](#code-to-video) · [Yazılım mühendisliği](#software-engineering) · [3B modelleme](#3d-modeling) · [Etkileşimli web siteleri](#interactive-web) · [Oyunlar](#games)
+[Kodla video](#code-to-video) · [Yazılım mühendisliği](#software-engineering) · [3B modelleme](#3d-modeling) · [Etkileşimli web siteleri](#interactive-web) · [Oyunlar](#games) · [Ürün ve Bilim Görselleştirmesi](#product-visualization) · [İş Akışları ve Değerlendirmeler](#evaluations)
 
 [Kaynakları ve bağımsız değerlendirmeleri incele](docs/evidence.md)
 
@@ -39,6 +39,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 ## Yenilikler
 
 - **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve EvoLink lansman filmi yer alır.
+- **2026-12-04** · X ve Hacker News kaynaklı 61 topluluk örneği eklendi.
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (3)
+- [Kodla video](#code-to-video) (21)
 - [Yazılım mühendisliği](#software-engineering) (2)
 - [3B modelleme](#3d-modeling) (4)
-- [Etkileşimli web siteleri](#interactive-web) (3)
-- [Oyunlar](#games) (4)
+- [Etkileşimli web siteleri](#interactive-web) (16)
+- [Oyunlar](#games) (17)
+- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (15)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (2)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -65,6 +68,36 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/tr/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="Turing ve Şifre Savaşı" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Turing ve Şifre Savaşı</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/turing-and-the-code-war.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/tr/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="MiniMax M4 Marka Filmi" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>MiniMax M4 Marka Filmi</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/minimax-brand-film.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/tr/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="24 Güneş Dönemi" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>24 Güneş Dönemi</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/24-solar-terms.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/tr/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="Open Source Repository&#x27;den film başlatma" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>Open Source Repository&#x27;den film başlatma</b></a><br><sub>Topluluk örneği · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/tr/open-source-repo-promo.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/tr/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="İnternet Bilgileri Bir saniye" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>İnternet Bilgileri Bir saniye</b></a><br><sub>Topluluk örneği · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/tr/one-second-of-internet-data.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/tr/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="Sea Otter ve Lighthouse Filmleri" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>Sea Otter ve Lighthouse Filmleri</b></a><br><sub>Topluluk örneği · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/tr/sea-otter-lighthouse-film.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/tr/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="Bir Görsel Işık Tarihi" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>Bir Görsel Işık Tarihi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/tr/history-of-light-visual-essay.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/tr/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="B300 nasıl üretiliyor?" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>B300 nasıl üretiliyor?</b></a><br><sub>Topluluk örneği · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/tr/b300-manufacturing-explainer.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/tr/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="7 Antigravity Plugins için Motion Graphics" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>7 Antigravity Plugins için Motion Graphics</b></a><br><sub>Topluluk örneği · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/tr/antigravity-plugin-motion-graphics.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/tr/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="Pixel City - Dusk&#x27;tan Geceye" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>Pixel City - Dusk&#x27;tan Geceye</b></a><br><sub>Topluluk örneği · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/tr/pixel-city-dusk-to-night.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/tr/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="Wukong Yazıları" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>Wukong Yazıları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/tr/wukong-text-animation.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/tr/code-music-video.md"><img src="assets/code-music-video.gif" alt="Kod Yapılmış Müzik Videoları" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>Kod Yapılmış Müzik Videoları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/tr/code-music-video.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/tr/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="Storyboarding, Düzenleme ve Karıştırma" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>Storyboarding, Düzenleme ve Karıştırma</b></a><br><sub>Topluluk örneği · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/tr/film-edit-and-mix.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/tr/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="Whale Breach Karşılaştırması" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>Whale Breach Karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/whale-breach-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/tr/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="Rocket Launch Animasyon Karşılaştırması" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>Rocket Launch Animasyon Karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/rocket-launch-animation.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/tr/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="Zebra Motion Karşılaştırması" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>Zebra Motion Karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/tr/zebra-motion-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/tr/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="Voxel Dumpling sahnesi" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>Voxel Dumpling sahnesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/tr/voxel-dumpling-scene.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/tr/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="Minion ve Banana Animasyonu" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>Minion ve Banana Animasyonu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/tr/minion-banana-animation.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/tr/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor İnşaat" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor İnşaat</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/voxel-manor-construction.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/tr/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Emperor on a Coin-Operated Ride (Mülkiyet Operasyonu)" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Emperor on a Coin-Operated Ride (Mülkiyet Operasyonu)</b></a><br><sub>Topluluk örneği · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/tr/emperor-coin-ride-animation.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/tr/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Sanat Tarihiyle İki Pelicans" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Sanat Tarihiyle İki Pelicans</b></a><br><sub>Topluluk örneği · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/tr/pelicans-through-art-history.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/tr/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="Kodla Çizilen Şehir" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Kodla Çizilen Şehir</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/city-drawn-in-code.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/tr/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="Gezilebilir 3B Kampüs" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Gezilebilir 3B Kampüs</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/walkable-3d-campus.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/tr/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="Küçük Prens Pop-Up Kitabı" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>Küçük Prens Pop-Up Kitabı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/tr/little-prince-pop-up-book.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/tr/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="Interaktif görsel roman" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>Interaktif görsel roman</b></a><br><sub>Topluluk örneği · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/tr/interactive-visual-novel.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/tr/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="Walkable Sanat Galerisi" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>Walkable Sanat Galerisi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/tr/walkable-art-gallery.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/tr/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="Paris - Gece ve gündüz" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>Paris - Gece ve gündüz</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/paris-day-and-night.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/tr/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="Taj Mahal için sekiz aydınlatma koşulları" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>Taj Mahal için sekiz aydınlatma koşulları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/tr/taj-mahal-lighting.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/tr/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="Kış Skating Parkı" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>Kış Skating Parkı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/winter-skating-park.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/tr/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="Yürüyen Kar Şehri" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>Yürüyen Kar Şehri</b></a><br><sub>Topluluk örneği · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/tr/walkable-snow-town.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/tr/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="Azuchi Kalesi ve Kalesi Şehir" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>Azuchi Kalesi ve Kalesi Şehir</b></a><br><sub>Topluluk örneği · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/tr/azuchi-castle.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/tr/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="Clay Cottage Referans Görüntüsü" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>Clay Cottage Referans Görüntüsü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/tr/clay-cottage-from-image.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/tr/floating-island.md"><img src="assets/floating-island.gif" alt="Floating Adası" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>Floating Adası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/tr/floating-island.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/tr/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="Film-Inspired Interactive Web Sitesi" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>Film-Inspired Interactive Web Sitesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/tr/film-inspired-website.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/tr/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="Dunhuang Duvarları için etkileşimli aydınlatma" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>Dunhuang Duvarları için etkileşimli aydınlatma</b></a><br><sub>Topluluk örneği · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/tr/dunhuang-mural-lighting.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/tr/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Kaleidoskopi Kullanıcı" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Kaleidoskopi Kullanıcı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/browser-kaleidoscope.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/tr/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="Tek HTML Dosyasında Three.js Drag Yarışı" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>Tek HTML Dosyasında Three.js Drag Yarışı</b></a><br><sub>Topluluk erken erişimi · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/tr/threejs-drag-racer.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/tr/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="Çift kanatlı uçakta bir kedi" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>Çift kanatlı uçakta bir kedi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/tr/cat-biplane.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/tr/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="Penguin kar koşu" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>Penguin kar koşu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/tr/penguin-snow-run.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/tr/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="Sunset Jet Uçuş" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>Sunset Jet Uçuş</b></a><br><sub>Topluluk örneği · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/tr/sunset-jet-flight.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/tr/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="Pixel Beach Volleyball Oyunları" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>Pixel Beach Volleyball Oyunları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/tr/pixel-beach-volleyball.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/tr/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="Yarış Oyunları" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>Yarış Oyunları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/tr/procedural-racing.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/tr/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="Mekanik kule savunması" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>Mekanik kule savunması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/tr/clockwork-tower-defense.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/tr/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="Dune yürüyüş ve uçuş" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>Dune yürüyüş ve uçuş</b></a><br><sub>Topluluk örneği · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/tr/dune-walk-and-flight.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/tr/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="Starry Gece Bisiklet" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>Starry Gece Bisiklet</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/tr/starry-night-cycling.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/tr/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="Yıldız Gece Büyücü" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>Yıldız Gece Büyücü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/tr/starry-night-wizard.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/tr/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="Side-View Sandbox Prototype Altyazıları" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>Side-View Sandbox Prototype Altyazıları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/tr/side-view-sandbox.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/tr/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="Rooftop Kupası" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>Rooftop Kupası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/tr/rooftop-cupid.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/tr/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Kar topları ve kardan adamlar" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Kar topları ve kardan adamlar</b></a><br><sub>Topluluk örneği · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/tr/snowballs-and-snowmen.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/tr/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Yürüyüş" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Yürüyüş</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/rooster-run.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## Ürün ve Bilim Görselleştirmesi
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/tr/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="Cybertruck patlamış görüntü" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>Cybertruck patlamış görüntü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/tr/cybertruck-exploded-view.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/tr/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="DDR5 Memory Nasıl Çalışır" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>DDR5 Memory Nasıl Çalışır</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/tr/ddr5-memory-explainer.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/tr/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="Interaktif Cassette Kayıtları" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>Interaktif Cassette Kayıtları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/tr/interactive-cassette-recorder.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/tr/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="Whisky Glass için gerçek zamanlı aydınlatma" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>Whisky Glass için gerçek zamanlı aydınlatma</b></a><br><sub>Topluluk örneği · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/tr/whisky-glass-lighting.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/tr/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="dondurma Cola Shader" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>dondurma Cola Shader</b></a><br><sub>Topluluk örneği · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/tr/iced-cola-shader.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/tr/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="Aktif Steam Locomotive" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>Aktif Steam Locomotive</b></a><br><sub>Topluluk örneği · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/tr/interactive-steam-locomotive.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/tr/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="Tarihi Deniz Gemi" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>Tarihi Deniz Gemi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/tr/historic-sailing-ship.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/tr/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="Espresso Makinesi" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>Espresso Makinesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/tr/lever-espresso-machine.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/tr/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="Xbox Kontrolü SVG" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>Xbox Kontrolü SVG</b></a><br><sub>Topluluk örneği · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/tr/xbox-controller-svg.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/tr/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="Makine ve Araçlar" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>Makine ve Araçlar</b></a><br><sub>Topluluk örneği · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/tr/machines-and-vehicles.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/tr/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="Brass Güneş Sistemi" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>Brass Güneş Sistemi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/tr/brass-solar-system.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/tr/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="Siyah Delik Görüntüleme" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>Siyah Delik Görüntüleme</b></a><br><sub>Topluluk örneği · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/tr/black-hole-visualization.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/tr/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="Dusk Lighthouse Karşılaştırması" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>Dusk Lighthouse Karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/tr/dusk-lighthouse-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/tr/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Snow Globe Araştırmaları" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Snow Globe Araştırmaları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/tr/snow-globe-studies.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/tr/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Üç referans görünümünden tüylü karakter" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Üç referans görünümünden tüylü karakter</b></a><br><sub>Topluluk örneği · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/tr/turnaround-to-furball.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## İş Akışları ve Değerlendirmeler
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/tr/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG Değerlendirmesi" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG Değerlendirmesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/tr/pelican-svg-evaluation.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/tr/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Veri analizi sorularını yanıtlama" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Veri analizi sorularını yanıtlama</b></a><br><sub>Topluluk örneği · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/tr/data-analysis-evaluation.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

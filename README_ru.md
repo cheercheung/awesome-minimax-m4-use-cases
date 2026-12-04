@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**16** примеров · Официальное демо 14 · Ранний доступ сообщества 2
+**77** примеров · Официальное демо 14 · Примеры сообщества 63
 
 ### Ролик о запуске MiniMax M4
 
@@ -30,7 +30,7 @@
 
 Просмотрите карточки. Превью открывает описание, а заголовок ведёт к первоисточнику.
 
-[Видео из кода](#code-to-video) · [Разработка ПО](#software-engineering) · [3D-моделирование](#3d-modeling) · [Интерактивные сайты](#interactive-web) · [Игры](#games)
+[Видео из кода](#code-to-video) · [Разработка ПО](#software-engineering) · [3D-моделирование](#3d-modeling) · [Интерактивные сайты](#interactive-web) · [Игры](#games) · [Визуализация продуктов и научных идей](#product-visualization) · [Рабочие процессы и оценки](#evaluations)
 
 [Изучить источники и независимые оценки](docs/evidence.md)
 
@@ -39,6 +39,7 @@
 ## Обновления
 
 - **2026-12-04** · В первый выпуск вошли демо, примеры раннего доступа и ролик EvoLink о запуске.
+- **2026-12-04** · Добавлено 61 примеров сообщества с источниками в X и Hacker News.
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (3)
+- [Видео из кода](#code-to-video) (21)
 - [Разработка ПО](#software-engineering) (2)
 - [3D-моделирование](#3d-modeling) (4)
-- [Интерактивные сайты](#interactive-web) (3)
-- [Игры](#games) (4)
+- [Интерактивные сайты](#interactive-web) (16)
+- [Игры](#games) (17)
+- [Визуализация продуктов и научных идей](#product-visualization) (15)
+- [Рабочие процессы и оценки](#evaluations) (2)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -65,6 +68,36 @@
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/ru/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="Тьюринг и война кодов" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Тьюринг и война кодов</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/turing-and-the-code-war.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/ru/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="Имиджевый ролик MiniMax M4" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Имиджевый ролик MiniMax M4</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/minimax-brand-film.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/ru/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="24 солнечных периода" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>24 солнечных периода</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/24-solar-terms.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/ru/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="Запуск фильма из репозитории с открытым кодом" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>Запуск фильма из репозитории с открытым кодом</b></a><br><sub>Пример сообщества · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/ru/open-source-repo-promo.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/ru/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="Вторая секунда интернет-данных" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>Вторая секунда интернет-данных</b></a><br><sub>Пример сообщества · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/ru/one-second-of-internet-data.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/ru/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="Фильм Sea Otter and Lighthouse" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>Фильм Sea Otter and Lighthouse</b></a><br><sub>Пример сообщества · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ru/sea-otter-lighthouse-film.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/ru/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="Визуальная история света" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>Визуальная история света</b></a><br><sub>Пример сообщества · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/ru/history-of-light-visual-essay.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/ru/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="Как производят B300" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>Как производят B300</b></a><br><sub>Пример сообщества · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ru/b300-manufacturing-explainer.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/ru/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="Моционная графика для семи антигравитационных плагинов" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>Моционная графика для семи антигравитационных плагинов</b></a><br><sub>Пример сообщества · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/ru/antigravity-plugin-motion-graphics.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/ru/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="Pixel City от Дуска до Ночи" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>Pixel City от Дуска до Ночи</b></a><br><sub>Пример сообщества · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/ru/pixel-city-dusk-to-night.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/ru/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="Wukong в тексте" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>Wukong в тексте</b></a><br><sub>Пример сообщества · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/ru/wukong-text-animation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/ru/code-music-video.md"><img src="assets/code-music-video.gif" alt="Музыкальное видео Code-Made" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>Музыкальное видео Code-Made</b></a><br><sub>Пример сообщества · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/ru/code-music-video.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/ru/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="Storyboarding, редактирование и смесь" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>Storyboarding, редактирование и смесь</b></a><br><sub>Пример сообщества · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/ru/film-edit-and-mix.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/ru/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="Сравнение мельницы" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>Сравнение мельницы</b></a><br><sub>Пример сообщества · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ru/whale-breach-comparison.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/ru/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="Сравнение анимации Rocket Launch" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>Сравнение анимации Rocket Launch</b></a><br><sub>Пример сообщества · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ru/rocket-launch-animation.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/ru/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="Сравнение Zebra Motion" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>Сравнение Zebra Motion</b></a><br><sub>Пример сообщества · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/ru/zebra-motion-comparison.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/ru/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="Сценарий Voxel Dumpling" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>Сценарий Voxel Dumpling</b></a><br><sub>Пример сообщества · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/ru/voxel-dumpling-scene.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/ru/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="Анимация минион и бананы" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>Анимация минион и бананы</b></a><br><sub>Пример сообщества · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/ru/minion-banana-animation.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/ru/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Строительство Voxel Manor" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Строительство Voxel Manor</b></a><br><sub>Пример сообщества · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ru/voxel-manor-construction.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/ru/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Император на монетно-оперативной езде" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Император на монетно-оперативной езде</b></a><br><sub>Пример сообщества · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ru/emperor-coin-ride-animation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/ru/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Два пелика через историю искусства" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Два пелика через историю искусства</b></a><br><sub>Пример сообщества · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ru/pelicans-through-art-history.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/ru/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="Город, нарисованный кодом" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Город, нарисованный кодом</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/city-drawn-in-code.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/ru/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="Трёхмерный кампус для прогулок" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Трёхмерный кампус для прогулок</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/walkable-3d-campus.md">Открыть описание</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/ru/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="Маленький принц Pop-Up" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>Маленький принц Pop-Up</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/little-prince-pop-up-book.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/ru/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="Интерактивный визуальный роман" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>Интерактивный визуальный роман</b></a><br><sub>Пример сообщества · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/ru/interactive-visual-novel.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/ru/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="Пешеходная художественная галерея" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>Пешеходная художественная галерея</b></a><br><sub>Пример сообщества · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ru/walkable-art-gallery.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/ru/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="Париж днем и ночью" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>Париж днем и ночью</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/paris-day-and-night.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/ru/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="Восемь условий освещения для Тадж-Махаля" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>Восемь условий освещения для Тадж-Махаля</b></a><br><sub>Пример сообщества · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/ru/taj-mahal-lighting.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/ru/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="Зимний скейтпарк" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>Зимний скейтпарк</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/winter-skating-park.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/ru/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="Пешеходный снежный город" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>Пешеходный снежный город</b></a><br><sub>Пример сообщества · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ru/walkable-snow-town.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/ru/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="Замок Азучи и город замка" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>Замок Азучи и город замка</b></a><br><sub>Пример сообщества · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/ru/azuchi-castle.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/ru/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="Clay Cottage из референтного изображения" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>Clay Cottage из референтного изображения</b></a><br><sub>Пример сообщества · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/ru/clay-cottage-from-image.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/ru/floating-island.md"><img src="assets/floating-island.gif" alt="Флотирующий остров" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>Флотирующий остров</b></a><br><sub>Пример сообщества · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/ru/floating-island.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/ru/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="Фильм-инспирированный интерактивный сайт" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>Фильм-инспирированный интерактивный сайт</b></a><br><sub>Пример сообщества · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/ru/film-inspired-website.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/ru/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="Интерактивное освещение для Dunhuang Murals" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>Интерактивное освещение для Dunhuang Murals</b></a><br><sub>Пример сообщества · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ru/dunhuang-mural-lighting.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/ru/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Браузер Калеидоскоп" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Браузер Калеидоскоп</b></a><br><sub>Пример сообщества · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ru/browser-kaleidoscope.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/ru/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="Дрэг-рейсинг в одном HTML" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>Дрэг-рейсинг в одном HTML</b></a><br><sub>Ранний доступ сообщества · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/ru/threejs-drag-racer.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/ru/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="Кот в биплане" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>Кот в биплане</b></a><br><sub>Пример сообщества · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/ru/cat-biplane.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/ru/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="Пингвин Снег Рун" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>Пингвин Снег Рун</b></a><br><sub>Пример сообщества · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/ru/penguin-snow-run.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/ru/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="Суннет Jet Flight" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>Суннет Jet Flight</b></a><br><sub>Пример сообщества · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/ru/sunset-jet-flight.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/ru/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="Пиксель Beach Volleyball" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>Пиксель Beach Volleyball</b></a><br><sub>Пример сообщества · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/ru/pixel-beach-volleyball.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/ru/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="Процедура гоночной игры" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>Процедура гоночной игры</b></a><br><sub>Пример сообщества · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/ru/procedural-racing.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/ru/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="Механическая игра в жанре tower defense" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>Механическая игра в жанре tower defense</b></a><br><sub>Пример сообщества · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/ru/clockwork-tower-defense.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/ru/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="Дунная прогулка и полеты" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>Дунная прогулка и полеты</b></a><br><sub>Пример сообщества · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/ru/dune-walk-and-flight.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/ru/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="Звездный ночный велосипед" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>Звездный ночный велосипед</b></a><br><sub>Пример сообщества · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/ru/starry-night-cycling.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/ru/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="Звездная ночная волшебница" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>Звездная ночная волшебница</b></a><br><sub>Пример сообщества · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ru/starry-night-wizard.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/ru/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="Прототип Side-View Sandbox" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>Прототип Side-View Sandbox</b></a><br><sub>Пример сообщества · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/ru/side-view-sandbox.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/ru/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="Роуфтоп Купид" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>Роуфтоп Купид</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/rooftop-cupid.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/ru/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Снежки и снеговики" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Снежки и снеговики</b></a><br><sub>Пример сообщества · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/ru/snowballs-and-snowmen.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/ru/rooster-run.md"><img src="assets/rooster-run.gif" alt="Роустер Рон" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Роустер Рон</b></a><br><sub>Пример сообщества · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ru/rooster-run.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## Визуализация продуктов и научных идей
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/ru/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="Cybertruck взорванный вид" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>Cybertruck взорванный вид</b></a><br><sub>Пример сообщества · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/ru/cybertruck-exploded-view.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/ru/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="Как работает память DDR5" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>Как работает память DDR5</b></a><br><sub>Пример сообщества · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/ru/ddr5-memory-explainer.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/ru/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="Интерактивный касетный запись" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>Интерактивный касетный запись</b></a><br><sub>Пример сообщества · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/ru/interactive-cassette-recorder.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/ru/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="Реальное время освещения для виски" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>Реальное время освещения для виски</b></a><br><sub>Пример сообщества · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/ru/whisky-glass-lighting.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/ru/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="Ледяная колла Shader" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>Ледяная колла Shader</b></a><br><sub>Пример сообщества · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/ru/iced-cola-shader.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/ru/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="Интерактивный Steam Locomotive" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>Интерактивный Steam Locomotive</b></a><br><sub>Пример сообщества · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ru/interactive-steam-locomotive.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/ru/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="Исторический корабль" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>Исторический корабль</b></a><br><sub>Пример сообщества · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/ru/historic-sailing-ship.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/ru/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="Машина Эспрессо" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>Машина Эспрессо</b></a><br><sub>Пример сообщества · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/ru/lever-espresso-machine.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/ru/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="Xbox Controller в SVG" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>Xbox Controller в SVG</b></a><br><sub>Пример сообщества · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/ru/xbox-controller-svg.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/ru/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="Машины и автомобили" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>Машины и автомобили</b></a><br><sub>Пример сообщества · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/ru/machines-and-vehicles.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/ru/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="Солнечная система Brass" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>Солнечная система Brass</b></a><br><sub>Пример сообщества · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/ru/brass-solar-system.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/ru/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="Черная дыра визуализация" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>Черная дыра визуализация</b></a><br><sub>Пример сообщества · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ru/black-hole-visualization.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/ru/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="Сравнение Dusk Lighthouse" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>Сравнение Dusk Lighthouse</b></a><br><sub>Пример сообщества · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/ru/dusk-lighthouse-comparison.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/ru/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Исследования Snow Globe" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Исследования Snow Globe</b></a><br><sub>Пример сообщества · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/ru/snow-globe-studies.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/ru/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Пушистый персонаж по трём ракурсам" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Пушистый персонаж по трём ракурсам</b></a><br><sub>Пример сообщества · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/ru/turnaround-to-furball.md">Открыть описание</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## Рабочие процессы и оценки
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/ru/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Пеликанская SVG Оценка" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Пеликанская SVG Оценка</b></a><br><sub>Пример сообщества · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/ru/pelican-svg-evaluation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/ru/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Ответы на вопросы об анализе данных" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Ответы на вопросы об анализе данных</b></a><br><sub>Пример сообщества · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/ru/data-analysis-evaluation.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

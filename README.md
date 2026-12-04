@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**16** cases · Official showcase 14 · Community early access 2
+**77** cases · Official showcase 14 · Community cases 63
 
 ### MiniMax M4 launch film
 
@@ -30,7 +30,7 @@ MiniMax M4 use cases with original clips, live demos and creator notes for devel
 
 Browse the gallery. Open a preview for the case notes, or follow its title to the original source.
 
-[Code to Video](#code-to-video) · [Software Engineering](#software-engineering) · [3D Modeling](#3d-modeling) · [Interactive Websites](#interactive-web) · [Games](#games)
+[Code to Video](#code-to-video) · [Software Engineering](#software-engineering) · [3D Modeling](#3d-modeling) · [Interactive Websites](#interactive-web) · [Games](#games) · [Product and Science Visualization](#product-visualization) · [Workflows and Evaluations](#evaluations)
 
 [Read the sources and independent evaluations](docs/evidence.md)
 
@@ -39,6 +39,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 ## News
 
 - **2026-12-04** · First release with source-linked demos, early-access reports and the EvoLink launch film.
+- **2026-12-04** · Added 61 source-linked community cases from X and Hacker News.
 
 <a id="menu"></a>
 
@@ -48,11 +49,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (3)
+- [Code to Video](#code-to-video) (21)
 - [Software Engineering](#software-engineering) (2)
 - [3D Modeling](#3d-modeling) (4)
-- [Interactive Websites](#interactive-web) (3)
-- [Games](#games) (4)
+- [Interactive Websites](#interactive-web) (16)
+- [Games](#games) (17)
+- [Product and Science Visualization](#product-visualization) (15)
+- [Workflows and Evaluations](#evaluations) (2)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -65,6 +68,36 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-1"></a><a href="cases/turing-and-the-code-war.md"><img src="assets/turing-and-the-code-war.gif" alt="Turing and the Code War" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Turing and the Code War</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/turing-and-the-code-war.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-2"></a><a href="cases/minimax-brand-film.md"><img src="assets/minimax-brand-film.gif" alt="MiniMax M4 Brand Film" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>MiniMax M4 Brand Film</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/minimax-brand-film.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-3"></a><a href="cases/24-solar-terms.md"><img src="assets/24-solar-terms.gif" alt="The 24 Solar Terms" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>The 24 Solar Terms</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/24-solar-terms.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="cases/open-source-repo-promo.md"><img src="assets/open-source-repo-promo.gif" alt="Launch Film from an Open-Source Repository" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2128466836656459785"><b>Launch Film from an Open-Source Repository</b></a><br><sub>Community case · <a href="https://x.com/liyue_ai">liyue_ai</a></sub><br><a href="cases/open-source-repo-promo.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="cases/one-second-of-internet-data.md"><img src="assets/one-second-of-internet-data.gif" alt="One Second of Internet Data" width="100%"></a><br><a href="https://x.com/zeng_wt/status/2128336399099187504"><b>One Second of Internet Data</b></a><br><sub>Community case · <a href="https://x.com/zeng_wt">zeng_wt</a></sub><br><a href="cases/one-second-of-internet-data.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="cases/sea-otter-lighthouse-film.md"><img src="assets/sea-otter-lighthouse-film.gif" alt="Sea Otter and Lighthouse Film" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128534505120272767"><b>Sea Otter and Lighthouse Film</b></a><br><sub>Community case · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/sea-otter-lighthouse-film.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="cases/history-of-light-visual-essay.md"><img src="assets/history-of-light-visual-essay.gif" alt="A Visual History of Light" width="100%"></a><br><a href="https://x.com/gippp69/status/2128486818169381361"><b>A Visual History of Light</b></a><br><sub>Community case · <a href="https://x.com/gippp69">gippp69</a></sub><br><a href="cases/history-of-light-visual-essay.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="cases/b300-manufacturing-explainer.md"><img src="assets/b300-manufacturing-explainer.gif" alt="B300 Manufacturing Explainer" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128608828610752568"><b>B300 Manufacturing Explainer</b></a><br><sub>Community case · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/b300-manufacturing-explainer.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="cases/antigravity-plugin-motion-graphics.md"><img src="assets/antigravity-plugin-motion-graphics.gif" alt="Motion Graphics for Seven Antigravity Plugins" width="100%"></a><br><a href="https://x.com/xueyu1125/status/2128436585158914531"><b>Motion Graphics for Seven Antigravity Plugins</b></a><br><sub>Community case · <a href="https://x.com/xueyu1125">xueyu1125</a></sub><br><a href="cases/antigravity-plugin-motion-graphics.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="cases/pixel-city-dusk-to-night.md"><img src="assets/pixel-city-dusk-to-night.gif" alt="Pixel City from Dusk to Night" width="100%"></a><br><a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><b>Pixel City from Dusk to Night</b></a><br><sub>Community case · <a href="https://x.com/KylieHopkinsX">KylieHopkinsX</a></sub><br><a href="cases/pixel-city-dusk-to-night.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="cases/wukong-text-animation.md"><img src="assets/wukong-text-animation.gif" alt="Wukong in Text" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128522897891414082"><b>Wukong in Text</b></a><br><sub>Community case · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/wukong-text-animation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="cases/code-music-video.md"><img src="assets/code-music-video.gif" alt="Code-Made Music Video" width="100%"></a><br><a href="https://x.com/RebeccahAdson/status/2128476505743524154"><b>Code-Made Music Video</b></a><br><sub>Community case · <a href="https://x.com/RebeccahAdson">RebeccahAdson</a></sub><br><a href="cases/code-music-video.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="cases/film-edit-and-mix.md"><img src="assets/film-edit-and-mix.gif" alt="Storyboarding, Editing and Mixing" width="100%"></a><br><a href="https://x.com/AYi_AInotes/status/2128507316261859705"><b>Storyboarding, Editing and Mixing</b></a><br><sub>Community case · <a href="https://x.com/AYi_AInotes">AYi_AInotes</a></sub><br><a href="cases/film-edit-and-mix.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="cases/whale-breach-comparison.md"><img src="assets/whale-breach-comparison.gif" alt="Whale Breach Comparison" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128592603335798876"><b>Whale Breach Comparison</b></a><br><sub>Community case · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/whale-breach-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="cases/rocket-launch-animation.md"><img src="assets/rocket-launch-animation.gif" alt="Rocket Launch Animation Comparison" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128468616979132752"><b>Rocket Launch Animation Comparison</b></a><br><sub>Community case · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/rocket-launch-animation.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="cases/zebra-motion-comparison.md"><img src="assets/zebra-motion-comparison.gif" alt="Zebra Motion Comparison" width="100%"></a><br><a href="https://x.com/duoyun_77/status/2128615200467157143"><b>Zebra Motion Comparison</b></a><br><sub>Community case · <a href="https://x.com/duoyun_77">duoyun_77</a></sub><br><a href="cases/zebra-motion-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="cases/voxel-dumpling-scene.md"><img src="assets/voxel-dumpling-scene.gif" alt="Voxel Dumpling Scene" width="100%"></a><br><a href="https://x.com/aimlapi/status/2128557948427198756"><b>Voxel Dumpling Scene</b></a><br><sub>Community case · <a href="https://x.com/aimlapi">aimlapi</a></sub><br><a href="cases/voxel-dumpling-scene.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="cases/minion-banana-animation.md"><img src="assets/minion-banana-animation.gif" alt="Minion and Banana Animation" width="100%"></a><br><a href="https://x.com/atomicagent_io/status/2128552379872334188"><b>Minion and Banana Animation</b></a><br><sub>Community case · <a href="https://x.com/atomicagent_io">atomicagent_io</a></sub><br><a href="cases/minion-banana-animation.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="cases/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor Construction" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor Construction</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/voxel-manor-construction.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="cases/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Emperor on a Coin-Operated Ride" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Emperor on a Coin-Operated Ride</b></a><br><sub>Community case · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/emperor-coin-ride-animation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="cases/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Two Pelicans Through Art History" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Two Pelicans Through Art History</b></a><br><sub>Community case · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/pelicans-through-art-history.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -107,6 +140,31 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-11"></a><a href="cases/city-drawn-in-code.md"><img src="assets/city-drawn-in-code.webp" alt="A City Drawn in Code" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>A City Drawn in Code</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/city-drawn-in-code.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-12"></a><a href="cases/walkable-3d-campus.md"><img src="assets/walkable-3d-campus.webp" alt="Walkable 3D Campus" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Walkable 3D Campus</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/walkable-3d-campus.md">Open case details</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="cases/little-prince-pop-up-book.md"><img src="assets/little-prince-pop-up-book.gif" alt="The Little Prince Pop-Up Book" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128504525007048931"><b>The Little Prince Pop-Up Book</b></a><br><sub>Community case · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/little-prince-pop-up-book.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-31"></a><a href="cases/interactive-visual-novel.md"><img src="assets/interactive-visual-novel.gif" alt="Interactive Visual Novel" width="100%"></a><br><a href="https://x.com/codedailyML/status/2128515774075789521"><b>Interactive Visual Novel</b></a><br><sub>Community case · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/interactive-visual-novel.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="cases/walkable-art-gallery.md"><img src="assets/walkable-art-gallery.gif" alt="Walkable Art Gallery" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128502882689511678"><b>Walkable Art Gallery</b></a><br><sub>Community case · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/walkable-art-gallery.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="cases/paris-day-and-night.md"><img src="assets/paris-day-and-night.gif" alt="Paris by Day and Night" width="100%"></a><br><a href="https://x.com/karankendre/status/2128505025920201005"><b>Paris by Day and Night</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/paris-day-and-night.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="cases/taj-mahal-lighting.md"><img src="assets/taj-mahal-lighting.gif" alt="Eight Lighting Conditions for the Taj Mahal" width="100%"></a><br><a href="https://x.com/senn_official/status/2128530709530947930"><b>Eight Lighting Conditions for the Taj Mahal</b></a><br><sub>Community case · <a href="https://x.com/senn_official">senn_official</a></sub><br><a href="cases/taj-mahal-lighting.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="cases/winter-skating-park.md"><img src="assets/winter-skating-park.gif" alt="Winter Skating Park" width="100%"></a><br><a href="https://x.com/karankendre/status/2128520153822626280"><b>Winter Skating Park</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/winter-skating-park.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="cases/walkable-snow-town.md"><img src="assets/walkable-snow-town.gif" alt="Walkable Snow Town" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128404131509661726"><b>Walkable Snow Town</b></a><br><sub>Community case · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/walkable-snow-town.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="cases/azuchi-castle.md"><img src="assets/azuchi-castle.gif" alt="Azuchi Castle and Castle Town" width="100%"></a><br><a href="https://x.com/takamasa045/status/2128341357534351816"><b>Azuchi Castle and Castle Town</b></a><br><sub>Community case · <a href="https://x.com/takamasa045">takamasa045</a></sub><br><a href="cases/azuchi-castle.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-38"></a><a href="cases/clay-cottage-from-image.md"><img src="assets/clay-cottage-from-image.gif" alt="Clay Cottage from a Reference Image" width="100%"></a><br><a href="https://x.com/Pluvio9yte/status/2128413674637545787"><b>Clay Cottage from a Reference Image</b></a><br><sub>Community case · <a href="https://x.com/Pluvio9yte">Pluvio9yte</a></sub><br><a href="cases/clay-cottage-from-image.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="cases/floating-island.md"><img src="assets/floating-island.gif" alt="Floating Island" width="100%"></a><br><a href="https://x.com/notjazii/status/2128477839477575780"><b>Floating Island</b></a><br><sub>Community case · <a href="https://x.com/notjazii">notjazii</a></sub><br><a href="cases/floating-island.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="cases/film-inspired-website.md"><img src="assets/film-inspired-website.gif" alt="Film-Inspired Interactive Website" width="100%"></a><br><a href="https://x.com/LunarResearcher/status/2128482501735711119"><b>Film-Inspired Interactive Website</b></a><br><sub>Community case · <a href="https://x.com/LunarResearcher">LunarResearcher</a></sub><br><a href="cases/film-inspired-website.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="cases/dunhuang-mural-lighting.md"><img src="assets/dunhuang-mural-lighting.gif" alt="Interactive Lighting for Dunhuang Murals" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128409398183875056"><b>Interactive Lighting for Dunhuang Murals</b></a><br><sub>Community case · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/dunhuang-mural-lighting.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-42"></a><a href="cases/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Browser Kaleidoscope" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Browser Kaleidoscope</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/browser-kaleidoscope.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -121,7 +179,71 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-16"></a><a href="cases/threejs-drag-racer.md"><img src="assets/threejs-drag-racer.gif" alt="Single-File Three.js Drag Racer" width="100%"></a><br><a href="https://x.com/analogalok/status/2128462121616978204"><b>Single-File Three.js Drag Racer</b></a><br><sub>Community early access · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/threejs-drag-racer.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="cases/cat-biplane.md"><img src="assets/cat-biplane.gif" alt="Cat in a Biplane" width="100%"></a><br><a href="https://x.com/Nyxera0x/status/2128490792872292373"><b>Cat in a Biplane</b></a><br><sub>Community case · <a href="https://x.com/Nyxera0x">Nyxera0x</a></sub><br><a href="cases/cat-biplane.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-18"></a><a href="cases/penguin-snow-run.md"><img src="assets/penguin-snow-run.gif" alt="Penguin Snow Run" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2128549399491969436"><b>Penguin Snow Run</b></a><br><sub>Community case · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/penguin-snow-run.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-19"></a><a href="cases/sunset-jet-flight.md"><img src="assets/sunset-jet-flight.gif" alt="Sunset Jet Flight" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128490219385348517"><b>Sunset Jet Flight</b></a><br><sub>Community case · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/sunset-jet-flight.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="cases/pixel-beach-volleyball.md"><img src="assets/pixel-beach-volleyball.gif" alt="Pixel Beach Volleyball" width="100%"></a><br><a href="https://x.com/N1njaCodex/status/2128411290053828656"><b>Pixel Beach Volleyball</b></a><br><sub>Community case · <a href="https://x.com/N1njaCodex">N1njaCodex</a></sub><br><a href="cases/pixel-beach-volleyball.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="cases/procedural-racing.md"><img src="assets/procedural-racing.gif" alt="Procedural Racing Game" width="100%"></a><br><a href="https://x.com/exploraX_/status/2128583593773473993"><b>Procedural Racing Game</b></a><br><sub>Community case · <a href="https://x.com/exploraX_">exploraX_</a></sub><br><a href="cases/procedural-racing.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-22"></a><a href="cases/clockwork-tower-defense.md"><img src="assets/clockwork-tower-defense.gif" alt="Clockwork Tower Defense" width="100%"></a><br><a href="https://x.com/FiniYang/status/2128466782675440117"><b>Clockwork Tower Defense</b></a><br><sub>Community case · <a href="https://x.com/FiniYang">FiniYang</a></sub><br><a href="cases/clockwork-tower-defense.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-23"></a><a href="cases/dune-walk-and-flight.md"><img src="assets/dune-walk-and-flight.gif" alt="Dune Walk and Flight" width="100%"></a><br><a href="https://x.com/0xagentera/status/2128470231974858762"><b>Dune Walk and Flight</b></a><br><sub>Community case · <a href="https://x.com/0xagentera">0xagentera</a></sub><br><a href="cases/dune-walk-and-flight.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="cases/starry-night-cycling.md"><img src="assets/starry-night-cycling.gif" alt="Starry Night Cycling" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2128542128968290719"><b>Starry Night Cycling</b></a><br><sub>Community case · <a href="https://x.com/Lummox_eth">Lummox_eth</a></sub><br><a href="cases/starry-night-cycling.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-25"></a><a href="cases/starry-night-wizard.md"><img src="assets/starry-night-wizard.gif" alt="Starry Night Wizard" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128456495008538819"><b>Starry Night Wizard</b></a><br><sub>Community case · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/starry-night-wizard.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-26"></a><a href="cases/side-view-sandbox.md"><img src="assets/side-view-sandbox.gif" alt="Side-View Sandbox Prototype" width="100%"></a><br><a href="https://x.com/JustinGorya/status/2128435991375434074"><b>Side-View Sandbox Prototype</b></a><br><sub>Community case · <a href="https://x.com/JustinGorya">JustinGorya</a></sub><br><a href="cases/side-view-sandbox.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="cases/rooftop-cupid.md"><img src="assets/rooftop-cupid.gif" alt="Rooftop Cupid" width="100%"></a><br><a href="https://x.com/alannnfx/status/2128416200531357990"><b>Rooftop Cupid</b></a><br><sub>Community case · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/rooftop-cupid.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="cases/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Snowballs and Snowmen" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Snowballs and Snowmen</b></a><br><sub>Community case · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/snowballs-and-snowmen.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="cases/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Run</b></a><br><sub>Community case · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/rooster-run.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="product-visualization"></a>
+
+## Product and Science Visualization
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="cases/cybertruck-exploded-view.md"><img src="assets/cybertruck-exploded-view.gif" alt="Cybertruck Exploded View" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128596094666051810"><b>Cybertruck Exploded View</b></a><br><sub>Community case · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/cybertruck-exploded-view.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="cases/ddr5-memory-explainer.md"><img src="assets/ddr5-memory-explainer.gif" alt="How DDR5 Memory Works" width="100%"></a><br><a href="https://x.com/Kaiven_official/status/2128536971802984874"><b>How DDR5 Memory Works</b></a><br><sub>Community case · <a href="https://x.com/Kaiven_official">Kaiven_official</a></sub><br><a href="cases/ddr5-memory-explainer.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="cases/interactive-cassette-recorder.md"><img src="assets/interactive-cassette-recorder.gif" alt="Interactive Cassette Recorder" width="100%"></a><br><a href="https://x.com/op7418/status/2128547768339996894"><b>Interactive Cassette Recorder</b></a><br><sub>Community case · <a href="https://x.com/op7418">op7418</a></sub><br><a href="cases/interactive-cassette-recorder.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="cases/whisky-glass-lighting.md"><img src="assets/whisky-glass-lighting.gif" alt="Real-Time Lighting for a Whisky Glass" width="100%"></a><br><a href="https://x.com/jino_rohit/status/2128546110834876419"><b>Real-Time Lighting for a Whisky Glass</b></a><br><sub>Community case · <a href="https://x.com/jino_rohit">jino_rohit</a></sub><br><a href="cases/whisky-glass-lighting.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="cases/iced-cola-shader.md"><img src="assets/iced-cola-shader.gif" alt="Iced Cola Shader" width="100%"></a><br><a href="https://x.com/bei351009016/status/2128423112937263188"><b>Iced Cola Shader</b></a><br><sub>Community case · <a href="https://x.com/bei351009016">bei351009016</a></sub><br><a href="cases/iced-cola-shader.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="cases/interactive-steam-locomotive.md"><img src="assets/interactive-steam-locomotive.gif" alt="Interactive Steam Locomotive" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128557163740361097"><b>Interactive Steam Locomotive</b></a><br><sub>Community case · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/interactive-steam-locomotive.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="cases/historic-sailing-ship.md"><img src="assets/historic-sailing-ship.gif" alt="Historic Sailing Ship" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2128531889770369203"><b>Historic Sailing Ship</b></a><br><sub>Community case · <a href="https://x.com/abhinavflac">abhinavflac</a></sub><br><a href="cases/historic-sailing-ship.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="cases/lever-espresso-machine.md"><img src="assets/lever-espresso-machine.gif" alt="Lever Espresso Machine" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128507673067061697"><b>Lever Espresso Machine</b></a><br><sub>Community case · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/lever-espresso-machine.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="cases/xbox-controller-svg.md"><img src="assets/xbox-controller-svg.webp" alt="Xbox Controller in SVG" width="100%"></a><br><a href="https://x.com/chetaslua/status/2128473147368443936"><b>Xbox Controller in SVG</b></a><br><sub>Community case · <a href="https://x.com/chetaslua">chetaslua</a></sub><br><a href="cases/xbox-controller-svg.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="cases/machines-and-vehicles.md"><img src="assets/machines-and-vehicles.gif" alt="Machines and Vehicles" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2128466175260848288"><b>Machines and Vehicles</b></a><br><sub>Community case · <a href="https://x.com/HarshithLucky3">HarshithLucky3</a></sub><br><a href="cases/machines-and-vehicles.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="cases/brass-solar-system.md"><img src="assets/brass-solar-system.gif" alt="Brass Solar System" width="100%"></a><br><a href="https://x.com/aijoey/status/2128463470991425735"><b>Brass Solar System</b></a><br><sub>Community case · <a href="https://x.com/aijoey">aijoey</a></sub><br><a href="cases/brass-solar-system.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="cases/black-hole-visualization.md"><img src="assets/black-hole-visualization.gif" alt="Black Hole Visualization" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128435532761853996"><b>Black Hole Visualization</b></a><br><sub>Community case · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/black-hole-visualization.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="cases/dusk-lighthouse-comparison.md"><img src="assets/dusk-lighthouse-comparison.gif" alt="Dusk Lighthouse Comparison" width="100%"></a><br><a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><b>Dusk Lighthouse Comparison</b></a><br><sub>Community case · <a href="https://x.com/atomic_chat_hq">atomic_chat_hq</a></sub><br><a href="cases/dusk-lighthouse-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="cases/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Snow Globe Studies" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Snow Globe Studies</b></a><br><sub>Community case · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/snow-globe-studies.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="cases/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Furball from Three Reference Views" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Furball from Three Reference Views</b></a><br><sub>Community case · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/turnaround-to-furball.md">Open case details</a></td>
+</tr>
+</table>
+
+<a id="evaluations"></a>
+
+## Workflows and Evaluations
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="cases/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG Evaluation" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG Evaluation</b></a><br><sub>Community case · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/pelican-svg-evaluation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="cases/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Data Analysis Question Answering" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Data Analysis Question Answering</b></a><br><sub>Community case · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/data-analysis-evaluation.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
