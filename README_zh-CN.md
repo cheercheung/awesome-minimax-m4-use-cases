@@ -16,7 +16,7 @@
 
 MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频、可交互演示与创作者记录。
 
-**77** 条案例 · 官方演示 14 · 社区案例 63
+**87** 条案例 · 官方演示 14 · 社区案例 73
 
 ### MiniMax M4 上线宣传片
 
@@ -38,6 +38,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 
 ## 更新
 
+- **2026-12-05** · 新增 10 个有 X 原始出处的案例，涵盖交互演示和公开评测。
 - **2026-12-04** · 首版收录可追溯的演示、社区内测作品和 EvoLink 上线宣传片。
 - **2026-12-04** · 补录来自 X 和 Hacker News 的 61 个社区案例。
 
@@ -49,13 +50,13 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 - [快速开始](#quick-start)
 - [更新](#news)
 - [目录](#menu)
-- [代码生成视频](#code-to-video) (21)
+- [代码生成视频](#code-to-video) (23)
 - [软件工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [交互网站](#interactive-web) (16)
-- [游戏](#games) (17)
-- [产品与科学可视化](#product-visualization) (15)
-- [工作任务与同题评测](#evaluations) (2)
+- [交互网站](#interactive-web) (18)
+- [游戏](#games) (18)
+- [产品与科学可视化](#product-visualization) (17)
+- [工作任务与同题评测](#evaluations) (5)
 - [相关仓库](#related-repositories)
 - [致谢](#acknowledge)
 
@@ -98,6 +99,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/zh-CN/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="中式庄园建造动画" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>中式庄园建造动画</b></a><br><sub>社区作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-CN/voxel-manor-construction.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/zh-CN/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="秦始皇骑喜羊羊摇摇车" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>秦始皇骑喜羊羊摇摇车</b></a><br><sub>社区作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-CN/emperor-coin-ride-animation.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/zh-CN/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="双鹈鹕穿越艺术史" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>双鹈鹕穿越艺术史</b></a><br><sub>社区作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-CN/pelicans-through-art-history.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/zh-CN/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="狐狸 3D 动画对比" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>狐狸 3D 动画对比</b></a><br><sub>社区作品 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/zh-CN/fox-animation-comparison.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/zh-CN/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="旋转纸艺鹈鹕微缩景观" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>旋转纸艺鹈鹕微缩景观</b></a><br><sub>社区作品 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/zh-CN/rotating-papercraft-pelican.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/zh-CN/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="网页万花筒" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>网页万花筒</b></a><br><sub>社区作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-CN/browser-kaleidoscope.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/zh-CN/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="樱花列车 3D 场景对比" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>樱花列车 3D 场景对比</b></a><br><sub>社区作品 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/zh-CN/sakura-express-comparison.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/zh-CN/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D 城市步道对比" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D 城市步道对比</b></a><br><sub>社区作品 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/zh-CN/3d-city-promenade.md">查看案例详情</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/zh-CN/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="雪球与雪人" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>雪球与雪人</b></a><br><sub>社区作品 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/zh-CN/snowballs-and-snowmen.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/zh-CN/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Run</b></a><br><sub>社区作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-CN/rooster-run.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/zh-CN/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="可玩的渔村与渡轮" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>可玩的渔村与渡轮</b></a><br><sub>社区作品 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/zh-CN/fishing-village-ferry.md">查看案例详情</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/zh-CN/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="雪景球" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>雪景球</b></a><br><sub>社区作品 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/zh-CN/snow-globe-studies.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/zh-CN/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="三视图转毛球模型" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>三视图转毛球模型</b></a><br><sub>社区作品 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/zh-CN/turnaround-to-furball.md">查看案例详情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/zh-CN/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="交互式 3D 耳机商品页" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>交互式 3D 耳机商品页</b></a><br><sub>社区作品 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/zh-CN/headphone-product-page.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/zh-CN/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="相机 3D 爆炸图对比" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>相机 3D 爆炸图对比</b></a><br><sub>社区作品 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/zh-CN/camera-exploded-view-comparison.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/zh-CN/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="鹈鹕骑车 SVG" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>鹈鹕骑车 SVG</b></a><br><sub>社区作品 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/zh-CN/pelican-svg-evaluation.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/zh-CN/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="数据分析问答" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>数据分析问答</b></a><br><sub>社区作品 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/zh-CN/data-analysis-evaluation.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/zh-CN/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysis 基准评测" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysis 基准评测</b></a><br><sub>社区作品 · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/zh-CN/artificial-analysis-index-evaluation.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/zh-CN/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="游戏策划案盲审基准" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>游戏策划案盲审基准</b></a><br><sub>社区作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-CN/game-design-review-benchmark.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/zh-CN/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go 会话额度实测" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go 会话额度实测</b></a><br><sub>社区作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-CN/opencode-go-usage-measurement.md">查看案例详情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

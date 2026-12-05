@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**77** cases · Official showcase 14 · Community cases 63
+**87** cases · Official showcase 14 · Community cases 73
 
 ### MiniMax M4 launch film
 
@@ -38,6 +38,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 
 ## News
 
+- **2026-12-05** · Added 10 source-linked cases from X, covering interactive demos and reported evaluations.
 - **2026-12-04** · First release with source-linked demos, early-access reports and the EvoLink launch film.
 - **2026-12-04** · Added 61 source-linked community cases from X and Hacker News.
 
@@ -49,13 +50,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (21)
+- [Code to Video](#code-to-video) (23)
 - [Software Engineering](#software-engineering) (2)
 - [3D Modeling](#3d-modeling) (4)
-- [Interactive Websites](#interactive-web) (16)
-- [Games](#games) (17)
-- [Product and Science Visualization](#product-visualization) (15)
-- [Workflows and Evaluations](#evaluations) (2)
+- [Interactive Websites](#interactive-web) (18)
+- [Games](#games) (18)
+- [Product and Science Visualization](#product-visualization) (17)
+- [Workflows and Evaluations](#evaluations) (5)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -98,6 +99,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor Construction" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor Construction</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/voxel-manor-construction.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Emperor on a Coin-Operated Ride" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Emperor on a Coin-Operated Ride</b></a><br><sub>Community case · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/emperor-coin-ride-animation.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Two Pelicans Through Art History" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Two Pelicans Through Art History</b></a><br><sub>Community case · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/pelicans-through-art-history.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="3D Fox Animation Comparison" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>3D Fox Animation Comparison</b></a><br><sub>Community case · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/fox-animation-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Rotating Papercraft Pelican Diorama" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Rotating Papercraft Pelican Diorama</b></a><br><sub>Community case · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/rotating-papercraft-pelican.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Browser Kaleidoscope" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Browser Kaleidoscope</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/browser-kaleidoscope.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Sakura Express 3D Scene Comparison" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Sakura Express 3D Scene Comparison</b></a><br><sub>Community case · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/sakura-express-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D City Promenade Comparison" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D City Promenade Comparison</b></a><br><sub>Community case · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/3d-city-promenade.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Snowballs and Snowmen" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Snowballs and Snowmen</b></a><br><sub>Community case · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/snowballs-and-snowmen.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Run</b></a><br><sub>Community case · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/rooster-run.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Playable Fishing Village and Ferry" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Playable Fishing Village and Ferry</b></a><br><sub>Community case · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/fishing-village-ferry.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Snow Globe Studies" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Snow Globe Studies</b></a><br><sub>Community case · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/snow-globe-studies.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Furball from Three Reference Views" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Furball from Three Reference Views</b></a><br><sub>Community case · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/turnaround-to-furball.md">Open case details</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Interactive 3D Headphone Product Page" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Interactive 3D Headphone Product Page</b></a><br><sub>Community case · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/headphone-product-page.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Camera Exploded View Comparison" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Camera Exploded View Comparison</b></a><br><sub>Community case · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/camera-exploded-view-comparison.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG Evaluation" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG Evaluation</b></a><br><sub>Community case · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/pelican-svg-evaluation.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Data Analysis Question Answering" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Data Analysis Question Answering</b></a><br><sub>Community case · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/data-analysis-evaluation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysis Benchmark Evaluation" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysis Benchmark Evaluation</b></a><br><sub>Community case · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/artificial-analysis-index-evaluation.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Blind Game Design Review Benchmark" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Blind Game Design Review Benchmark</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/game-design-review-benchmark.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go Session Usage Measurement" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go Session Usage Measurement</b></a><br><sub>Community case · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/opencode-go-usage-measurement.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

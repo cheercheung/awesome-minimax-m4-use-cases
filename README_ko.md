@@ -16,7 +16,7 @@
 
 개발자와 크리에이티브 코더를 위한 MiniMax M4 활용 사례 모음입니다. 원본 영상, 인터랙티브 데모와 제작자 기록을 볼 수 있습니다.
 
-**77** 개 사례 · 공식 데모 14 · 커뮤니티 사례 63
+**87** 개 사례 · 공식 데모 14 · 커뮤니티 사례 73
 
 ### MiniMax M4 출시 영상
 
@@ -38,6 +38,7 @@
 
 ## 업데이트
 
+- **2026-12-05** · X 출처가 있는 사례 10개를 추가했습니다. 인터랙티브 데모와 공개된 평가 결과를 담았습니다.
 - **2026-12-04** · 공식 데모, 사전 체험 사례와 EvoLink 출시 영상을 담은 첫 공개입니다.
 - **2026-12-04** · X와 Hacker News 출처가 있는 커뮤니티 사례 61개를 추가했습니다.
 
@@ -49,13 +50,13 @@
 - [빠른 시작](#quick-start)
 - [업데이트](#news)
 - [목차](#menu)
-- [코드로 영상 제작](#code-to-video) (21)
+- [코드로 영상 제작](#code-to-video) (23)
 - [소프트웨어 엔지니어링](#software-engineering) (2)
 - [3D 모델링](#3d-modeling) (4)
-- [인터랙티브 웹사이트](#interactive-web) (16)
-- [게임](#games) (17)
-- [제품과 과학의 시각화](#product-visualization) (15)
-- [워크플로와 평가](#evaluations) (2)
+- [인터랙티브 웹사이트](#interactive-web) (18)
+- [게임](#games) (18)
+- [제품과 과학의 시각화](#product-visualization) (17)
+- [워크플로와 평가](#evaluations) (5)
 - [관련 저장소](#related-repositories)
 - [감사의 말](#acknowledge)
 
@@ -98,6 +99,11 @@
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/ko/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor 건설" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor 건설</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/voxel-manor-construction.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/ko/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="황제가 동전으로 운전하는 여행" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>황제가 동전으로 운전하는 여행</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ko/emperor-coin-ride-animation.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/ko/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="두 개의 펠리칸은 예술 역사를 통해" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>두 개의 펠리칸은 예술 역사를 통해</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ko/pelicans-through-art-history.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/ko/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="여우 3D 애니메이션 비교" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>여우 3D 애니메이션 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/ko/fox-animation-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/ko/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="자전거를 타는 펠리컨의 회전 종이 디오라마" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>자전거를 타는 펠리컨의 회전 종이 디오라마</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/ko/rotating-papercraft-pelican.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/ko/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="브라우저 카일리도스코프" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>브라우저 카일리도스코프</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/browser-kaleidoscope.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/ko/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="사쿠라 익스프레스 3D 장면 비교" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>사쿠라 익스프레스 3D 장면 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/ko/sakura-express-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/ko/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="도심 산책로 3D 장면 비교" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>도심 산책로 3D 장면 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ko/3d-city-promenade.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/ko/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="눈덩이와 눈사람" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>눈덩이와 눈사람</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/ko/snowballs-and-snowmen.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/ko/rooster-run.md"><img src="assets/rooster-run.gif" alt="루스테르 런" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>루스테르 런</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/rooster-run.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/ko/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="어촌 마을을 탐험하고 페리를 타는 게임" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>어촌 마을을 탐험하고 페리를 타는 게임</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/ko/fishing-village-ferry.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/ko/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="스노우 글로브 연구" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>스노우 글로브 연구</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/ko/snow-globe-studies.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/ko/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="세 방향 참고 이미지로 만든 털뭉치" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>세 방향 참고 이미지로 만든 털뭉치</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/ko/turnaround-to-furball.md">사례 상세 보기</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/ko/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="헤드폰을 둘러볼 수 있는 인터랙티브 3D 상품 페이지" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>헤드폰을 둘러볼 수 있는 인터랙티브 3D 상품 페이지</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/ko/headphone-product-page.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/ko/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="카메라 3D 분해도 비교" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>카메라 3D 분해도 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ko/camera-exploded-view-comparison.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/ko/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG 평가" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/ko/pelican-svg-evaluation.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/ko/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="데이터 분석 질의응답" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>데이터 분석 질의응답</b></a><br><sub>커뮤니티 사례 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/ko/data-analysis-evaluation.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/ko/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysis 벤치마크 평가" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysis 벤치마크 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/ko/artificial-analysis-index-evaluation.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/ko/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="게임 기획안 블라인드 평가" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>게임 기획안 블라인드 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/game-design-review-benchmark.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/ko/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go 사용 한도 실측" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go 사용 한도 실측</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/opencode-go-usage-measurement.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

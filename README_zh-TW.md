@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**77** 個案例 · 官方展示 14 · 社群案例 63
+**87** 個案例 · 官方展示 14 · 社群案例 73
 
 ### MiniMax M4 上線宣傳片
 
@@ -38,6 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
+- **2026-12-05** · 新增 10 個有 X 原始出處的案例，涵蓋互動展示和公開評測。
 - **2026-12-04** · 首版收錄來源可追溯的展示、社群早期測試與 EvoLink 上線宣傳片。
 - **2026-12-04** · 補錄來自 X 與 Hacker News 的 61 個社群案例。
 
@@ -49,13 +50,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (21)
+- [程式碼生成影片](#code-to-video) (23)
 - [軟體工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [互動網站](#interactive-web) (16)
-- [遊戲](#games) (17)
-- [產品與科學視覺化](#product-visualization) (15)
-- [工作任務與同題評測](#evaluations) (2)
+- [互動網站](#interactive-web) (18)
+- [遊戲](#games) (18)
+- [產品與科學視覺化](#product-visualization) (17)
+- [工作任務與同題評測](#evaluations) (5)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -98,6 +99,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/zh-TW/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="中式莊園建造動畫" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>中式莊園建造動畫</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/voxel-manor-construction.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/zh-TW/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="秦始皇騎喜羊羊搖搖車" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>秦始皇騎喜羊羊搖搖車</b></a><br><sub>社群作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-TW/emperor-coin-ride-animation.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/zh-TW/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="雙鵜鶘穿越藝術史" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>雙鵜鶘穿越藝術史</b></a><br><sub>社群作品 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/zh-TW/pelicans-through-art-history.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/zh-TW/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="狐狸 3D 動畫對比" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>狐狸 3D 動畫對比</b></a><br><sub>社群作品 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/zh-TW/fox-animation-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/zh-TW/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="旋轉紙藝鵜鶘微縮景觀" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>旋轉紙藝鵜鶘微縮景觀</b></a><br><sub>社群作品 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/zh-TW/rotating-papercraft-pelican.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/zh-TW/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="網頁萬花筒" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>網頁萬花筒</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/browser-kaleidoscope.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/zh-TW/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="櫻花列車 3D 場景對比" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>櫻花列車 3D 場景對比</b></a><br><sub>社群作品 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/zh-TW/sakura-express-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/zh-TW/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D 城市步道對比" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D 城市步道對比</b></a><br><sub>社群作品 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/zh-TW/3d-city-promenade.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/zh-TW/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="雪球與雪人" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>雪球與雪人</b></a><br><sub>社群作品 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/zh-TW/snowballs-and-snowmen.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/zh-TW/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Run</b></a><br><sub>社群作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-TW/rooster-run.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/zh-TW/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="可玩的漁村與渡輪" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>可玩的漁村與渡輪</b></a><br><sub>社群作品 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/zh-TW/fishing-village-ferry.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/zh-TW/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="雪景球" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>雪景球</b></a><br><sub>社群作品 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/zh-TW/snow-globe-studies.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/zh-TW/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="三檢視轉毛球模型" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>三檢視轉毛球模型</b></a><br><sub>社群作品 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/zh-TW/turnaround-to-furball.md">查看案例詳情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/zh-TW/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="互動式 3D 耳機商品頁" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>互動式 3D 耳機商品頁</b></a><br><sub>社群作品 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/zh-TW/headphone-product-page.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/zh-TW/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="相機 3D 爆炸圖對比" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>相機 3D 爆炸圖對比</b></a><br><sub>社群作品 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/zh-TW/camera-exploded-view-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/zh-TW/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="鵜鶘騎車 SVG" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>鵜鶘騎車 SVG</b></a><br><sub>社群作品 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/zh-TW/pelican-svg-evaluation.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/zh-TW/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="資料分析問答" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>資料分析問答</b></a><br><sub>社群作品 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/zh-TW/data-analysis-evaluation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/zh-TW/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysis 基準評測" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysis 基準評測</b></a><br><sub>社群作品 · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/zh-TW/artificial-analysis-index-evaluation.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/zh-TW/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="遊戲策劃案盲審基準" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>遊戲策劃案盲審基準</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/game-design-review-benchmark.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/zh-TW/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go 會話額度實測" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go 會話額度實測</b></a><br><sub>社群作品 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/zh-TW/opencode-go-usage-measurement.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

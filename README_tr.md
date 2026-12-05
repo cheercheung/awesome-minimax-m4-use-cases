@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**77** örnek · Resmî demo 14 · Topluluk örnekleri 63
+**87** örnek · Resmî demo 14 · Topluluk örnekleri 73
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-05** · Etkileşimli demoları ve yayımlanmış değerlendirmeleri kapsayan, X kaynaklı 10 örnek eklendi.
 - **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve EvoLink lansman filmi yer alır.
 - **2026-12-04** · X ve Hacker News kaynaklı 61 topluluk örneği eklendi.
 
@@ -49,13 +50,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (21)
+- [Kodla video](#code-to-video) (23)
 - [Yazılım mühendisliği](#software-engineering) (2)
 - [3B modelleme](#3d-modeling) (4)
-- [Etkileşimli web siteleri](#interactive-web) (16)
-- [Oyunlar](#games) (17)
-- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (15)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (2)
+- [Etkileşimli web siteleri](#interactive-web) (18)
+- [Oyunlar](#games) (18)
+- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (17)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (5)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -98,6 +99,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/tr/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor İnşaat" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor İnşaat</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/voxel-manor-construction.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/tr/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="Emperor on a Coin-Operated Ride (Mülkiyet Operasyonu)" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>Emperor on a Coin-Operated Ride (Mülkiyet Operasyonu)</b></a><br><sub>Topluluk örneği · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/tr/emperor-coin-ride-animation.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/tr/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Sanat Tarihiyle İki Pelicans" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Sanat Tarihiyle İki Pelicans</b></a><br><sub>Topluluk örneği · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/tr/pelicans-through-art-history.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/tr/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="3D tilki animasyonu karşılaştırması" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>3D tilki animasyonu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/tr/fox-animation-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/tr/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Bisikletli pelikanın dönen kâğıt dioraması" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Bisikletli pelikanın dönen kâğıt dioraması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/tr/rotating-papercraft-pelican.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/tr/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Kaleidoskopi Kullanıcı" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Kaleidoskopi Kullanıcı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/browser-kaleidoscope.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/tr/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Sakura Express 3D sahne karşılaştırması" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Sakura Express 3D sahne karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/tr/sakura-express-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/tr/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D şehir gezinti yolu karşılaştırması" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D şehir gezinti yolu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/tr/3d-city-promenade.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/tr/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Kar topları ve kardan adamlar" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Kar topları ve kardan adamlar</b></a><br><sub>Topluluk örneği · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/tr/snowballs-and-snowmen.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/tr/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Yürüyüş" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Yürüyüş</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/rooster-run.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/tr/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Oynanabilir balıkçı köyü ve feribot" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Oynanabilir balıkçı köyü ve feribot</b></a><br><sub>Topluluk örneği · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/tr/fishing-village-ferry.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/tr/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Snow Globe Araştırmaları" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Snow Globe Araştırmaları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/tr/snow-globe-studies.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/tr/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Üç referans görünümünden tüylü karakter" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Üç referans görünümünden tüylü karakter</b></a><br><sub>Topluluk örneği · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/tr/turnaround-to-furball.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/tr/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Etkileşimli 3D kulaklık ürün sayfası" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Etkileşimli 3D kulaklık ürün sayfası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/tr/headphone-product-page.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/tr/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Fotoğraf makinesi parçalarının 3D gösterimi" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Fotoğraf makinesi parçalarının 3D gösterimi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/tr/camera-exploded-view-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/tr/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Pelican SVG Değerlendirmesi" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Pelican SVG Değerlendirmesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/tr/pelican-svg-evaluation.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/tr/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Veri analizi sorularını yanıtlama" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Veri analizi sorularını yanıtlama</b></a><br><sub>Topluluk örneği · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/tr/data-analysis-evaluation.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/tr/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysis kıyaslama sonuçları" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysis kıyaslama sonuçları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/tr/artificial-analysis-index-evaluation.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/tr/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Oyun tasarımı kör değerlendirmesi" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Oyun tasarımı kör değerlendirmesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/game-design-review-benchmark.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/tr/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go kullanım kotası ölçümü" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go kullanım kotası ölçümü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/opencode-go-usage-measurement.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

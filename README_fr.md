@@ -16,7 +16,7 @@
 
 Des cas d’usage de MiniMax M4 accompagnés de vidéos originales, de démos interactives et de notes pour les développeurs et les créateurs.
 
-**77** cas · Démo officielle 14 · Cas de la communauté 63
+**87** cas · Démo officielle 14 · Cas de la communauté 73
 
 ### Vidéo de lancement de MiniMax M4
 
@@ -38,6 +38,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 
 ## Actualités
 
+- **2026-12-05** · Ajout de 10 cas sourcés sur X, dont des démonstrations interactives et des évaluations publiées.
 - **2026-12-04** · Première édition avec des démos, des essais en accès anticipé et la vidéo de lancement d’EvoLink.
 - **2026-12-04** · Ajout de 61 cas de la communauté sourcés sur X et Hacker News.
 
@@ -49,13 +50,13 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 - [Démarrage rapide](#quick-start)
 - [Actualités](#news)
 - [Sommaire](#menu)
-- [Vidéo par le code](#code-to-video) (21)
+- [Vidéo par le code](#code-to-video) (23)
 - [Génie logiciel](#software-engineering) (2)
 - [Modélisation 3D](#3d-modeling) (4)
-- [Sites web interactifs](#interactive-web) (16)
-- [Jeux](#games) (17)
-- [Visualisation de produits et de sciences](#product-visualization) (15)
-- [Flux de travail et évaluations](#evaluations) (2)
+- [Sites web interactifs](#interactive-web) (18)
+- [Jeux](#games) (18)
+- [Visualisation de produits et de sciences](#product-visualization) (17)
+- [Flux de travail et évaluations](#evaluations) (5)
 - [Dépôts associés](#related-repositories)
 - [Remerciements](#acknowledge)
 
@@ -98,6 +99,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/fr/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Construction de Voxel Manor" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Construction de Voxel Manor</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/fr/voxel-manor-construction.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/fr/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="L&#x27;empereur sur une course monétaire" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>L&#x27;empereur sur une course monétaire</b></a><br><sub>Cas de la communauté · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/fr/emperor-coin-ride-animation.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/fr/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="Deux pelicans à travers l&#x27;histoire de l&#x27;art" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>Deux pelicans à travers l&#x27;histoire de l&#x27;art</b></a><br><sub>Cas de la communauté · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/fr/pelicans-through-art-history.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/fr/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="Comparaison d’animations 3D d’un renard" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>Comparaison d’animations 3D d’un renard</b></a><br><sub>Cas de la communauté · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/fr/fox-animation-comparison.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/fr/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Diorama tournant en papier avec un pélican" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Diorama tournant en papier avec un pélican</b></a><br><sub>Cas de la communauté · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/fr/rotating-papercraft-pelican.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/fr/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="Le navigateur Kaleidoscope" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>Le navigateur Kaleidoscope</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/fr/browser-kaleidoscope.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/fr/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Comparaison de scènes 3D du Sakura Express" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Comparaison de scènes 3D du Sakura Express</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/fr/sakura-express-comparison.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/fr/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="Comparaison de promenades urbaines en 3D" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>Comparaison de promenades urbaines en 3D</b></a><br><sub>Cas de la communauté · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/fr/3d-city-promenade.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/fr/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="Boules et bonshommes de neige" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>Boules et bonshommes de neige</b></a><br><sub>Cas de la communauté · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/fr/snowballs-and-snowmen.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/fr/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rousseau Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rousseau Run</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/fr/rooster-run.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/fr/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Village de pêcheurs et ferry dans un jeu" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Village de pêcheurs et ferry dans un jeu</b></a><br><sub>Cas de la communauté · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/fr/fishing-village-ferry.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/fr/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="Les études du Globe de neige" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>Les études du Globe de neige</b></a><br><sub>Cas de la communauté · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/fr/snow-globe-studies.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/fr/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="Créature à fourrure d’après trois vues" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>Créature à fourrure d’après trois vues</b></a><br><sub>Cas de la communauté · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/fr/turnaround-to-furball.md">Ouvrir la fiche</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/fr/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Fiche produit interactive pour un casque en 3D" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Fiche produit interactive pour un casque en 3D</b></a><br><sub>Cas de la communauté · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/fr/headphone-product-page.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/fr/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Comparaison de vues éclatées d’un appareil photo" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Comparaison de vues éclatées d’un appareil photo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/fr/camera-exploded-view-comparison.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/fr/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="Évaluation du SVG Pelican" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>Évaluation du SVG Pelican</b></a><br><sub>Cas de la communauté · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/fr/pelican-svg-evaluation.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/fr/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="Questions-réponses en analyse de données" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>Questions-réponses en analyse de données</b></a><br><sub>Cas de la communauté · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/fr/data-analysis-evaluation.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/fr/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Évaluation d’Artificial Analysis" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Évaluation d’Artificial Analysis</b></a><br><sub>Cas de la communauté · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/fr/artificial-analysis-index-evaluation.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/fr/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Évaluation à l’aveugle de la conception de jeux" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Évaluation à l’aveugle de la conception de jeux</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/fr/game-design-review-benchmark.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/fr/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="Mesure du quota utilisé dans OpenCode Go" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>Mesure du quota utilisé dans OpenCode Go</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/fr/opencode-go-usage-measurement.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

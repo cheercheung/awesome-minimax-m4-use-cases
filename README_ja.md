@@ -16,7 +16,7 @@
 
 開発者とクリエイティブコーダーに向けた MiniMax M4 の活用事例集です。元の動画、操作できるデモ、制作者の記録を掲載しています。
 
-**77** 件の事例 · 公式デモ 14 · コミュニティ事例 63
+**87** 件の事例 · 公式デモ 14 · コミュニティ事例 73
 
 ### MiniMax M4 リリース動画
 
@@ -38,6 +38,7 @@
 
 ## 更新情報
 
+- **2026-12-05** · X の出典付き事例を 10 件追加しました。インタラクティブなデモや、公開された評価結果を収録しています。
 - **2026-12-04** · 公式デモ、先行利用の事例、EvoLink のリリース動画を収録した初版です。
 - **2026-12-04** · X と Hacker News の出典を付けたコミュニティ事例を 61 件追加しました。
 
@@ -49,13 +50,13 @@
 - [クイックスタート](#quick-start)
 - [更新情報](#news)
 - [目次](#menu)
-- [コードによる動画制作](#code-to-video) (21)
+- [コードによる動画制作](#code-to-video) (23)
 - [ソフトウェア開発](#software-engineering) (2)
 - [3D モデリング](#3d-modeling) (4)
-- [インタラクティブなウェブサイト](#interactive-web) (16)
-- [ゲーム](#games) (17)
-- [製品・科学のビジュアライゼーション](#product-visualization) (15)
-- [作業フローと評価](#evaluations) (2)
+- [インタラクティブなウェブサイト](#interactive-web) (18)
+- [ゲーム](#games) (18)
+- [製品・科学のビジュアライゼーション](#product-visualization) (17)
+- [作業フローと評価](#evaluations) (5)
 - [関連リポジトリ](#related-repositories)
 - [謝辞](#acknowledge)
 
@@ -98,6 +99,11 @@
 <td width="33%" valign="top"><a id="case-73"></a><a href="cases/ja/voxel-manor-construction.md"><img src="assets/voxel-manor-construction.gif" alt="Voxel Manor 建設" width="100%"></a><br><a href="https://x.com/leo114119/status/2128426264000422345"><b>Voxel Manor 建設</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/voxel-manor-construction.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-74"></a><a href="cases/ja/emperor-coin-ride-animation.md"><img src="assets/emperor-coin-ride-animation.gif" alt="コインで運行されたライドの皇帝" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2128651427119796379"><b>コインで運行されたライドの皇帝</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ja/emperor-coin-ride-animation.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-75"></a><a href="cases/ja/pelicans-through-art-history.md"><img src="assets/pelicans-through-art-history.gif" alt="芸術史を通して2つのペリカン" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2128404639720878193"><b>芸術史を通して2つのペリカン</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/NFT_Chen">NFT_Chen</a></sub><br><a href="cases/ja/pelicans-through-art-history.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="cases/ja/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="キツネの3Dアニメーション比較" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>キツネの3Dアニメーション比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/ja/fox-animation-comparison.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="cases/ja/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="自転車に乗るペリカンの回転ペーパージオラマ" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>自転車に乗るペリカンの回転ペーパージオラマ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/ja/rotating-papercraft-pelican.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -162,8 +168,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-42"></a><a href="cases/ja/browser-kaleidoscope.md"><img src="assets/browser-kaleidoscope.gif" alt="ブラウザ カレイドスコープ" width="100%"></a><br><a href="https://x.com/leo114119/status/2128435323730591917"><b>ブラウザ カレイドスコープ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/browser-kaleidoscope.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="cases/ja/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="サクラ・エクスプレスの3Dシーン比較" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>サクラ・エクスプレスの3Dシーン比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/ja/sakura-express-comparison.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-81"></a><a href="cases/ja/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D都市遊歩道の比較" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D都市遊歩道の比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ja/3d-city-promenade.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -200,7 +206,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-28"></a><a href="cases/ja/snowballs-and-snowmen.md"><img src="assets/snowballs-and-snowmen.gif" alt="雪玉と雪だるま" width="100%"></a><br><a href="https://x.com/k2sbhai/status/2128372587285901651"><b>雪玉と雪だるま</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/k2sbhai">k2sbhai</a></sub><br><a href="cases/ja/snowballs-and-snowmen.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/ja/rooster-run.md"><img src="assets/rooster-run.gif" alt="ルーサー Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>ルーサー Run</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ja/rooster-run.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="cases/ja/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="漁村を歩いてフェリーに乗るゲーム" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>漁村を歩いてフェリーに乗るゲーム</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/ja/fishing-village-ferry.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -234,6 +240,11 @@
 <td width="33%" valign="top"><a id="case-56"></a><a href="cases/ja/snow-globe-studies.md"><img src="assets/snow-globe-studies.gif" alt="スノーグローブ研究" width="100%"></a><br><a href="https://x.com/CommandCodeAI/status/2128615551941652583"><b>スノーグローブ研究</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/CommandCodeAI">CommandCodeAI</a></sub><br><a href="cases/ja/snow-globe-studies.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-57"></a><a href="cases/ja/turnaround-to-furball.md"><img src="assets/turnaround-to-furball.gif" alt="三面図から作る毛玉キャラクター" width="100%"></a><br><a href="https://x.com/xbquan/status/2128491323544174796"><b>三面図から作る毛玉キャラクター</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/xbquan">xbquan</a></sub><br><a href="cases/ja/turnaround-to-furball.md">事例の詳細を見る</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="cases/ja/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="ヘッドホンのインタラクティブな3D商品ページ" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>ヘッドホンのインタラクティブな3D商品ページ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/ja/headphone-product-page.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="cases/ja/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="カメラの3D分解図の比較" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>カメラの3D分解図の比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ja/camera-exploded-view-comparison.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -244,6 +255,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-76"></a><a href="cases/ja/pelican-svg-evaluation.md"><img src="assets/pelican-svg-evaluation.webp" alt="ペリカン SVG 評価" width="100%"></a><br><a href="https://x.com/YxzRainy/status/2128494807454724529"><b>ペリカン SVG 評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/YxzRainy">YxzRainy</a></sub><br><a href="cases/ja/pelican-svg-evaluation.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-77"></a><a href="cases/ja/data-analysis-evaluation.md"><img src="assets/data-analysis-evaluation.webp" alt="データ分析の質問応答" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50752347"><b>データ分析の質問応答</b></a><br><sub>コミュニティ事例 · <a href="https://news.ycombinator.com/user?id=chriddyp">chriddyp</a></sub><br><a href="cases/ja/data-analysis-evaluation.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="cases/ja/artificial-analysis-index-evaluation.md"><img src="assets/artificial-analysis-index-evaluation.webp" alt="Artificial Analysisのベンチマーク評価" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2128949346867843393"><b>Artificial Analysisのベンチマーク評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ArtificialAnlys">ArtificialAnlys</a></sub><br><a href="cases/ja/artificial-analysis-index-evaluation.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-86"></a><a href="cases/ja/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="ゲームデザイン批評のブラインド評価" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>ゲームデザイン批評のブラインド評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/game-design-review-benchmark.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="cases/ja/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Goの利用枠の実測" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Goの利用枠の実測</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/opencode-go-usage-measurement.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
