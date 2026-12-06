@@ -16,7 +16,7 @@
 
 개발자와 크리에이티브 코더를 위한 MiniMax M4 활용 사례 모음입니다. 원본 영상, 인터랙티브 데모와 제작자 기록을 볼 수 있습니다.
 
-**87** 개 사례 · 공식 데모 14 · 커뮤니티 사례 73
+**97** 개 사례 · 공식 데모 14 · 커뮤니티 사례 83
 
 ### MiniMax M4 출시 영상
 
@@ -38,6 +38,7 @@
 
 ## 업데이트
 
+- **2026-12-06** · 원본 출처가 있는 사례 10개를 추가했습니다. 코딩 실험, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-05** · X 출처가 있는 사례 10개를 추가했습니다. 인터랙티브 데모와 공개된 평가 결과를 담았습니다.
 - **2026-12-04** · 공식 데모, 사전 체험 사례와 EvoLink 출시 영상을 담은 첫 공개입니다.
 - **2026-12-04** · X와 Hacker News 출처가 있는 커뮤니티 사례 61개를 추가했습니다.
@@ -50,13 +51,13 @@
 - [빠른 시작](#quick-start)
 - [업데이트](#news)
 - [목차](#menu)
-- [코드로 영상 제작](#code-to-video) (23)
+- [코드로 영상 제작](#code-to-video) (25)
 - [소프트웨어 엔지니어링](#software-engineering) (2)
 - [3D 모델링](#3d-modeling) (4)
-- [인터랙티브 웹사이트](#interactive-web) (18)
-- [게임](#games) (18)
-- [제품과 과학의 시각화](#product-visualization) (17)
-- [워크플로와 평가](#evaluations) (5)
+- [인터랙티브 웹사이트](#interactive-web) (22)
+- [게임](#games) (19)
+- [제품과 과학의 시각화](#product-visualization) (18)
+- [워크플로와 평가](#evaluations) (7)
 - [관련 저장소](#related-repositories)
 - [감사의 말](#acknowledge)
 
@@ -103,6 +104,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-82"></a><a href="cases/ko/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="여우 3D 애니메이션 비교" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>여우 3D 애니메이션 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/ko/fox-animation-comparison.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-84"></a><a href="cases/ko/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="자전거를 타는 펠리컨의 회전 종이 디오라마" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>자전거를 타는 펠리컨의 회전 종이 디오라마</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/ko/rotating-papercraft-pelican.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="cases/ko/meaning-of-life-code-film.md"><img src="assets/meaning-of-life-code-film.gif" alt="삶의 의미를 다룬 코드 단편 영화" width="100%"></a><br><a href="https://x.com/Av1dlive/status/2128796018934489089"><b>삶의 의미를 다룬 코드 단편 영화</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Av1dlive">Av1dlive</a></sub><br><a href="cases/ko/meaning-of-life-code-film.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-94"></a><a href="cases/ko/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="단일 HTML 파일로 만든 겨울 장터" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>단일 HTML 파일로 만든 겨울 장터</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/ko/frost-fair-single-html-film.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -171,6 +177,16 @@
 <td width="33%" valign="top"><a id="case-80"></a><a href="cases/ko/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="사쿠라 익스프레스 3D 장면 비교" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>사쿠라 익스프레스 3D 장면 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/ko/sakura-express-comparison.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-81"></a><a href="cases/ko/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="도심 산책로 3D 장면 비교" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>도심 산책로 3D 장면 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ko/3d-city-promenade.md">사례 상세 보기</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="cases/ko/lcars-reference-image-to-html.md"><img src="assets/lcars-reference-image-to-html.webp" alt="LCARS 참조 이미지를 HTML로 변환" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50757924"><b>LCARS 참조 이미지를 HTML로 변환</b></a><br><sub>커뮤니티 사례 · <a href="https://news.ycombinator.com/user?id=jjcm">jjcm</a></sub><br><a href="cases/ko/lcars-reference-image-to-html.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="cases/ko/firefly-house-day-night.md"><img src="assets/firefly-house-day-night.gif" alt="반딧불이 숲속 집의 낮과 밤 전환" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128785417562710390"><b>반딧불이 숲속 집의 낮과 밤 전환</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ko/firefly-house-day-night.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="cases/ko/notre-dame-street-lighting.md"><img src="assets/notre-dame-street-lighting.gif" alt="노트르담 옆 거리의 아침부터 저녁까지" width="100%"></a><br><a href="https://x.com/maren_arc/status/2129252746536649080"><b>노트르담 옆 거리의 아침부터 저녁까지</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/maren_arc">maren_arc</a></sub><br><a href="cases/ko/notre-dame-street-lighting.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="cases/ko/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="날씨를 조절할 수 있는 병 속 바다" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>날씨를 조절할 수 있는 병 속 바다</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ko/bottled-ocean-weather-controls.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -208,6 +224,11 @@
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/ko/rooster-run.md"><img src="assets/rooster-run.gif" alt="루스테르 런" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>루스테르 런</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/rooster-run.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-79"></a><a href="cases/ko/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="어촌 마을을 탐험하고 페리를 타는 게임" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>어촌 마을을 탐험하고 페리를 타는 게임</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/ko/fishing-village-ferry.md">사례 상세 보기</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="cases/ko/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="젤리 곰 바텐더 물리 효과 테스트" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>젤리 곰 바텐더 물리 효과 테스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ko/gummy-bear-bartender-physics.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -243,7 +264,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-78"></a><a href="cases/ko/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="헤드폰을 둘러볼 수 있는 인터랙티브 3D 상품 페이지" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>헤드폰을 둘러볼 수 있는 인터랙티브 3D 상품 페이지</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/ko/headphone-product-page.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/ko/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="카메라 3D 분해도 비교" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>카메라 3D 분해도 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ko/camera-exploded-view-comparison.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="cases/ko/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="3D 농장 장면 비교" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>3D 농장 장면 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ko/farm-scene-comparison.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -260,6 +281,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-86"></a><a href="cases/ko/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="게임 기획안 블라인드 평가" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>게임 기획안 블라인드 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/game-design-review-benchmark.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-87"></a><a href="cases/ko/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go 사용 한도 실측" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go 사용 한도 실측</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/opencode-go-usage-measurement.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="cases/ko/scheduler-and-file-move-failure.md"><img src="assets/scheduler-and-file-move-failure.webp" alt="예약 작업 설정과 파일 이동 실패" width="100%"></a><br><a href="https://x.com/leo114119/status/2128865455200989531"><b>예약 작업 설정과 파일 이동 실패</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ko/scheduler-and-file-move-failure.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="cases/ko/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="두 저장소의 버그 수정 평가" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>두 저장소의 버그 수정 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/ko/two-repository-bug-fix-benchmark.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

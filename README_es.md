@@ -16,7 +16,7 @@
 
 Casos de uso de MiniMax M4 con vídeos originales, demos interactivas y notas para quienes desarrollan software o crean con código.
 
-**87** casos · Demo oficial 14 · Casos de la comunidad 73
+**97** casos · Demo oficial 14 · Casos de la comunidad 83
 
 ### Vídeo de lanzamiento de MiniMax M4
 
@@ -38,6 +38,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 
 ## Novedades
 
+- **2026-12-06** · Añadidos 10 casos con fuentes originales, entre pruebas de programación, demos interactivas y cortos hechos con código.
 - **2026-12-05** · Añadidos 10 casos con fuentes en X, entre demostraciones interactivas y evaluaciones publicadas.
 - **2026-12-04** · Primera edición con demos, pruebas de acceso anticipado y el vídeo de lanzamiento de EvoLink.
 - **2026-12-04** · Se añadieron 61 casos de la comunidad con fuentes en X y Hacker News.
@@ -50,13 +51,13 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 - [Inicio rápido](#quick-start)
 - [Novedades](#news)
 - [Índice](#menu)
-- [Vídeo con código](#code-to-video) (23)
+- [Vídeo con código](#code-to-video) (25)
 - [Ingeniería de software](#software-engineering) (2)
 - [Modelado 3D](#3d-modeling) (4)
-- [Sitios web interactivos](#interactive-web) (18)
-- [Juegos](#games) (18)
-- [Visualización de productos y ciencia](#product-visualization) (17)
-- [Flujos de trabajo y evaluaciones](#evaluations) (5)
+- [Sitios web interactivos](#interactive-web) (22)
+- [Juegos](#games) (19)
+- [Visualización de productos y ciencia](#product-visualization) (18)
+- [Flujos de trabajo y evaluaciones](#evaluations) (7)
 - [Repositorios relacionados](#related-repositories)
 - [Agradecimientos](#acknowledge)
 
@@ -103,6 +104,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-82"></a><a href="cases/es/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="Comparación de animaciones de un zorro en 3D" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>Comparación de animaciones de un zorro en 3D</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/es/fox-animation-comparison.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-84"></a><a href="cases/es/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Diorama giratorio de papel con un pelícano" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Diorama giratorio de papel con un pelícano</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/es/rotating-papercraft-pelican.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="cases/es/meaning-of-life-code-film.md"><img src="assets/meaning-of-life-code-film.gif" alt="Corto en código sobre el sentido de la vida" width="100%"></a><br><a href="https://x.com/Av1dlive/status/2128796018934489089"><b>Corto en código sobre el sentido de la vida</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Av1dlive">Av1dlive</a></sub><br><a href="cases/es/meaning-of-life-code-film.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-94"></a><a href="cases/es/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Feria helada en un único archivo HTML" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Feria helada en un único archivo HTML</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/es/frost-fair-single-html-film.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -171,6 +177,16 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-80"></a><a href="cases/es/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Comparación de escenas 3D del Sakura Express" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Comparación de escenas 3D del Sakura Express</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/es/sakura-express-comparison.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-81"></a><a href="cases/es/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="Comparación de paseos urbanos en 3D" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>Comparación de paseos urbanos en 3D</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/es/3d-city-promenade.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="cases/es/lcars-reference-image-to-html.md"><img src="assets/lcars-reference-image-to-html.webp" alt="De una imagen de referencia a HTML con LCARS" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50757924"><b>De una imagen de referencia a HTML con LCARS</b></a><br><sub>Caso de la comunidad · <a href="https://news.ycombinator.com/user?id=jjcm">jjcm</a></sub><br><a href="cases/es/lcars-reference-image-to-html.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="cases/es/firefly-house-day-night.md"><img src="assets/firefly-house-day-night.gif" alt="Casa de las luciérnagas con cambio de día a noche" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128785417562710390"><b>Casa de las luciérnagas con cambio de día a noche</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/es/firefly-house-day-night.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="cases/es/notre-dame-street-lighting.md"><img src="assets/notre-dame-street-lighting.gif" alt="Una calle junto a Notre-Dame con luz cambiante" width="100%"></a><br><a href="https://x.com/maren_arc/status/2129252746536649080"><b>Una calle junto a Notre-Dame con luz cambiante</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/maren_arc">maren_arc</a></sub><br><a href="cases/es/notre-dame-street-lighting.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="cases/es/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Un océano embotellado con control del tiempo" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Un océano embotellado con control del tiempo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/es/bottled-ocean-weather-controls.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -208,6 +224,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/es/rooster-run.md"><img src="assets/rooster-run.gif" alt="El Rooster Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>El Rooster Run</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/rooster-run.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-79"></a><a href="cases/es/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Un pueblo pesquero y un ferry en un juego" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Un pueblo pesquero y un ferry en un juego</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/es/fishing-village-ferry.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="cases/es/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Prueba de física con un oso de goma camarero" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Prueba de física con un oso de goma camarero</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/es/gummy-bear-bartender-physics.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -243,7 +264,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-78"></a><a href="cases/es/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Página interactiva de auriculares en 3D" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Página interactiva de auriculares en 3D</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/es/headphone-product-page.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/es/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Comparación de vistas despiezadas de una cámara" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Comparación de vistas despiezadas de una cámara</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/es/camera-exploded-view-comparison.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="cases/es/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="Comparación de una granja en 3D" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>Comparación de una granja en 3D</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/farm-scene-comparison.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -260,6 +281,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-86"></a><a href="cases/es/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Evaluación a ciegas de diseño de videojuegos" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Evaluación a ciegas de diseño de videojuegos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/es/game-design-review-benchmark.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-87"></a><a href="cases/es/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="Medición de la cuota en OpenCode Go" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>Medición de la cuota en OpenCode Go</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/es/opencode-go-usage-measurement.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="cases/es/scheduler-and-file-move-failure.md"><img src="assets/scheduler-and-file-move-failure.webp" alt="Fallo al configurar tareas programadas y mover archivos" width="100%"></a><br><a href="https://x.com/leo114119/status/2128865455200989531"><b>Fallo al configurar tareas programadas y mover archivos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/es/scheduler-and-file-move-failure.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="cases/es/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Corrección de errores en dos repositorios" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Corrección de errores en dos repositorios</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/es/two-repository-bug-fix-benchmark.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -136,7 +136,17 @@ def check_inventory(data):
         require(path.is_file() and path.parent==ROOT/'assets' and path.stem==row['id'] and file_hash(path)==row['preview_sha256'],f'Preview content mismatch for {row["id"]}')
         kind=row.get('preview_kind')
         if kind=='source-card':
-            require(row.get('source_platform')=='HN' and not row.get('source_video'),f'Invalid editorial preview in {row["id"]}')
+            platform=row.get('source_platform')
+            attributed=platform=='HN' or (platform=='X' and row.get('preview_label')=='Author-reported limitation')
+            require(attributed and not row.get('source_video') and not row.get('source_thumbnail'),
+                    f'Invalid editorial preview in {row["id"]}')
+        if kind=='browser-demo':
+            pages=row.get('demo_pages',[])
+            preview_source=row.get('preview_source_url')
+            require(row.get('source_platform')=='HN' and preview_source in pages
+                    and len(set(pages))==len(pages) and all(urlsplit(page).scheme=='https' for page in pages)
+                    and not row.get('source_video') and not row.get('source_thumbnail'),
+                    f'Invalid browser preview in {row["id"]}')
         if kind in ('video-excerpt','source-image'):
             require(urlsplit(row['source_thumbnail']).netloc=='pbs.twimg.com',f'Invalid source thumbnail in {row["id"]}')
         if kind=='video-excerpt':
@@ -197,7 +207,11 @@ def check_edition(data, locale, english):
             require(ANCHOR.findall(case_body)==[f'case-{item["number"]}'] and f' · {item["date"]}' in case_body,f'{detail}: incorrect stable id or source date')
             require(re.search(r'(?m)^\*\*[^\n]+\*\*$',case_body),f'{detail}: missing takeaway')
             evidence={source['source_url'] for source in item.get('related_sources',[])}
+            evidence.update(item.get('demo_pages',[]))
             require(evidence<=links(case_body),f'{detail}: missing grouped evidence link')
+            if item.get('preview_kind')=='browser-demo':
+                preview_link=f'<a href="{item["preview_source_url"]}"><img src="{prefix}{item["preview"]}" '
+                require(preview_link in case_body,f'{detail}: browser preview must link to its source')
             if locale=='en':
                 require(item.get('notes','') in case_body and item['takeaway'] in case_body,f'{detail}: source notes differ from catalog')
             else:

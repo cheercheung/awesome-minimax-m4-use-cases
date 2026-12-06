@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**87** örnek · Resmî demo 14 · Topluluk örnekleri 73
+**97** örnek · Resmî demo 14 · Topluluk örnekleri 83
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-06** · Kodlama testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-05** · Etkileşimli demoları ve yayımlanmış değerlendirmeleri kapsayan, X kaynaklı 10 örnek eklendi.
 - **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve EvoLink lansman filmi yer alır.
 - **2026-12-04** · X ve Hacker News kaynaklı 61 topluluk örneği eklendi.
@@ -50,13 +51,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (23)
+- [Kodla video](#code-to-video) (25)
 - [Yazılım mühendisliği](#software-engineering) (2)
 - [3B modelleme](#3d-modeling) (4)
-- [Etkileşimli web siteleri](#interactive-web) (18)
-- [Oyunlar](#games) (18)
-- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (17)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (5)
+- [Etkileşimli web siteleri](#interactive-web) (22)
+- [Oyunlar](#games) (19)
+- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (18)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (7)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -103,6 +104,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-82"></a><a href="cases/tr/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="3D tilki animasyonu karşılaştırması" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>3D tilki animasyonu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/tr/fox-animation-comparison.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-84"></a><a href="cases/tr/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Bisikletli pelikanın dönen kâğıt dioraması" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Bisikletli pelikanın dönen kâğıt dioraması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/tr/rotating-papercraft-pelican.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="cases/tr/meaning-of-life-code-film.md"><img src="assets/meaning-of-life-code-film.gif" alt="Hayatın anlamı üzerine kodla yapılmış kısa film" width="100%"></a><br><a href="https://x.com/Av1dlive/status/2128796018934489089"><b>Hayatın anlamı üzerine kodla yapılmış kısa film</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Av1dlive">Av1dlive</a></sub><br><a href="cases/tr/meaning-of-life-code-film.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-94"></a><a href="cases/tr/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Tek HTML dosyasında kış panayırı" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Tek HTML dosyasında kış panayırı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/tr/frost-fair-single-html-film.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -171,6 +177,16 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-80"></a><a href="cases/tr/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Sakura Express 3D sahne karşılaştırması" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Sakura Express 3D sahne karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/tr/sakura-express-comparison.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-81"></a><a href="cases/tr/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D şehir gezinti yolu karşılaştırması" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D şehir gezinti yolu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/tr/3d-city-promenade.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="cases/tr/lcars-reference-image-to-html.md"><img src="assets/lcars-reference-image-to-html.webp" alt="LCARS referans görselinden HTML’ye" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50757924"><b>LCARS referans görselinden HTML’ye</b></a><br><sub>Topluluk örneği · <a href="https://news.ycombinator.com/user?id=jjcm">jjcm</a></sub><br><a href="cases/tr/lcars-reference-image-to-html.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="cases/tr/firefly-house-day-night.md"><img src="assets/firefly-house-day-night.gif" alt="Ateşböceği Evi’nde gece ve gündüz geçişi" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128785417562710390"><b>Ateşböceği Evi’nde gece ve gündüz geçişi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/tr/firefly-house-day-night.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="cases/tr/notre-dame-street-lighting.md"><img src="assets/notre-dame-street-lighting.gif" alt="Notre-Dame sokağında değişen gün ışığı" width="100%"></a><br><a href="https://x.com/maren_arc/status/2129252746536649080"><b>Notre-Dame sokağında değişen gün ışığı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/maren_arc">maren_arc</a></sub><br><a href="cases/tr/notre-dame-street-lighting.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="cases/tr/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Hava durumu ayarlanabilen şişedeki okyanus" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Hava durumu ayarlanabilen şişedeki okyanus</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/tr/bottled-ocean-weather-controls.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -208,6 +224,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/tr/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Yürüyüş" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Yürüyüş</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/rooster-run.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-79"></a><a href="cases/tr/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Oynanabilir balıkçı köyü ve feribot" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Oynanabilir balıkçı köyü ve feribot</b></a><br><sub>Topluluk örneği · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/tr/fishing-village-ferry.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="cases/tr/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Jelibon ayıcık barmenle fizik testi" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Jelibon ayıcık barmenle fizik testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/tr/gummy-bear-bartender-physics.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -243,7 +264,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-78"></a><a href="cases/tr/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Etkileşimli 3D kulaklık ürün sayfası" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Etkileşimli 3D kulaklık ürün sayfası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/tr/headphone-product-page.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/tr/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Fotoğraf makinesi parçalarının 3D gösterimi" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Fotoğraf makinesi parçalarının 3D gösterimi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/tr/camera-exploded-view-comparison.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="cases/tr/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="3D çiftlik sahnesi karşılaştırması" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>3D çiftlik sahnesi karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/farm-scene-comparison.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -260,6 +281,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-86"></a><a href="cases/tr/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Oyun tasarımı kör değerlendirmesi" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Oyun tasarımı kör değerlendirmesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/game-design-review-benchmark.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-87"></a><a href="cases/tr/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Go kullanım kotası ölçümü" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Go kullanım kotası ölçümü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/opencode-go-usage-measurement.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="cases/tr/scheduler-and-file-move-failure.md"><img src="assets/scheduler-and-file-move-failure.webp" alt="Zamanlanmış görev ve dosya taşıma hatası" width="100%"></a><br><a href="https://x.com/leo114119/status/2128865455200989531"><b>Zamanlanmış görev ve dosya taşıma hatası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/tr/scheduler-and-file-move-failure.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="cases/tr/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="İki depoda hata düzeltme testi" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>İki depoda hata düzeltme testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/tr/two-repository-bug-fix-benchmark.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

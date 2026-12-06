@@ -16,7 +16,7 @@
 
 開発者とクリエイティブコーダーに向けた MiniMax M4 の活用事例集です。元の動画、操作できるデモ、制作者の記録を掲載しています。
 
-**87** 件の事例 · 公式デモ 14 · コミュニティ事例 73
+**97** 件の事例 · 公式デモ 14 · コミュニティ事例 83
 
 ### MiniMax M4 リリース動画
 
@@ -38,6 +38,7 @@
 
 ## 更新情報
 
+- **2026-12-06** · 出典付きの事例を 10 件追加しました。コーディング評価、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-05** · X の出典付き事例を 10 件追加しました。インタラクティブなデモや、公開された評価結果を収録しています。
 - **2026-12-04** · 公式デモ、先行利用の事例、EvoLink のリリース動画を収録した初版です。
 - **2026-12-04** · X と Hacker News の出典を付けたコミュニティ事例を 61 件追加しました。
@@ -50,13 +51,13 @@
 - [クイックスタート](#quick-start)
 - [更新情報](#news)
 - [目次](#menu)
-- [コードによる動画制作](#code-to-video) (23)
+- [コードによる動画制作](#code-to-video) (25)
 - [ソフトウェア開発](#software-engineering) (2)
 - [3D モデリング](#3d-modeling) (4)
-- [インタラクティブなウェブサイト](#interactive-web) (18)
-- [ゲーム](#games) (18)
-- [製品・科学のビジュアライゼーション](#product-visualization) (17)
-- [作業フローと評価](#evaluations) (5)
+- [インタラクティブなウェブサイト](#interactive-web) (22)
+- [ゲーム](#games) (19)
+- [製品・科学のビジュアライゼーション](#product-visualization) (18)
+- [作業フローと評価](#evaluations) (7)
 - [関連リポジトリ](#related-repositories)
 - [謝辞](#acknowledge)
 
@@ -103,6 +104,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-82"></a><a href="cases/ja/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="キツネの3Dアニメーション比較" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>キツネの3Dアニメーション比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/ja/fox-animation-comparison.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-84"></a><a href="cases/ja/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="自転車に乗るペリカンの回転ペーパージオラマ" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>自転車に乗るペリカンの回転ペーパージオラマ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/ja/rotating-papercraft-pelican.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="cases/ja/meaning-of-life-code-film.md"><img src="assets/meaning-of-life-code-film.gif" alt="人生の意味を描いたコード短編映像" width="100%"></a><br><a href="https://x.com/Av1dlive/status/2128796018934489089"><b>人生の意味を描いたコード短編映像</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Av1dlive">Av1dlive</a></sub><br><a href="cases/ja/meaning-of-life-code-film.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-94"></a><a href="cases/ja/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="単一のHTMLで作った冬の市" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>単一のHTMLで作った冬の市</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/ja/frost-fair-single-html-film.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -171,6 +177,16 @@
 <td width="33%" valign="top"><a id="case-80"></a><a href="cases/ja/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="サクラ・エクスプレスの3Dシーン比較" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>サクラ・エクスプレスの3Dシーン比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/ja/sakura-express-comparison.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-81"></a><a href="cases/ja/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="3D都市遊歩道の比較" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>3D都市遊歩道の比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/ja/3d-city-promenade.md">事例の詳細を見る</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="cases/ja/lcars-reference-image-to-html.md"><img src="assets/lcars-reference-image-to-html.webp" alt="LCARSの参考画像からHTMLへの変換" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50757924"><b>LCARSの参考画像からHTMLへの変換</b></a><br><sub>コミュニティ事例 · <a href="https://news.ycombinator.com/user?id=jjcm">jjcm</a></sub><br><a href="cases/ja/lcars-reference-image-to-html.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="cases/ja/firefly-house-day-night.md"><img src="assets/firefly-house-day-night.gif" alt="ホタルが舞う森の家の昼夜切り替え" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128785417562710390"><b>ホタルが舞う森の家の昼夜切り替え</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/ja/firefly-house-day-night.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="cases/ja/notre-dame-street-lighting.md"><img src="assets/notre-dame-street-lighting.gif" alt="朝から夕方へ移り変わるノートルダムの街路" width="100%"></a><br><a href="https://x.com/maren_arc/status/2129252746536649080"><b>朝から夕方へ移り変わるノートルダムの街路</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/maren_arc">maren_arc</a></sub><br><a href="cases/ja/notre-dame-street-lighting.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="cases/ja/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="天候を切り替えられるボトルの中の海" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>天候を切り替えられるボトルの中の海</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ja/bottled-ocean-weather-controls.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -208,6 +224,11 @@
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/ja/rooster-run.md"><img src="assets/rooster-run.gif" alt="ルーサー Run" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>ルーサー Run</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ja/rooster-run.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-79"></a><a href="cases/ja/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="漁村を歩いてフェリーに乗るゲーム" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>漁村を歩いてフェリーに乗るゲーム</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/ja/fishing-village-ferry.md">事例の詳細を見る</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="cases/ja/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="グミのクマのバーテンダーで物理表現を比較" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>グミのクマのバーテンダーで物理表現を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ja/gummy-bear-bartender-physics.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -243,7 +264,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-78"></a><a href="cases/ja/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="ヘッドホンのインタラクティブな3D商品ページ" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>ヘッドホンのインタラクティブな3D商品ページ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/ja/headphone-product-page.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/ja/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="カメラの3D分解図の比較" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>カメラの3D分解図の比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ja/camera-exploded-view-comparison.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="cases/ja/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="農場の3Dシーンを比較" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>農場の3Dシーンを比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ja/farm-scene-comparison.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -260,6 +281,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-86"></a><a href="cases/ja/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="ゲームデザイン批評のブラインド評価" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>ゲームデザイン批評のブラインド評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/game-design-review-benchmark.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-87"></a><a href="cases/ja/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="OpenCode Goの利用枠の実測" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>OpenCode Goの利用枠の実測</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/opencode-go-usage-measurement.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="cases/ja/scheduler-and-file-move-failure.md"><img src="assets/scheduler-and-file-move-failure.webp" alt="定期タスクの設定とファイル移動の失敗" width="100%"></a><br><a href="https://x.com/leo114119/status/2128865455200989531"><b>定期タスクの設定とファイル移動の失敗</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/ja/scheduler-and-file-move-failure.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="cases/ja/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="二つのリポジトリでのバグ修正評価" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>二つのリポジトリでのバグ修正評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/ja/two-repository-bug-fix-benchmark.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

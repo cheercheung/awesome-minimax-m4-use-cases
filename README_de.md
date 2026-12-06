@@ -16,7 +16,7 @@
 
 Anwendungsbeispiele für MiniMax M4 mit Originalvideos, interaktiven Demos und Notizen für Entwickler und kreative Programmierer.
 
-**87** Beispiele · Offizielle Demo 14 · Community-Beispiele 73
+**97** Beispiele · Offizielle Demo 14 · Community-Beispiele 83
 
 ### MiniMax-M4-Startvideo
 
@@ -38,6 +38,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 
 ## Neuigkeiten
 
+- **2026-12-06** · 10 Beispiele mit Originalquellen ergänzt, darunter Programmiertests, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-05** · 10 Beispiele mit Quellen auf X ergänzt, darunter interaktive Demos und veröffentlichte Evaluationen.
 - **2026-12-04** · Erste Ausgabe mit Demos, Berichten aus dem Vorabzugang und dem Startvideo von EvoLink.
 - **2026-12-04** · 61 Community-Beispiele mit Originalquellen auf X und Hacker News ergänzt.
@@ -50,13 +51,13 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 - [Schnellstart](#quick-start)
 - [Neuigkeiten](#news)
 - [Inhalt](#menu)
-- [Video mit Code](#code-to-video) (23)
+- [Video mit Code](#code-to-video) (25)
 - [Softwareentwicklung](#software-engineering) (2)
 - [3D-Modellierung](#3d-modeling) (4)
-- [Interaktive Websites](#interactive-web) (18)
-- [Spiele](#games) (18)
-- [Produkt- und Wissenschaftsvisualisierung](#product-visualization) (17)
-- [Arbeitsabläufe und Evaluationen](#evaluations) (5)
+- [Interaktive Websites](#interactive-web) (22)
+- [Spiele](#games) (19)
+- [Produkt- und Wissenschaftsvisualisierung](#product-visualization) (18)
+- [Arbeitsabläufe und Evaluationen](#evaluations) (7)
 - [Verwandte Repositorys](#related-repositories)
 - [Danksagung](#acknowledge)
 
@@ -103,6 +104,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <tr>
 <td width="33%" valign="top"><a id="case-82"></a><a href="cases/de/fox-animation-comparison.md"><img src="assets/fox-animation-comparison.gif" alt="Vergleich zweier 3D-Animationen mit einem Fuchs" width="100%"></a><br><a href="https://x.com/kepochnik/status/2128927103462834624"><b>Vergleich zweier 3D-Animationen mit einem Fuchs</b></a><br><sub>Community-Beispiel · <a href="https://x.com/kepochnik">kepochnik</a></sub><br><a href="cases/de/fox-animation-comparison.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-84"></a><a href="cases/de/rotating-papercraft-pelican.md"><img src="assets/rotating-papercraft-pelican.gif" alt="Rotierendes Papierdiorama mit Pelikan" width="100%"></a><br><a href="https://x.com/gmi_cloud/status/2128990027518804068"><b>Rotierendes Papierdiorama mit Pelikan</b></a><br><sub>Community-Beispiel · <a href="https://x.com/gmi_cloud">gmi_cloud</a></sub><br><a href="cases/de/rotating-papercraft-pelican.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="cases/de/meaning-of-life-code-film.md"><img src="assets/meaning-of-life-code-film.gif" alt="Kurzfilm über den Sinn des Lebens" width="100%"></a><br><a href="https://x.com/Av1dlive/status/2128796018934489089"><b>Kurzfilm über den Sinn des Lebens</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Av1dlive">Av1dlive</a></sub><br><a href="cases/de/meaning-of-life-code-film.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-94"></a><a href="cases/de/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Winterjahrmarkt aus einer einzigen HTML-Datei" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Winterjahrmarkt aus einer einzigen HTML-Datei</b></a><br><sub>Community-Beispiel · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/de/frost-fair-single-html-film.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -171,6 +177,16 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <td width="33%" valign="top"><a id="case-80"></a><a href="cases/de/sakura-express-comparison.md"><img src="assets/sakura-express-comparison.gif" alt="Vergleich der 3D-Szene Sakura Express" width="100%"></a><br><a href="https://x.com/Adidotdev/status/2128861877740663134"><b>Vergleich der 3D-Szene Sakura Express</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Adidotdev">Adidotdev</a></sub><br><a href="cases/de/sakura-express-comparison.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-81"></a><a href="cases/de/3d-city-promenade.md"><img src="assets/3d-city-promenade.gif" alt="Vergleich einer 3D-Stadtpromenade" width="100%"></a><br><a href="https://x.com/CodeByNZ/status/2128939910694338695"><b>Vergleich einer 3D-Stadtpromenade</b></a><br><sub>Community-Beispiel · <a href="https://x.com/CodeByNZ">CodeByNZ</a></sub><br><a href="cases/de/3d-city-promenade.md">Fallbeschreibung ansehen</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="cases/de/lcars-reference-image-to-html.md"><img src="assets/lcars-reference-image-to-html.webp" alt="Vom Referenzbild zur LCARS-Webseite" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50757924"><b>Vom Referenzbild zur LCARS-Webseite</b></a><br><sub>Community-Beispiel · <a href="https://news.ycombinator.com/user?id=jjcm">jjcm</a></sub><br><a href="cases/de/lcars-reference-image-to-html.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="cases/de/firefly-house-day-night.md"><img src="assets/firefly-house-day-night.gif" alt="Glühwürmchenhaus mit Tag-Nacht-Wechsel" width="100%"></a><br><a href="https://x.com/sakatayasha/status/2128785417562710390"><b>Glühwürmchenhaus mit Tag-Nacht-Wechsel</b></a><br><sub>Community-Beispiel · <a href="https://x.com/sakatayasha">sakatayasha</a></sub><br><a href="cases/de/firefly-house-day-night.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="cases/de/notre-dame-street-lighting.md"><img src="assets/notre-dame-street-lighting.gif" alt="Straße an Notre-Dame im Tagesverlauf" width="100%"></a><br><a href="https://x.com/maren_arc/status/2129252746536649080"><b>Straße an Notre-Dame im Tagesverlauf</b></a><br><sub>Community-Beispiel · <a href="https://x.com/maren_arc">maren_arc</a></sub><br><a href="cases/de/notre-dame-street-lighting.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="cases/de/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Ozean in der Flasche mit Wettersteuerung" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Ozean in der Flasche mit Wettersteuerung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/de/bottled-ocean-weather-controls.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="games"></a>
@@ -208,6 +224,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <td width="33%" valign="top"><a id="case-29"></a><a href="cases/de/rooster-run.md"><img src="assets/rooster-run.gif" alt="Rooster Rennen" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2128487697157435397"><b>Rooster Rennen</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/de/rooster-run.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-79"></a><a href="cases/de/fishing-village-ferry.md"><img src="assets/fishing-village-ferry.gif" alt="Spielbares Fischerdorf mit Fähre" width="100%"></a><br><a href="https://x.com/aGim_asf/status/2128884371910189420"><b>Spielbares Fischerdorf mit Fähre</b></a><br><sub>Community-Beispiel · <a href="https://x.com/aGim_asf">aGim_asf</a></sub><br><a href="cases/de/fishing-village-ferry.md">Fallbeschreibung ansehen</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="cases/de/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Physiktest mit einem Gummibärchen als Barkeeper" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Physiktest mit einem Gummibärchen als Barkeeper</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/de/gummy-bear-bartender-physics.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -243,7 +264,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <tr>
 <td width="33%" valign="top"><a id="case-78"></a><a href="cases/de/headphone-product-page.md"><img src="assets/headphone-product-page.gif" alt="Interaktive 3D-Produktseite für Kopfhörer" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2128973666524320169"><b>Interaktive 3D-Produktseite für Kopfhörer</b></a><br><sub>Community-Beispiel · <a href="https://x.com/intheworldofai">intheworldofai</a></sub><br><a href="cases/de/headphone-product-page.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/de/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Vergleich von Explosionsdarstellungen einer Kamera" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Vergleich von Explosionsdarstellungen einer Kamera</b></a><br><sub>Community-Beispiel · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/de/camera-exploded-view-comparison.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="cases/de/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="Vergleich einer 3D-Bauernhofszene" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>Vergleich einer 3D-Bauernhofszene</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/de/farm-scene-comparison.md">Fallbeschreibung ansehen</a></td>
 </tr>
 </table>
 
@@ -260,6 +281,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <tr>
 <td width="33%" valign="top"><a id="case-86"></a><a href="cases/de/game-design-review-benchmark.md"><img src="assets/game-design-review-benchmark.webp" alt="Blindtest zur Bewertung von Spieldesign" width="100%"></a><br><a href="https://x.com/leo114119/status/2128901360360014171"><b>Blindtest zur Bewertung von Spieldesign</b></a><br><sub>Community-Beispiel · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/de/game-design-review-benchmark.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-87"></a><a href="cases/de/opencode-go-usage-measurement.md"><img src="assets/opencode-go-usage-measurement.webp" alt="Messung des Kontingentverbrauchs in OpenCode Go" width="100%"></a><br><a href="https://x.com/leo114119/status/2128874094225756475"><b>Messung des Kontingentverbrauchs in OpenCode Go</b></a><br><sub>Community-Beispiel · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/de/opencode-go-usage-measurement.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="cases/de/scheduler-and-file-move-failure.md"><img src="assets/scheduler-and-file-move-failure.webp" alt="Fehler bei Zeitplanung und Dateiverschiebung" width="100%"></a><br><a href="https://x.com/leo114119/status/2128865455200989531"><b>Fehler bei Zeitplanung und Dateiverschiebung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/leo114119">leo114119</a></sub><br><a href="cases/de/scheduler-and-file-move-failure.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="cases/de/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Fehlerbehebung in zwei Repositorys" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Fehlerbehebung in zwei Repositorys</b></a><br><sub>Community-Beispiel · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/de/two-repository-bug-fix-benchmark.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
