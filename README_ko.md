@@ -16,7 +16,7 @@
 
 개발자와 크리에이티브 코더를 위한 MiniMax M4 활용 사례 모음입니다. 원본 영상, 인터랙티브 데모와 제작자 기록을 볼 수 있습니다.
 
-**97** 개 사례 · 공식 데모 14 · 커뮤니티 사례 83
+**107** 개 사례 · 공식 데모 14 · 커뮤니티 사례 93
 
 ### MiniMax M4 출시 영상
 
@@ -38,6 +38,7 @@
 
 ## 업데이트
 
+- **2026-12-07** · 원본 출처가 있는 사례 10개를 추가했습니다. GPU 벤치마크, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-06** · 원본 출처가 있는 사례 10개를 추가했습니다. 코딩 실험, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-05** · X 출처가 있는 사례 10개를 추가했습니다. 인터랙티브 데모와 공개된 평가 결과를 담았습니다.
 - **2026-12-04** · 공식 데모, 사전 체험 사례와 EvoLink 출시 영상을 담은 첫 공개입니다.
@@ -51,13 +52,13 @@
 - [빠른 시작](#quick-start)
 - [업데이트](#news)
 - [목차](#menu)
-- [코드로 영상 제작](#code-to-video) (25)
+- [코드로 영상 제작](#code-to-video) (29)
 - [소프트웨어 엔지니어링](#software-engineering) (2)
 - [3D 모델링](#3d-modeling) (4)
-- [인터랙티브 웹사이트](#interactive-web) (22)
-- [게임](#games) (19)
+- [인터랙티브 웹사이트](#interactive-web) (23)
+- [게임](#games) (21)
 - [제품과 과학의 시각화](#product-visualization) (18)
-- [워크플로와 평가](#evaluations) (7)
+- [워크플로와 평가](#evaluations) (10)
 - [관련 저장소](#related-repositories)
 - [감사의 말](#acknowledge)
 
@@ -108,7 +109,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/ko/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="단일 HTML 파일로 만든 겨울 장터" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>단일 HTML 파일로 만든 겨울 장터</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/ko/frost-fair-single-html-film.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/ko/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Motion에서 같은 영상 편집 비교" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Motion에서 같은 영상 편집 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/ko/motion-same-clip-editing.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/ko/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="크리스마스 양말 바느질 애니메이션" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>크리스마스 양말 바느질 애니메이션</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/ko/christmas-stocking-sewing-animation.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/ko/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="뽀모도로 로봇 코드 애니메이션" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>뽀모도로 로봇 코드 애니메이션</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ko/pomodoro-robot-code-animation.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/ko/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="그릇 속 일본식 정원 비교" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>그릇 속 일본식 정원 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/ko/japanese-garden-in-a-bowl.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/ko/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="날씨를 조절할 수 있는 병 속 바다" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>날씨를 조절할 수 있는 병 속 바다</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ko/bottled-ocean-weather-controls.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/ko/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="브라우저에서 아크로폴리스 둘러보기" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>브라우저에서 아크로폴리스 둘러보기</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/ko/acropolis-browser-walkthrough.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/ko/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="젤리 곰 바텐더 물리 효과 테스트" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>젤리 곰 바텐더 물리 효과 테스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ko/gummy-bear-bartender-physics.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/ko/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="돔 아래에서 말을 타고 탐험하기" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>돔 아래에서 말을 타고 탐험하기</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ko/domed-world-horse-riding.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/ko/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="픽업트럭과 고정되지 않은 상자 게임" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>픽업트럭과 고정되지 않은 상자 게임</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ko/pickup-crate-physics-game.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/ko/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="두 저장소의 버그 수정 평가" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>두 저장소의 버그 수정 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/ko/two-repository-bug-fix-benchmark.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/ko/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="KernelBench CUDA와 Mega 평가 결과" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>KernelBench CUDA와 Mega 평가 결과</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/ko/kernelbench-cuda-and-mega.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/ko/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Finance Last Exam 프리뷰 평가" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Finance Last Exam 프리뷰 평가</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ko/finance-last-exam-preview.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/ko/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MiniMax M4의 MFlashKV SSD 재현 테스트" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MiniMax M4의 MFlashKV SSD 재현 테스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ko/mflashkv-m4-replay.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

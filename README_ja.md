@@ -16,7 +16,7 @@
 
 開発者とクリエイティブコーダーに向けた MiniMax M4 の活用事例集です。元の動画、操作できるデモ、制作者の記録を掲載しています。
 
-**97** 件の事例 · 公式デモ 14 · コミュニティ事例 83
+**107** 件の事例 · 公式デモ 14 · コミュニティ事例 93
 
 ### MiniMax M4 リリース動画
 
@@ -38,6 +38,7 @@
 
 ## 更新情報
 
+- **2026-12-07** · 出典付きの事例を 10 件追加しました。GPU評価、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-06** · 出典付きの事例を 10 件追加しました。コーディング評価、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-05** · X の出典付き事例を 10 件追加しました。インタラクティブなデモや、公開された評価結果を収録しています。
 - **2026-12-04** · 公式デモ、先行利用の事例、EvoLink のリリース動画を収録した初版です。
@@ -51,13 +52,13 @@
 - [クイックスタート](#quick-start)
 - [更新情報](#news)
 - [目次](#menu)
-- [コードによる動画制作](#code-to-video) (25)
+- [コードによる動画制作](#code-to-video) (29)
 - [ソフトウェア開発](#software-engineering) (2)
 - [3D モデリング](#3d-modeling) (4)
-- [インタラクティブなウェブサイト](#interactive-web) (22)
-- [ゲーム](#games) (19)
+- [インタラクティブなウェブサイト](#interactive-web) (23)
+- [ゲーム](#games) (21)
 - [製品・科学のビジュアライゼーション](#product-visualization) (18)
-- [作業フローと評価](#evaluations) (7)
+- [作業フローと評価](#evaluations) (10)
 - [関連リポジトリ](#related-repositories)
 - [謝辞](#acknowledge)
 
@@ -108,7 +109,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/ja/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="単一のHTMLで作った冬の市" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>単一のHTMLで作った冬の市</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/ja/frost-fair-single-html-film.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/ja/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Motionでの動画編集テスト" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Motionでの動画編集テスト</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/ja/motion-same-clip-editing.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/ja/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="クリスマスの靴下を縫うアニメーション" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>クリスマスの靴下を縫うアニメーション</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/ja/christmas-stocking-sewing-animation.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/ja/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="ロボットがタイマーを作るコードアニメーション" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>ロボットがタイマーを作るコードアニメーション</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ja/pomodoro-robot-code-animation.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/ja/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="器の中の日本庭園を比較" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>器の中の日本庭園を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/ja/japanese-garden-in-a-bowl.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/ja/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="天候を切り替えられるボトルの中の海" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>天候を切り替えられるボトルの中の海</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ja/bottled-ocean-weather-controls.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/ja/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="ブラウザーで歩くアクロポリス" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>ブラウザーで歩くアクロポリス</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/ja/acropolis-browser-walkthrough.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/ja/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="グミのクマのバーテンダーで物理表現を比較" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>グミのクマのバーテンダーで物理表現を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ja/gummy-bear-bartender-physics.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/ja/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="ドームの下を馬で探索" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>ドームの下を馬で探索</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ja/domed-world-horse-riding.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/ja/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="荷台の木箱を運ぶピックアップトラックゲーム" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>荷台の木箱を運ぶピックアップトラックゲーム</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ja/pickup-crate-physics-game.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/ja/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="二つのリポジトリでのバグ修正評価" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>二つのリポジトリでのバグ修正評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/ja/two-repository-bug-fix-benchmark.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/ja/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="KernelBench CUDAとMegaの評価結果" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>KernelBench CUDAとMegaの評価結果</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/ja/kernelbench-cuda-and-mega.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/ja/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Finance Last Examでのプレビュー版評価" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Finance Last Examでのプレビュー版評価</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ja/finance-last-exam-preview.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/ja/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MiniMax M4でのMFlashKVのSSD再現試験" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MiniMax M4でのMFlashKVのSSD再現試験</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ja/mflashkv-m4-replay.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**97** примеров · Официальное демо 14 · Примеры сообщества 83
+**107** примеров · Официальное демо 14 · Примеры сообщества 93
 
 ### Ролик о запуске MiniMax M4
 
@@ -38,6 +38,7 @@
 
 ## Обновления
 
+- **2026-12-07** · Добавлено 10 примеров с оригинальными источниками, включая тесты GPU, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-06** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-05** · Добавлено 10 примеров с источниками в X, включая интерактивные демонстрации и опубликованные оценки.
 - **2026-12-04** · В первый выпуск вошли демо, примеры раннего доступа и ролик EvoLink о запуске.
@@ -51,13 +52,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (25)
+- [Видео из кода](#code-to-video) (29)
 - [Разработка ПО](#software-engineering) (2)
 - [3D-моделирование](#3d-modeling) (4)
-- [Интерактивные сайты](#interactive-web) (22)
-- [Игры](#games) (19)
+- [Интерактивные сайты](#interactive-web) (23)
+- [Игры](#games) (21)
 - [Визуализация продуктов и научных идей](#product-visualization) (18)
-- [Рабочие процессы и оценки](#evaluations) (7)
+- [Рабочие процессы и оценки](#evaluations) (10)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -108,7 +109,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/ru/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Зимняя ярмарка в одном HTML-файле" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Зимняя ярмарка в одном HTML-файле</b></a><br><sub>Пример сообщества · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/ru/frost-fair-single-html-film.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/ru/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Монтаж видео в инструменте Motion" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Монтаж видео в инструменте Motion</b></a><br><sub>Пример сообщества · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/ru/motion-same-clip-editing.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/ru/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="Анимация пошива рождественского чулка" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>Анимация пошива рождественского чулка</b></a><br><sub>Пример сообщества · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/ru/christmas-stocking-sewing-animation.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/ru/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Анимация робота, собирающего таймер Pomodoro" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Анимация робота, собирающего таймер Pomodoro</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/pomodoro-robot-code-animation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/ru/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Сравнение японских садов в чашах" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Сравнение японских садов в чашах</b></a><br><sub>Пример сообщества · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/ru/japanese-garden-in-a-bowl.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/ru/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Океан в бутылке с настройками погоды" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Океан в бутылке с настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ru/bottled-ocean-weather-controls.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/ru/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Прогулка по Акрополю в браузере" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Прогулка по Акрополю в браузере</b></a><br><sub>Пример сообщества · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/ru/acropolis-browser-walkthrough.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/ru/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Тест физики с мармеладным медведем-барменом" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Тест физики с мармеладным медведем-барменом</b></a><br><sub>Пример сообщества · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ru/gummy-bear-bartender-physics.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/ru/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Верховая прогулка под куполом" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Верховая прогулка под куполом</b></a><br><sub>Пример сообщества · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ru/domed-world-horse-riding.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/ru/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Игра о пикапе с незакреплёнными ящиками" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Игра о пикапе с незакреплёнными ящиками</b></a><br><sub>Пример сообщества · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ru/pickup-crate-physics-game.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/ru/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Исправление ошибок в двух репозиториях" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Исправление ошибок в двух репозиториях</b></a><br><sub>Пример сообщества · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/ru/two-repository-bug-fix-benchmark.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/ru/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="Результаты KernelBench CUDA и Mega" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>Результаты KernelBench CUDA и Mega</b></a><br><sub>Пример сообщества · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/ru/kernelbench-cuda-and-mega.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/ru/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Оценка предварительной версии в Finance Last Exam" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Оценка предварительной версии в Finance Last Exam</b></a><br><sub>Пример сообщества · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ru/finance-last-exam-preview.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/ru/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Испытание MFlashKV на SSD с MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Испытание MFlashKV на SSD с MiniMax M4</b></a><br><sub>Пример сообщества · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ru/mflashkv-m4-replay.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

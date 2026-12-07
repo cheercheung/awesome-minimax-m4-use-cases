@@ -16,7 +16,7 @@
 
 Anwendungsbeispiele für MiniMax M4 mit Originalvideos, interaktiven Demos und Notizen für Entwickler und kreative Programmierer.
 
-**97** Beispiele · Offizielle Demo 14 · Community-Beispiele 83
+**107** Beispiele · Offizielle Demo 14 · Community-Beispiele 93
 
 ### MiniMax-M4-Startvideo
 
@@ -38,6 +38,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 
 ## Neuigkeiten
 
+- **2026-12-07** · 10 Beispiele mit Originalquellen ergänzt, darunter GPU-Benchmarks, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-06** · 10 Beispiele mit Originalquellen ergänzt, darunter Programmiertests, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-05** · 10 Beispiele mit Quellen auf X ergänzt, darunter interaktive Demos und veröffentlichte Evaluationen.
 - **2026-12-04** · Erste Ausgabe mit Demos, Berichten aus dem Vorabzugang und dem Startvideo von EvoLink.
@@ -51,13 +52,13 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 - [Schnellstart](#quick-start)
 - [Neuigkeiten](#news)
 - [Inhalt](#menu)
-- [Video mit Code](#code-to-video) (25)
+- [Video mit Code](#code-to-video) (29)
 - [Softwareentwicklung](#software-engineering) (2)
 - [3D-Modellierung](#3d-modeling) (4)
-- [Interaktive Websites](#interactive-web) (22)
-- [Spiele](#games) (19)
+- [Interaktive Websites](#interactive-web) (23)
+- [Spiele](#games) (21)
 - [Produkt- und Wissenschaftsvisualisierung](#product-visualization) (18)
-- [Arbeitsabläufe und Evaluationen](#evaluations) (7)
+- [Arbeitsabläufe und Evaluationen](#evaluations) (10)
 - [Verwandte Repositorys](#related-repositories)
 - [Danksagung](#acknowledge)
 
@@ -108,7 +109,12 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/de/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Winterjahrmarkt aus einer einzigen HTML-Datei" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Winterjahrmarkt aus einer einzigen HTML-Datei</b></a><br><sub>Community-Beispiel · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/de/frost-fair-single-html-film.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/de/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Videoschnitt mit Motion" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Videoschnitt mit Motion</b></a><br><sub>Community-Beispiel · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/de/motion-same-clip-editing.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/de/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="Nähanimation für einen Weihnachtsstrumpf" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>Nähanimation für einen Weihnachtsstrumpf</b></a><br><sub>Community-Beispiel · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/de/christmas-stocking-sewing-animation.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/de/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Programmieranimation mit Roboter und Pomodoro-Timer" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Programmieranimation mit Roboter und Pomodoro-Timer</b></a><br><sub>Community-Beispiel · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/de/pomodoro-robot-code-animation.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/de/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Vergleich japanischer Gärten in Schalen" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Vergleich japanischer Gärten in Schalen</b></a><br><sub>Community-Beispiel · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/de/japanese-garden-in-a-bowl.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/de/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Ozean in der Flasche mit Wettersteuerung" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Ozean in der Flasche mit Wettersteuerung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/de/bottled-ocean-weather-controls.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/de/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Rundgang durch die Akropolis im Browser" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Rundgang durch die Akropolis im Browser</b></a><br><sub>Community-Beispiel · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/de/acropolis-browser-walkthrough.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/de/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Physiktest mit einem Gummibärchen als Barkeeper" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Physiktest mit einem Gummibärchen als Barkeeper</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/de/gummy-bear-bartender-physics.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/de/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Erkundung zu Pferd unter einer Kuppel" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Erkundung zu Pferd unter einer Kuppel</b></a><br><sub>Community-Beispiel · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/de/domed-world-horse-riding.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/de/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Fahrspiel mit einem Pickup und losen Kisten" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Fahrspiel mit einem Pickup und losen Kisten</b></a><br><sub>Community-Beispiel · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/de/pickup-crate-physics-game.md">Fallbeschreibung ansehen</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/de/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Fehlerbehebung in zwei Repositorys" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Fehlerbehebung in zwei Repositorys</b></a><br><sub>Community-Beispiel · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/de/two-repository-bug-fix-benchmark.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/de/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="Ergebnisse in KernelBench CUDA und Mega" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>Ergebnisse in KernelBench CUDA und Mega</b></a><br><sub>Community-Beispiel · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/de/kernelbench-cuda-and-mega.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/de/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Vorabversion im Finance Last Exam" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Vorabversion im Finance Last Exam</b></a><br><sub>Community-Beispiel · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/de/finance-last-exam-preview.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/de/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MFlashKV-SSD-Test mit MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MFlashKV-SSD-Test mit MiniMax M4</b></a><br><sub>Community-Beispiel · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/de/mflashkv-m4-replay.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

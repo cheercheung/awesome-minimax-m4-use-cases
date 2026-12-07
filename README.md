@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**97** cases · Official showcase 14 · Community cases 83
+**107** cases · Official showcase 14 · Community cases 93
 
 ### MiniMax M4 launch film
 
@@ -38,6 +38,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 
 ## News
 
+- **2026-12-07** · Added 10 cases with original sources, including GPU benchmarks, interactive demos and code-made films.
 - **2026-12-06** · Added 10 cases with original sources, including coding tests, interactive demos and code-made films.
 - **2026-12-05** · Added 10 source-linked cases from X, covering interactive demos and reported evaluations.
 - **2026-12-04** · First release with source-linked demos, early-access reports and the EvoLink launch film.
@@ -51,13 +52,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (25)
+- [Code to Video](#code-to-video) (29)
 - [Software Engineering](#software-engineering) (2)
 - [3D Modeling](#3d-modeling) (4)
-- [Interactive Websites](#interactive-web) (22)
-- [Games](#games) (19)
+- [Interactive Websites](#interactive-web) (23)
+- [Games](#games) (21)
 - [Product and Science Visualization](#product-visualization) (18)
-- [Workflows and Evaluations](#evaluations) (7)
+- [Workflows and Evaluations](#evaluations) (10)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -108,7 +109,12 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Frost Fair in One HTML File" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Frost Fair in One HTML File</b></a><br><sub>Community case · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/frost-fair-single-html-film.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Video Editing in the Motion Harness" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Video Editing in the Motion Harness</b></a><br><sub>Community case · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/motion-same-clip-editing.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="Christmas Stocking Sewing Animation" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>Christmas Stocking Sewing Animation</b></a><br><sub>Community case · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/christmas-stocking-sewing-animation.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Pomodoro Robot Code Animation" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Pomodoro Robot Code Animation</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/pomodoro-robot-code-animation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Japanese Garden in a Bowl Comparison" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Japanese Garden in a Bowl Comparison</b></a><br><sub>Community case · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/japanese-garden-in-a-bowl.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Bottled Ocean with Weather Controls" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Bottled Ocean with Weather Controls</b></a><br><sub>Community case · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/bottled-ocean-weather-controls.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Browser Walkthrough of the Acropolis" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Browser Walkthrough of the Acropolis</b></a><br><sub>Community case · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/acropolis-browser-walkthrough.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Gummy Bear Bartender Physics Test" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Gummy Bear Bartender Physics Test</b></a><br><sub>Community case · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/gummy-bear-bartender-physics.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Horseback Exploration Under a Dome" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Horseback Exploration Under a Dome</b></a><br><sub>Community case · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/domed-world-horse-riding.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Pickup Truck and Loose Crates Game" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Pickup Truck and Loose Crates Game</b></a><br><sub>Community case · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/pickup-crate-physics-game.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Bug Fixing Across Two Repositories" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Bug Fixing Across Two Repositories</b></a><br><sub>Community case · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/two-repository-bug-fix-benchmark.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="KernelBench CUDA and Mega Results" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>KernelBench CUDA and Mega Results</b></a><br><sub>Community case · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/kernelbench-cuda-and-mega.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Finance Last Exam Preview Results" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Finance Last Exam Preview Results</b></a><br><sub>Community case · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/finance-last-exam-preview.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MFlashKV SSD Replay on MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MFlashKV SSD Replay on MiniMax M4</b></a><br><sub>Community case · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/mflashkv-m4-replay.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

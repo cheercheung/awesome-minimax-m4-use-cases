@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**97** örnek · Resmî demo 14 · Topluluk örnekleri 83
+**107** örnek · Resmî demo 14 · Topluluk örnekleri 93
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-07** · GPU testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-06** · Kodlama testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-05** · Etkileşimli demoları ve yayımlanmış değerlendirmeleri kapsayan, X kaynaklı 10 örnek eklendi.
 - **2026-12-04** · İlk sürümde demolar, erken erişim örnekleri ve EvoLink lansman filmi yer alır.
@@ -51,13 +52,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (25)
+- [Kodla video](#code-to-video) (29)
 - [Yazılım mühendisliği](#software-engineering) (2)
 - [3B modelleme](#3d-modeling) (4)
-- [Etkileşimli web siteleri](#interactive-web) (22)
-- [Oyunlar](#games) (19)
+- [Etkileşimli web siteleri](#interactive-web) (23)
+- [Oyunlar](#games) (21)
 - [Ürün ve Bilim Görselleştirmesi](#product-visualization) (18)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (7)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (10)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -108,7 +109,12 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/tr/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Tek HTML dosyasında kış panayırı" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Tek HTML dosyasında kış panayırı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/tr/frost-fair-single-html-film.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/tr/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Motion aracında video düzenleme" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Motion aracında video düzenleme</b></a><br><sub>Topluluk örneği · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/tr/motion-same-clip-editing.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/tr/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="Noel çorabı dikme animasyonu" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>Noel çorabı dikme animasyonu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/tr/christmas-stocking-sewing-animation.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/tr/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Pomodoro zamanlayıcısı yapan robot animasyonu" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Pomodoro zamanlayıcısı yapan robot animasyonu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/pomodoro-robot-code-animation.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/tr/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Kâse içinde Japon bahçesi karşılaştırması" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Kâse içinde Japon bahçesi karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/tr/japanese-garden-in-a-bowl.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/tr/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Hava durumu ayarlanabilen şişedeki okyanus" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Hava durumu ayarlanabilen şişedeki okyanus</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/tr/bottled-ocean-weather-controls.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/tr/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Tarayıcıda Akropolis gezintisi" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Tarayıcıda Akropolis gezintisi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/tr/acropolis-browser-walkthrough.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/tr/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Jelibon ayıcık barmenle fizik testi" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Jelibon ayıcık barmenle fizik testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/tr/gummy-bear-bartender-physics.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/tr/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Kubbe altında atla keşif" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Kubbe altında atla keşif</b></a><br><sub>Topluluk örneği · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/tr/domed-world-horse-riding.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/tr/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Kamyonet ve sabitlenmemiş kasalar oyunu" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Kamyonet ve sabitlenmemiş kasalar oyunu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/tr/pickup-crate-physics-game.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/tr/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="İki depoda hata düzeltme testi" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>İki depoda hata düzeltme testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/tr/two-repository-bug-fix-benchmark.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/tr/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="KernelBench CUDA ve Mega sonuçları" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>KernelBench CUDA ve Mega sonuçları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/tr/kernelbench-cuda-and-mega.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/tr/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Finance Last Exam önizleme sonuçları" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Finance Last Exam önizleme sonuçları</b></a><br><sub>Topluluk örneği · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/tr/finance-last-exam-preview.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/tr/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MiniMax M4 ile MFlashKV SSD deneyi" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MiniMax M4 ile MFlashKV SSD deneyi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/tr/mflashkv-m4-replay.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

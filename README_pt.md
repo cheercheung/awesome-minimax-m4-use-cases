@@ -16,7 +16,7 @@
 
 Casos de uso do MiniMax M4 com vídeos originais, demos interativas e notas para quem desenvolve software ou cria com código.
 
-**97** casos · Demo oficial 14 · Casos da comunidade 83
+**107** casos · Demo oficial 14 · Casos da comunidade 93
 
 ### Vídeo de lançamento do MiniMax M4
 
@@ -38,6 +38,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 
 ## Novidades
 
+- **2026-12-07** · Adicionados 10 casos com fontes originais, incluindo testes de GPU, demos interativas e curtas feitos com código.
 - **2026-12-06** · Adicionados 10 casos com fontes originais, incluindo testes de programação, demos interativas e curtas feitos com código.
 - **2026-12-05** · Adicionados 10 casos com fontes no X, entre demonstrações interativas e avaliações publicadas.
 - **2026-12-04** · Primeira edição com demos, testes de acesso antecipado e o vídeo de lançamento da EvoLink.
@@ -51,13 +52,13 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 - [Início rápido](#quick-start)
 - [Novidades](#news)
 - [Índice](#menu)
-- [Vídeo com código](#code-to-video) (25)
+- [Vídeo com código](#code-to-video) (29)
 - [Engenharia de software](#software-engineering) (2)
 - [Modelagem 3D](#3d-modeling) (4)
-- [Sites interativos](#interactive-web) (22)
-- [Jogos](#games) (19)
+- [Sites interativos](#interactive-web) (23)
+- [Jogos](#games) (21)
 - [Visualização de produtos e ciência](#product-visualization) (18)
-- [Fluxos de trabalho e avaliações](#evaluations) (7)
+- [Fluxos de trabalho e avaliações](#evaluations) (10)
 - [Repositórios relacionados](#related-repositories)
 - [Agradecimentos](#acknowledge)
 
@@ -108,7 +109,12 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/pt/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="Feira congelada em um único HTML" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>Feira congelada em um único HTML</b></a><br><sub>Caso da comunidade · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/pt/frost-fair-single-html-film.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/pt/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Edição de vídeo na ferramenta Motion" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Edição de vídeo na ferramenta Motion</b></a><br><sub>Caso da comunidade · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/pt/motion-same-clip-editing.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/pt/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="Animação da costura de uma meia de Natal" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>Animação da costura de uma meia de Natal</b></a><br><sub>Caso da comunidade · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/pt/christmas-stocking-sewing-animation.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/pt/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Animação de um robô com temporizador Pomodoro" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Animação de um robô com temporizador Pomodoro</b></a><br><sub>Caso da comunidade · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/pt/pomodoro-robot-code-animation.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/pt/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Comparação de jardins japoneses em tigelas" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Comparação de jardins japoneses em tigelas</b></a><br><sub>Caso da comunidade · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/pt/japanese-garden-in-a-bowl.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/pt/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Oceano em uma garrafa com controle de clima" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Oceano em uma garrafa com controle de clima</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/pt/bottled-ocean-weather-controls.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/pt/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Passeio pela Acrópole no navegador" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Passeio pela Acrópole no navegador</b></a><br><sub>Caso da comunidade · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/pt/acropolis-browser-walkthrough.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/pt/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="Teste de física com um ursinho de goma no bar" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>Teste de física com um ursinho de goma no bar</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/pt/gummy-bear-bartender-physics.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/pt/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Exploração a cavalo sob uma cúpula" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Exploração a cavalo sob uma cúpula</b></a><br><sub>Caso da comunidade · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/pt/domed-world-horse-riding.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/pt/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Jogo da picape com caixotes soltos" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Jogo da picape com caixotes soltos</b></a><br><sub>Caso da comunidade · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/pt/pickup-crate-physics-game.md">Ver o caso</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/pt/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="Correção de bugs em dois repositórios" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>Correção de bugs em dois repositórios</b></a><br><sub>Caso da comunidade · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/pt/two-repository-bug-fix-benchmark.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/pt/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="Resultados do KernelBench CUDA e Mega" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>Resultados do KernelBench CUDA e Mega</b></a><br><sub>Caso da comunidade · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/pt/kernelbench-cuda-and-mega.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/pt/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Resultados da prévia no Finance Last Exam" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Resultados da prévia no Finance Last Exam</b></a><br><sub>Caso da comunidade · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/pt/finance-last-exam-preview.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/pt/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Teste de MFlashKV com SSD no MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Teste de MFlashKV com SSD no MiniMax M4</b></a><br><sub>Caso da comunidade · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/pt/mflashkv-m4-replay.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

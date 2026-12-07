@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**97** 個案例 · 官方展示 14 · 社群案例 83
+**107** 個案例 · 官方展示 14 · 社群案例 93
 
 ### MiniMax M4 上線宣傳片
 
@@ -38,6 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
+- **2026-12-07** · 新增 10 個附原始出處的案例，涵蓋GPU 實測、互動展示與程式碼短片。
 - **2026-12-06** · 新增 10 個附原始出處的案例，涵蓋程式實測、互動展示與程式碼短片。
 - **2026-12-05** · 新增 10 個有 X 原始出處的案例，涵蓋互動展示和公開評測。
 - **2026-12-04** · 首版收錄來源可追溯的展示、社群早期測試與 EvoLink 上線宣傳片。
@@ -51,13 +52,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (25)
+- [程式碼生成影片](#code-to-video) (29)
 - [軟體工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [互動網站](#interactive-web) (22)
-- [遊戲](#games) (19)
+- [互動網站](#interactive-web) (23)
+- [遊戲](#games) (21)
 - [產品與科學視覺化](#product-visualization) (18)
-- [工作任務與同題評測](#evaluations) (7)
+- [工作任務與同題評測](#evaluations) (10)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -108,7 +109,12 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-94"></a><a href="cases/zh-TW/frost-fair-single-html-film.md"><img src="assets/frost-fair-single-html-film.gif" alt="單檔案 HTML 冰霜集市短片" width="100%"></a><br><a href="https://x.com/shmopixbzn/status/2129266053179957563"><b>單檔案 HTML 冰霜集市短片</b></a><br><sub>社群作品 · <a href="https://x.com/shmopixbzn">shmopixbzn</a></sub><br><a href="cases/zh-TW/frost-fair-single-html-film.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="cases/zh-TW/motion-same-clip-editing.md"><img src="assets/motion-same-clip-editing.gif" alt="Motion 同片段剪輯對照" width="100%"></a><br><a href="https://x.com/motion_so/status/2129078548581478625"><b>Motion 同片段剪輯對照</b></a><br><sub>社群作品 · <a href="https://x.com/motion_so">motion_so</a></sub><br><a href="cases/zh-TW/motion-same-clip-editing.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="cases/zh-TW/christmas-stocking-sewing-animation.md"><img src="assets/christmas-stocking-sewing-animation.gif" alt="聖誕襪縫製動畫對照" width="100%"></a><br><a href="https://x.com/zuvexxx/status/2129666151424938087"><b>聖誕襪縫製動畫對照</b></a><br><sub>社群作品 · <a href="https://x.com/zuvexxx">zuvexxx</a></sub><br><a href="cases/zh-TW/christmas-stocking-sewing-animation.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-104"></a><a href="cases/zh-TW/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="番茄鍾機器人的程式碼動畫" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>番茄鍾機器人的程式碼動畫</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/pomodoro-robot-code-animation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="cases/zh-TW/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="碗中日式庭園對照" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>碗中日式庭園對照</b></a><br><sub>社群作品 · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/zh-TW/japanese-garden-in-a-bowl.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -184,7 +190,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/zh-TW/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="可調天氣的瓶中海洋" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>可調天氣的瓶中海洋</b></a><br><sub>社群作品 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/zh-TW/bottled-ocean-weather-controls.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="cases/zh-TW/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="雅典衛城的瀏覽器漫遊" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>雅典衛城的瀏覽器漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/zh-TW/acropolis-browser-walkthrough.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -226,8 +232,8 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-93"></a><a href="cases/zh-TW/gummy-bear-bartender-physics.md"><img src="assets/gummy-bear-bartender-physics.gif" alt="軟糖熊調酒師物理互動測試" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2129277373853872189"><b>軟糖熊調酒師物理互動測試</b></a><br><sub>社群作品 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/zh-TW/gummy-bear-bartender-physics.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="cases/zh-TW/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="混凝土穹頂下的騎馬探索" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>混凝土穹頂下的騎馬探索</b></a><br><sub>社群作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-TW/domed-world-horse-riding.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="cases/zh-TW/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="皮卡運貨的物理駕駛遊戲" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>皮卡運貨的物理駕駛遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-TW/pickup-crate-physics-game.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -285,6 +291,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-90"></a><a href="cases/zh-TW/two-repository-bug-fix-benchmark.md"><img src="assets/two-repository-bug-fix-benchmark.webp" alt="兩個倉庫的缺陷修復評測" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2128857484005703836"><b>兩個倉庫的缺陷修復評測</b></a><br><sub>社群作品 · <a href="https://x.com/PawelHuryn">PawelHuryn</a></sub><br><a href="cases/zh-TW/two-repository-bug-fix-benchmark.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="cases/zh-TW/kernelbench-cuda-and-mega.md"><img src="assets/kernelbench-cuda-and-mega.webp" alt="KernelBench CUDA 與 Mega 實測" width="100%"></a><br><a href="https://x.com/elliotarledge/status/2129068531983827452"><b>KernelBench CUDA 與 Mega 實測</b></a><br><sub>社群作品 · <a href="https://x.com/elliotarledge">elliotarledge</a></sub><br><a href="cases/zh-TW/kernelbench-cuda-and-mega.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-99"></a><a href="cases/zh-TW/finance-last-exam-preview.md"><img src="assets/finance-last-exam-preview.webp" alt="Finance Last Exam 預覽版評測" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129443296678461466"><b>Finance Last Exam 預覽版評測</b></a><br><sub>社群作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-TW/finance-last-exam-preview.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="cases/zh-TW/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="用 MiniMax M4 回放測試 MFlashKV" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>用 MiniMax M4 回放測試 MFlashKV</b></a><br><sub>社群作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-TW/mflashkv-m4-replay.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
