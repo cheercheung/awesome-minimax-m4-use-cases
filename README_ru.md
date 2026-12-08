@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**107** примеров · Официальное демо 14 · Примеры сообщества 93
+**117** примеров · Официальное демо 14 · Примеры сообщества 103
 
 ### Ролик о запуске MiniMax M4
 
@@ -38,6 +38,7 @@
 
 ## Обновления
 
+- **2026-12-08** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования и дизайна, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-07** · Добавлено 10 примеров с оригинальными источниками, включая тесты GPU, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-06** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-05** · Добавлено 10 примеров с источниками в X, включая интерактивные демонстрации и опубликованные оценки.
@@ -52,13 +53,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (29)
+- [Видео из кода](#code-to-video) (31)
 - [Разработка ПО](#software-engineering) (2)
 - [3D-моделирование](#3d-modeling) (4)
-- [Интерактивные сайты](#interactive-web) (23)
-- [Игры](#games) (21)
-- [Визуализация продуктов и научных идей](#product-visualization) (18)
-- [Рабочие процессы и оценки](#evaluations) (10)
+- [Интерактивные сайты](#interactive-web) (24)
+- [Игры](#games) (25)
+- [Визуализация продуктов и научных идей](#product-visualization) (19)
+- [Рабочие процессы и оценки](#evaluations) (12)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -115,6 +116,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/ru/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Анимация робота, собирающего таймер Pomodoro" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Анимация робота, собирающего таймер Pomodoro</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/pomodoro-robot-code-animation.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/ru/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Сравнение японских садов в чашах" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Сравнение японских садов в чашах</b></a><br><sub>Пример сообщества · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/ru/japanese-garden-in-a-bowl.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/ru/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="Короткометражка в Blender по репозиторию Dodaios" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>Короткометражка в Blender по репозиторию Dodaios</b></a><br><sub>Пример сообщества · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/ru/dodaios-blender-repository-film.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/ru/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Ролик о подсчёте простых чисел, созданный кодом" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Ролик о подсчёте простых чисел, созданный кодом</b></a><br><sub>Пример сообщества · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/ru/prime-counting-code-explainer.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/ru/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Океан в бутылке с настройками погоды" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Океан в бутылке с настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ru/bottled-ocean-weather-controls.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/ru/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Прогулка по Акрополю в браузере" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Прогулка по Акрополю в браузере</b></a><br><sub>Пример сообщества · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/ru/acropolis-browser-walkthrough.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/ru/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Прогулка по After the Bell с гауссовым сплаттингом" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Прогулка по After the Bell с гауссовым сплаттингом</b></a><br><sub>Пример сообщества · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/ru/after-the-bell-gaussian-splats.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/ru/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Верховая прогулка под куполом" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Верховая прогулка под куполом</b></a><br><sub>Пример сообщества · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/ru/domed-world-horse-riding.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/ru/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Игра о пикапе с незакреплёнными ящиками" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Игра о пикапе с незакреплёнными ящиками</b></a><br><sub>Пример сообщества · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ru/pickup-crate-physics-game.md">Открыть описание</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/ru/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Баскетбол на полной площадке в Three.js" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Баскетбол на полной площадке в Three.js</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/full-court-threejs-basketball.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/ru/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="Восхождение по морской крепости" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>Восхождение по морской крепости</b></a><br><sub>Пример сообщества · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/ru/sea-fortress-climb.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/ru/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="Платформер с персонажем, созданным кодом" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>Платформер с персонажем, созданным кодом</b></a><br><sub>Пример сообщества · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ru/procedural-rig-platformer.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/ru/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Сравнение игры о Луне в одной среде" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Сравнение игры о Луне в одной среде</b></a><br><sub>Пример сообщества · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ru/moon-game-same-harness-comparison.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/ru/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Сравнение трёхмерных схем разборки камеры" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Сравнение трёхмерных схем разборки камеры</b></a><br><sub>Пример сообщества · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ru/camera-exploded-view-comparison.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/ru/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="Сравнение трёхмерных сцен фермы" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>Сравнение трёхмерных сцен фермы</b></a><br><sub>Пример сообщества · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/ru/farm-scene-comparison.md">Открыть описание</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/ru/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="Послойная модель здания Lloyd’s" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>Послойная модель здания Lloyd’s</b></a><br><sub>Пример сообщества · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/ru/lloyds-building-layered-model.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/ru/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Испытание MFlashKV на SSD с MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Испытание MFlashKV на SSD с MiniMax M4</b></a><br><sub>Пример сообщества · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ru/mflashkv-m4-replay.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/ru/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Тест Bito на длинных сеансах программирования" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Тест Bito на длинных сеансах программирования</b></a><br><sub>Пример сообщества · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/ru/bito-long-coding-sessions.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/ru/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Тест дизайнерской креативности Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Тест дизайнерской креативности Kombai</b></a><br><sub>Пример сообщества · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/ru/design-creativity-bench.md">Открыть описание</a></td>
 </tr>
 </table>
 

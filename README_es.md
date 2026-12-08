@@ -16,7 +16,7 @@
 
 Casos de uso de MiniMax M4 con vídeos originales, demos interactivas y notas para quienes desarrollan software o crean con código.
 
-**107** casos · Demo oficial 14 · Casos de la comunidad 93
+**117** casos · Demo oficial 14 · Casos de la comunidad 103
 
 ### Vídeo de lanzamiento de MiniMax M4
 
@@ -38,6 +38,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 
 ## Novedades
 
+- **2026-12-08** · Añadidos 10 casos con fuentes originales, entre pruebas de programación y diseño, demos interactivas y cortos hechos con código.
 - **2026-12-07** · Añadidos 10 casos con fuentes originales, entre pruebas de GPU, demos interactivas y cortos hechos con código.
 - **2026-12-06** · Añadidos 10 casos con fuentes originales, entre pruebas de programación, demos interactivas y cortos hechos con código.
 - **2026-12-05** · Añadidos 10 casos con fuentes en X, entre demostraciones interactivas y evaluaciones publicadas.
@@ -52,13 +53,13 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 - [Inicio rápido](#quick-start)
 - [Novedades](#news)
 - [Índice](#menu)
-- [Vídeo con código](#code-to-video) (29)
+- [Vídeo con código](#code-to-video) (31)
 - [Ingeniería de software](#software-engineering) (2)
 - [Modelado 3D](#3d-modeling) (4)
-- [Sitios web interactivos](#interactive-web) (23)
-- [Juegos](#games) (21)
-- [Visualización de productos y ciencia](#product-visualization) (18)
-- [Flujos de trabajo y evaluaciones](#evaluations) (10)
+- [Sitios web interactivos](#interactive-web) (24)
+- [Juegos](#games) (25)
+- [Visualización de productos y ciencia](#product-visualization) (19)
+- [Flujos de trabajo y evaluaciones](#evaluations) (12)
 - [Repositorios relacionados](#related-repositories)
 - [Agradecimientos](#acknowledge)
 
@@ -115,6 +116,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/es/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Animación en código de un robot y un temporizador" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Animación en código de un robot y un temporizador</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/es/pomodoro-robot-code-animation.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/es/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Comparación de jardines japoneses en cuencos" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Comparación de jardines japoneses en cuencos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/es/japanese-garden-in-a-bowl.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/es/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="Corto en Blender a partir del repositorio Dodaios" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>Corto en Blender a partir del repositorio Dodaios</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/es/dodaios-blender-repository-film.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/es/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Vídeo en código sobre el recuento de primos" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Vídeo en código sobre el recuento de primos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/es/prime-counting-code-explainer.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/es/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Un océano embotellado con control del tiempo" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Un océano embotellado con control del tiempo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/es/bottled-ocean-weather-controls.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/es/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Recorrido por la Acrópolis en el navegador" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Recorrido por la Acrópolis en el navegador</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/es/acropolis-browser-walkthrough.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/es/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Recorrido por After the Bell con Gaussian splatting" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Recorrido por After the Bell con Gaussian splatting</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/es/after-the-bell-gaussian-splats.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/es/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Exploración a caballo bajo una cúpula" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Exploración a caballo bajo una cúpula</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/es/domed-world-horse-riding.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/es/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Juego de una camioneta con cajas sueltas" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Juego de una camioneta con cajas sueltas</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/es/pickup-crate-physics-game.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/es/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Baloncesto a cancha completa con Three.js" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Baloncesto a cancha completa con Three.js</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/es/full-court-threejs-basketball.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/es/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="Escalada en la fortaleza marina" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>Escalada en la fortaleza marina</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/es/sea-fortress-climb.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/es/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="Juego de plataformas con un personaje de rig procedural" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>Juego de plataformas con un personaje de rig procedural</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/es/procedural-rig-platformer.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/es/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Juego lunar en el mismo entorno de ejecución" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Juego lunar en el mismo entorno de ejecución</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/es/moon-game-same-harness-comparison.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/es/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Comparación de vistas despiezadas de una cámara" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Comparación de vistas despiezadas de una cámara</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/es/camera-exploded-view-comparison.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/es/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="Comparación de una granja en 3D" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>Comparación de una granja en 3D</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/es/farm-scene-comparison.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/es/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="Modelo por capas del edificio Lloyd’s" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>Modelo por capas del edificio Lloyd’s</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/es/lloyds-building-layered-model.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/es/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Prueba de MFlashKV con SSD en MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Prueba de MFlashKV con SSD en MiniMax M4</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/es/mflashkv-m4-replay.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/es/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Prueba de sesiones largas de programación de Bito" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Prueba de sesiones largas de programación de Bito</b></a><br><sub>Caso de la comunidad · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/es/bito-long-coding-sessions.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/es/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Evaluación de creatividad de diseño de Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Evaluación de creatividad de diseño de Kombai</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/es/design-creativity-bench.md">Ver el caso</a></td>
 </tr>
 </table>
 

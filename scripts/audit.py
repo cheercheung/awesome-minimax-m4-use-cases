@@ -97,6 +97,14 @@ class Gallery(HTMLParser):
 
 
 def check_creator_link(source, author_url, platform):
+    if platform=='Web':
+        article=urlsplit(source)
+        publisher=urlsplit(author_url)
+        require(article.scheme==publisher.scheme=='https' and article.hostname
+                and article.netloc==publisher.netloc and article.username is None
+                and article.path not in ('','/') and article.path!=publisher.path,
+                f'Invalid first-party publication attribution for {source}')
+        return
     if platform=='HN':
         parsed=urlsplit(author_url)
         require(HN_ITEM.fullmatch(source) and parsed.scheme=='https'
@@ -147,6 +155,12 @@ def check_inventory(data):
                     and len(set(pages))==len(pages) and all(urlsplit(page).scheme=='https' for page in pages)
                     and not row.get('source_video') and not row.get('source_thumbnail'),
                     f'Invalid browser preview in {row["id"]}')
+        if kind=='publisher-image' or row.get('source_platform')=='Web':
+            figure=urlsplit(row.get('source_thumbnail',''))
+            require(kind=='publisher-image' and row.get('source_platform')=='Web'
+                    and figure.scheme=='https' and figure.netloc==urlsplit(row['source_url']).netloc
+                    and figure.path not in ('','/') and not row.get('source_video'),
+                    f'Invalid first-party figure in {row["id"]}')
         if kind in ('video-excerpt','source-image'):
             require(urlsplit(row['source_thumbnail']).netloc=='pbs.twimg.com',f'Invalid source thumbnail in {row["id"]}')
         if kind=='video-excerpt':

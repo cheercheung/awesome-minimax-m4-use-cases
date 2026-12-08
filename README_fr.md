@@ -16,7 +16,7 @@
 
 Des cas d’usage de MiniMax M4 accompagnés de vidéos originales, de démos interactives et de notes pour les développeurs et les créateurs.
 
-**107** cas · Démo officielle 14 · Cas de la communauté 93
+**117** cas · Démo officielle 14 · Cas de la communauté 103
 
 ### Vidéo de lancement de MiniMax M4
 
@@ -38,6 +38,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 
 ## Actualités
 
+- **2026-12-08** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de programmation et de design, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-07** · Ajout de 10 cas avec leurs sources d’origine, dont des tests GPU, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-06** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de programmation, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-05** · Ajout de 10 cas sourcés sur X, dont des démonstrations interactives et des évaluations publiées.
@@ -52,13 +53,13 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 - [Démarrage rapide](#quick-start)
 - [Actualités](#news)
 - [Sommaire](#menu)
-- [Vidéo par le code](#code-to-video) (29)
+- [Vidéo par le code](#code-to-video) (31)
 - [Génie logiciel](#software-engineering) (2)
 - [Modélisation 3D](#3d-modeling) (4)
-- [Sites web interactifs](#interactive-web) (23)
-- [Jeux](#games) (21)
-- [Visualisation de produits et de sciences](#product-visualization) (18)
-- [Flux de travail et évaluations](#evaluations) (10)
+- [Sites web interactifs](#interactive-web) (24)
+- [Jeux](#games) (25)
+- [Visualisation de produits et de sciences](#product-visualization) (19)
+- [Flux de travail et évaluations](#evaluations) (12)
 - [Dépôts associés](#related-repositories)
 - [Remerciements](#acknowledge)
 
@@ -115,6 +116,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/fr/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Animation codée d’un robot et d’un minuteur" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Animation codée d’un robot et d’un minuteur</b></a><br><sub>Cas de la communauté · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/fr/pomodoro-robot-code-animation.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/fr/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Comparaison de jardins japonais miniatures en bol" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Comparaison de jardins japonais miniatures en bol</b></a><br><sub>Cas de la communauté · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/fr/japanese-garden-in-a-bowl.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/fr/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="Court métrage Blender à partir du dépôt Dodaios" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>Court métrage Blender à partir du dépôt Dodaios</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/fr/dodaios-blender-repository-film.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/fr/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Vidéo en code sur le comptage des nombres premiers" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Vidéo en code sur le comptage des nombres premiers</b></a><br><sub>Cas de la communauté · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/fr/prime-counting-code-explainer.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/fr/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Océan en bouteille avec réglages météo" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Océan en bouteille avec réglages météo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/fr/bottled-ocean-weather-controls.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/fr/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Visite de l’Acropole dans le navigateur" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Visite de l’Acropole dans le navigateur</b></a><br><sub>Cas de la communauté · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/fr/acropolis-browser-walkthrough.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/fr/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Visite d’After the Bell par splatting gaussien" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Visite d’After the Bell par splatting gaussien</b></a><br><sub>Cas de la communauté · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/fr/after-the-bell-gaussian-splats.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/fr/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Exploration à cheval sous un dôme" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Exploration à cheval sous un dôme</b></a><br><sub>Cas de la communauté · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/fr/domed-world-horse-riding.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/fr/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Jeu de conduite avec un pick-up et des caisses libres" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Jeu de conduite avec un pick-up et des caisses libres</b></a><br><sub>Cas de la communauté · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/fr/pickup-crate-physics-game.md">Ouvrir la fiche</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/fr/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Basketball sur terrain entier avec Three.js" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Basketball sur terrain entier avec Three.js</b></a><br><sub>Cas de la communauté · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/fr/full-court-threejs-basketball.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/fr/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="Jeu d’escalade dans une forteresse maritime" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>Jeu d’escalade dans une forteresse maritime</b></a><br><sub>Cas de la communauté · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/fr/sea-fortress-climb.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/fr/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="Jeu de plateforme avec un personnage articulé par code" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>Jeu de plateforme avec un personnage articulé par code</b></a><br><sub>Cas de la communauté · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/fr/procedural-rig-platformer.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/fr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Jeu lunaire dans le même environnement de test" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Jeu lunaire dans le même environnement de test</b></a><br><sub>Cas de la communauté · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/fr/moon-game-same-harness-comparison.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/fr/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Comparaison de vues éclatées d’un appareil photo" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Comparaison de vues éclatées d’un appareil photo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/fr/camera-exploded-view-comparison.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/fr/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="Comparaison d’une scène de ferme en 3D" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>Comparaison d’une scène de ferme en 3D</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/fr/farm-scene-comparison.md">Ouvrir la fiche</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/fr/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="Maquette par couches du bâtiment Lloyd’s" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>Maquette par couches du bâtiment Lloyd’s</b></a><br><sub>Cas de la communauté · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/fr/lloyds-building-layered-model.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/fr/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Test de MFlashKV sur SSD avec MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Test de MFlashKV sur SSD avec MiniMax M4</b></a><br><sub>Cas de la communauté · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/fr/mflashkv-m4-replay.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/fr/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Test Bito de longues sessions de programmation" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Test Bito de longues sessions de programmation</b></a><br><sub>Cas de la communauté · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/fr/bito-long-coding-sessions.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/fr/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Évaluation de la créativité en design de Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Évaluation de la créativité en design de Kombai</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/fr/design-creativity-bench.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 

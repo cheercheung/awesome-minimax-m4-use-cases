@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**107** 個案例 · 官方展示 14 · 社群案例 93
+**117** 個案例 · 官方展示 14 · 社群案例 103
 
 ### MiniMax M4 上線宣傳片
 
@@ -38,6 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
+- **2026-12-08** · 新增 10 個附原始出處的案例，涵蓋程式與設計實測、互動展示與程式碼短片。
 - **2026-12-07** · 新增 10 個附原始出處的案例，涵蓋GPU 實測、互動展示與程式碼短片。
 - **2026-12-06** · 新增 10 個附原始出處的案例，涵蓋程式實測、互動展示與程式碼短片。
 - **2026-12-05** · 新增 10 個有 X 原始出處的案例，涵蓋互動展示和公開評測。
@@ -52,13 +53,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (29)
+- [程式碼生成影片](#code-to-video) (31)
 - [軟體工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [互動網站](#interactive-web) (23)
-- [遊戲](#games) (21)
-- [產品與科學視覺化](#product-visualization) (18)
-- [工作任務與同題評測](#evaluations) (10)
+- [互動網站](#interactive-web) (24)
+- [遊戲](#games) (25)
+- [產品與科學視覺化](#product-visualization) (19)
+- [工作任務與同題評測](#evaluations) (12)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -115,6 +116,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/zh-TW/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="番茄鍾機器人的程式碼動畫" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>番茄鍾機器人的程式碼動畫</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/pomodoro-robot-code-animation.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/zh-TW/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="碗中日式庭園對照" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>碗中日式庭園對照</b></a><br><sub>社群作品 · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/zh-TW/japanese-garden-in-a-bowl.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/zh-TW/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="從 Dodaios 倉庫製作 Blender 短片" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>從 Dodaios 倉庫製作 Blender 短片</b></a><br><sub>社群作品 · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/zh-TW/dodaios-blender-repository-film.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/zh-TW/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="用程式碼製作質數計數科普短片" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>用程式碼製作質數計數科普短片</b></a><br><sub>社群作品 · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/zh-TW/prime-counting-code-explainer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/zh-TW/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="可調天氣的瓶中海洋" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>可調天氣的瓶中海洋</b></a><br><sub>社群作品 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/zh-TW/bottled-ocean-weather-controls.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/zh-TW/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="雅典衛城的瀏覽器漫遊" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>雅典衛城的瀏覽器漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/zh-TW/acropolis-browser-walkthrough.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/zh-TW/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="《After the Bell》高斯潑濺漫遊" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>《After the Bell》高斯潑濺漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/zh-TW/after-the-bell-gaussian-splats.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/zh-TW/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="混凝土穹頂下的騎馬探索" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>混凝土穹頂下的騎馬探索</b></a><br><sub>社群作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-TW/domed-world-horse-riding.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/zh-TW/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="皮卡運貨的物理駕駛遊戲" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>皮卡運貨的物理駕駛遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-TW/pickup-crate-physics-game.md">查看案例詳情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/zh-TW/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Three.js 全場籃球遊戲" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Three.js 全場籃球遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-TW/full-court-threejs-basketball.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/zh-TW/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="海上堡壘攀爬遊戲" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>海上堡壘攀爬遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/zh-TW/sea-fortress-climb.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/zh-TW/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="程式化角色繫結的平臺遊戲" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>程式化角色繫結的平臺遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-TW/procedural-rig-platformer.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/zh-TW/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同一工具環境下的月球遊戲對照" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同一工具環境下的月球遊戲對照</b></a><br><sub>社群作品 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/zh-TW/moon-game-same-harness-comparison.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/zh-TW/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="相機 3D 爆炸圖對比" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>相機 3D 爆炸圖對比</b></a><br><sub>社群作品 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/zh-TW/camera-exploded-view-comparison.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/zh-TW/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="3D 農場場景對比" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>3D 農場場景對比</b></a><br><sub>社群作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-TW/farm-scene-comparison.md">查看案例詳情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/zh-TW/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="勞合社大樓的分層模型" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>勞合社大樓的分層模型</b></a><br><sub>社群作品 · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/zh-TW/lloyds-building-layered-model.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/zh-TW/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="用 MiniMax M4 回放測試 MFlashKV" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>用 MiniMax M4 回放測試 MFlashKV</b></a><br><sub>社群作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-TW/mflashkv-m4-replay.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/zh-TW/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito 長程編碼實測" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito 長程編碼實測</b></a><br><sub>社群作品 · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/zh-TW/bito-long-coding-sessions.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/zh-TW/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombai 設計創意評測" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombai 設計創意評測</b></a><br><sub>社群作品 · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/zh-TW/design-creativity-bench.md">查看案例詳情</a></td>
 </tr>
 </table>
 

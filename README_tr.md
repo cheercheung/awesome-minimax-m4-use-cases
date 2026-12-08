@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**107** örnek · Resmî demo 14 · Topluluk örnekleri 93
+**117** örnek · Resmî demo 14 · Topluluk örnekleri 103
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-08** · Kodlama ve tasarım testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-07** · GPU testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-06** · Kodlama testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-05** · Etkileşimli demoları ve yayımlanmış değerlendirmeleri kapsayan, X kaynaklı 10 örnek eklendi.
@@ -52,13 +53,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (29)
+- [Kodla video](#code-to-video) (31)
 - [Yazılım mühendisliği](#software-engineering) (2)
 - [3B modelleme](#3d-modeling) (4)
-- [Etkileşimli web siteleri](#interactive-web) (23)
-- [Oyunlar](#games) (21)
-- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (18)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (10)
+- [Etkileşimli web siteleri](#interactive-web) (24)
+- [Oyunlar](#games) (25)
+- [Ürün ve Bilim Görselleştirmesi](#product-visualization) (19)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (12)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -115,6 +116,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/tr/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="Pomodoro zamanlayıcısı yapan robot animasyonu" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>Pomodoro zamanlayıcısı yapan robot animasyonu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/pomodoro-robot-code-animation.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/tr/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="Kâse içinde Japon bahçesi karşılaştırması" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>Kâse içinde Japon bahçesi karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/tr/japanese-garden-in-a-bowl.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/tr/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="Dodaios deposundan Blender kısa filmi" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>Dodaios deposundan Blender kısa filmi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/tr/dodaios-blender-repository-film.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/tr/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Asal sayıları saymayı anlatan kodlu video" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Asal sayıları saymayı anlatan kodlu video</b></a><br><sub>Topluluk örneği · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/tr/prime-counting-code-explainer.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/tr/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Hava durumu ayarlanabilen şişedeki okyanus" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Hava durumu ayarlanabilen şişedeki okyanus</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/tr/bottled-ocean-weather-controls.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/tr/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Tarayıcıda Akropolis gezintisi" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Tarayıcıda Akropolis gezintisi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/tr/acropolis-browser-walkthrough.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/tr/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="After the Bell’de Gaussian splatting ile gezinme" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>After the Bell’de Gaussian splatting ile gezinme</b></a><br><sub>Topluluk örneği · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/tr/after-the-bell-gaussian-splats.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/tr/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="Kubbe altında atla keşif" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>Kubbe altında atla keşif</b></a><br><sub>Topluluk örneği · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/tr/domed-world-horse-riding.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/tr/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="Kamyonet ve sabitlenmemiş kasalar oyunu" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>Kamyonet ve sabitlenmemiş kasalar oyunu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/tr/pickup-crate-physics-game.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/tr/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Three.js ile tam saha basketbol" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Three.js ile tam saha basketbol</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/tr/full-court-threejs-basketball.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/tr/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="Deniz kalesine tırmanma oyunu" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>Deniz kalesine tırmanma oyunu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/tr/sea-fortress-climb.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/tr/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="Karakteri kodla modellenen platform oyunu" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>Karakteri kodla modellenen platform oyunu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/tr/procedural-rig-platformer.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/tr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Aynı çalışma ortamında Ay oyunu karşılaştırması" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Aynı çalışma ortamında Ay oyunu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/tr/moon-game-same-harness-comparison.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/tr/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="Fotoğraf makinesi parçalarının 3D gösterimi" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>Fotoğraf makinesi parçalarının 3D gösterimi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/tr/camera-exploded-view-comparison.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/tr/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="3D çiftlik sahnesi karşılaştırması" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>3D çiftlik sahnesi karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/tr/farm-scene-comparison.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/tr/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="Lloyd’s Binası’nın katmanlı modeli" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>Lloyd’s Binası’nın katmanlı modeli</b></a><br><sub>Topluluk örneği · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/tr/lloyds-building-layered-model.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/tr/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MiniMax M4 ile MFlashKV SSD deneyi" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MiniMax M4 ile MFlashKV SSD deneyi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/tr/mflashkv-m4-replay.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/tr/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito’nun uzun kodlama oturumu testi" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito’nun uzun kodlama oturumu testi</b></a><br><sub>Topluluk örneği · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/tr/bito-long-coding-sessions.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/tr/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombai tasarım yaratıcılığı testi" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombai tasarım yaratıcılığı testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/tr/design-creativity-bench.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 

@@ -16,7 +16,7 @@
 
 MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频、可交互演示与创作者记录。
 
-**107** 条案例 · 官方演示 14 · 社区案例 93
+**117** 条案例 · 官方演示 14 · 社区案例 103
 
 ### MiniMax M4 上线宣传片
 
@@ -38,6 +38,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 
 ## 更新
 
+- **2026-12-08** · 新增 10 个附原始出处的案例，涵盖代码与设计实测、交互演示和代码短片。
 - **2026-12-07** · 新增 10 个附原始出处的案例，涵盖GPU 实测、交互演示和代码短片。
 - **2026-12-06** · 新增 10 个附原始出处的案例，涵盖代码实测、交互演示和代码短片。
 - **2026-12-05** · 新增 10 个有 X 原始出处的案例，涵盖交互演示和公开评测。
@@ -52,13 +53,13 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 - [快速开始](#quick-start)
 - [更新](#news)
 - [目录](#menu)
-- [代码生成视频](#code-to-video) (29)
+- [代码生成视频](#code-to-video) (31)
 - [软件工程](#software-engineering) (2)
 - [3D 建模](#3d-modeling) (4)
-- [交互网站](#interactive-web) (23)
-- [游戏](#games) (21)
-- [产品与科学可视化](#product-visualization) (18)
-- [工作任务与同题评测](#evaluations) (10)
+- [交互网站](#interactive-web) (24)
+- [游戏](#games) (25)
+- [产品与科学可视化](#product-visualization) (19)
+- [工作任务与同题评测](#evaluations) (12)
 - [相关仓库](#related-repositories)
 - [致谢](#acknowledge)
 
@@ -115,6 +116,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <tr>
 <td width="33%" valign="top"><a id="case-104"></a><a href="cases/zh-CN/pomodoro-robot-code-animation.md"><img src="assets/pomodoro-robot-code-animation.gif" alt="番茄钟机器人的代码动画" width="100%"></a><br><a href="https://x.com/karankendre/status/2129085701006426114"><b>番茄钟机器人的代码动画</b></a><br><sub>社区作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-CN/pomodoro-robot-code-animation.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="cases/zh-CN/japanese-garden-in-a-bowl.md"><img src="assets/japanese-garden-in-a-bowl.gif" alt="碗中日式庭园对照" width="100%"></a><br><a href="https://x.com/IryhaCodex/status/2129714482591207497"><b>碗中日式庭园对照</b></a><br><sub>社区作品 · <a href="https://x.com/IryhaCodex">IryhaCodex</a></sub><br><a href="cases/zh-CN/japanese-garden-in-a-bowl.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="cases/zh-CN/dodaios-blender-repository-film.md"><img src="assets/dodaios-blender-repository-film.gif" alt="从 Dodaios 仓库制作 Blender 短片" width="100%"></a><br><a href="https://x.com/Ox_NVO/status/2129881028734910839"><b>从 Dodaios 仓库制作 Blender 短片</b></a><br><sub>社区作品 · <a href="https://x.com/Ox_NVO">Ox_NVO</a></sub><br><a href="cases/zh-CN/dodaios-blender-repository-film.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="cases/zh-CN/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="用代码制作质数计数科普短片" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>用代码制作质数计数科普短片</b></a><br><sub>社区作品 · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/zh-CN/prime-counting-code-explainer.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -191,7 +197,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <tr>
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/zh-CN/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="可调天气的瓶中海洋" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>可调天气的瓶中海洋</b></a><br><sub>社区作品 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/zh-CN/bottled-ocean-weather-controls.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/zh-CN/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="雅典卫城的浏览器漫游" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>雅典卫城的浏览器漫游</b></a><br><sub>社区作品 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/zh-CN/acropolis-browser-walkthrough.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="cases/zh-CN/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="《After the Bell》高斯泼溅漫游" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>《After the Bell》高斯泼溅漫游</b></a><br><sub>社区作品 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/zh-CN/after-the-bell-gaussian-splats.md">查看案例详情</a></td>
 </tr>
 </table>
 
@@ -235,6 +241,16 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-102"></a><a href="cases/zh-CN/domed-world-horse-riding.md"><img src="assets/domed-world-horse-riding.gif" alt="混凝土穹顶下的骑马探索" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2129142729980703115"><b>混凝土穹顶下的骑马探索</b></a><br><sub>社区作品 · <a href="https://x.com/UFO2002616">UFO2002616</a></sub><br><a href="cases/zh-CN/domed-world-horse-riding.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="cases/zh-CN/pickup-crate-physics-game.md"><img src="assets/pickup-crate-physics-game.gif" alt="皮卡运货的物理驾驶游戏" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129636806434132410"><b>皮卡运货的物理驾驶游戏</b></a><br><sub>社区作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-CN/pickup-crate-physics-game.md">查看案例详情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="cases/zh-CN/full-court-threejs-basketball.md"><img src="assets/full-court-threejs-basketball.gif" alt="Three.js 全场篮球游戏" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129881421666037947"><b>Three.js 全场篮球游戏</b></a><br><sub>社区作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-CN/full-court-threejs-basketball.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="cases/zh-CN/sea-fortress-climb.md"><img src="assets/sea-fortress-climb.gif" alt="海上堡垒攀爬游戏" width="100%"></a><br><a href="https://x.com/MAXdeg0/status/2129861074853728691"><b>海上堡垒攀爬游戏</b></a><br><sub>社区作品 · <a href="https://x.com/MAXdeg0">MAXdeg0</a></sub><br><a href="cases/zh-CN/sea-fortress-climb.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="cases/zh-CN/procedural-rig-platformer.md"><img src="assets/procedural-rig-platformer.gif" alt="程序化角色绑定的平台游戏" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129545631400391002"><b>程序化角色绑定的平台游戏</b></a><br><sub>社区作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-CN/procedural-rig-platformer.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="cases/zh-CN/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同一工具环境下的月球游戏对照" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同一工具环境下的月球游戏对照</b></a><br><sub>社区作品 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/zh-CN/moon-game-same-harness-comparison.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="product-visualization"></a>
@@ -272,6 +288,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-83"></a><a href="cases/zh-CN/camera-exploded-view-comparison.md"><img src="assets/camera-exploded-view-comparison.gif" alt="相机 3D 爆炸图对比" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2128898900857880591"><b>相机 3D 爆炸图对比</b></a><br><sub>社区作品 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/zh-CN/camera-exploded-view-comparison.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-97"></a><a href="cases/zh-CN/farm-scene-comparison.md"><img src="assets/farm-scene-comparison.gif" alt="3D 农场场景对比" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2129234069666025532"><b>3D 农场场景对比</b></a><br><sub>社区作品 · <a href="https://x.com/Bhavani_00007">Bhavani_00007</a></sub><br><a href="cases/zh-CN/farm-scene-comparison.md">查看案例详情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="cases/zh-CN/lloyds-building-layered-model.md"><img src="assets/lloyds-building-layered-model.gif" alt="劳合社大楼的分层模型" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2129923287157461161"><b>劳合社大楼的分层模型</b></a><br><sub>社区作品 · <a href="https://x.com/atulkumarzz">atulkumarzz</a></sub><br><a href="cases/zh-CN/lloyds-building-layered-model.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="evaluations"></a>
@@ -296,8 +317,8 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/zh-CN/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="用 MiniMax M4 回放测试 MFlashKV" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>用 MiniMax M4 回放测试 MFlashKV</b></a><br><sub>社区作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-CN/mflashkv-m4-replay.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-108"></a><a href="cases/zh-CN/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito 长程编码实测" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito 长程编码实测</b></a><br><sub>社区作品 · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/zh-CN/bito-long-coding-sessions.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="cases/zh-CN/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombai 设计创意评测" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombai 设计创意评测</b></a><br><sub>社区作品 · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/zh-CN/design-creativity-bench.md">查看案例详情</a></td>
 </tr>
 </table>
 
