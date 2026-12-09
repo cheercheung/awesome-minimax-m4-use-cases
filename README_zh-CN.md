@@ -16,7 +16,7 @@
 
 MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频、可交互演示与创作者记录。
 
-**117** 条案例 · 官方演示 14 · 社区案例 103
+**127** 条案例 · 官方演示 14 · 社区案例 113
 
 ### MiniMax M4 上线宣传片
 
@@ -38,6 +38,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 
 ## 更新
 
+- **2026-12-09** · 新增 10 个附原始出处的案例，涵盖工作流程实测、交互演示和代码短片。
 - **2026-12-08** · 新增 10 个附原始出处的案例，涵盖代码与设计实测、交互演示和代码短片。
 - **2026-12-07** · 新增 10 个附原始出处的案例，涵盖GPU 实测、交互演示和代码短片。
 - **2026-12-06** · 新增 10 个附原始出处的案例，涵盖代码实测、交互演示和代码短片。
@@ -53,13 +54,13 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 - [快速开始](#quick-start)
 - [更新](#news)
 - [目录](#menu)
-- [代码生成视频](#code-to-video) (31)
+- [代码生成视频](#code-to-video) (34)
 - [软件工程](#software-engineering) (2)
-- [3D 建模](#3d-modeling) (4)
-- [交互网站](#interactive-web) (24)
-- [游戏](#games) (25)
+- [3D 建模](#3d-modeling) (5)
+- [交互网站](#interactive-web) (25)
+- [游戏](#games) (26)
 - [产品与科学可视化](#product-visualization) (19)
-- [工作任务与同题评测](#evaluations) (12)
+- [工作任务与同题评测](#evaluations) (16)
 - [相关仓库](#related-repositories)
 - [致谢](#acknowledge)
 
@@ -120,6 +121,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/zh-CN/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="用代码制作质数计数科普短片" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>用代码制作质数计数科普短片</b></a><br><sub>社区作品 · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/zh-CN/prime-counting-code-explainer.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/zh-CN/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="行星环形成的代码动画对照" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>行星环形成的代码动画对照</b></a><br><sub>社区作品 · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/zh-CN/planetary-ring-formation-animation.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/zh-CN/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="沙漏里的七个时代" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>沙漏里的七个时代</b></a><br><sub>社区作品 · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/zh-CN/hourglass-civilization-film.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/zh-CN/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova 编写并试玩打砖块" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova 编写并试玩打砖块</b></a><br><sub>社区作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-CN/nova-builds-breakout-film.md">查看案例详情</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/zh-CN/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="哈勃太空望远镜" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>哈勃太空望远镜</b></a><br><sub>官方演示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-CN/hubble-space-telescope.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/zh-CN/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="单张图像转仙侠三维场景" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>单张图像转仙侠三维场景</b></a><br><sub>社区作品 · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/zh-CN/single-image-xianxia-gaussian-splats.md">查看案例详情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/zh-CN/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="可调天气的瓶中海洋" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>可调天气的瓶中海洋</b></a><br><sub>社区作品 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/zh-CN/bottled-ocean-weather-controls.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/zh-CN/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="雅典卫城的浏览器漫游" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>雅典卫城的浏览器漫游</b></a><br><sub>社区作品 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/zh-CN/acropolis-browser-walkthrough.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/zh-CN/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="《After the Bell》高斯泼溅漫游" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>《After the Bell》高斯泼溅漫游</b></a><br><sub>社区作品 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/zh-CN/after-the-bell-gaussian-splats.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/zh-CN/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="布达佩斯交通与天气漫游" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>布达佩斯交通与天气漫游</b></a><br><sub>社区作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-CN/budapest-transport-and-weather.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/zh-CN/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同一工具环境下的月球游戏对照" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同一工具环境下的月球游戏对照</b></a><br><sub>社区作品 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/zh-CN/moon-game-same-harness-comparison.md">查看案例详情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/zh-CN/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="《最后的雪橇》网页游戏" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>《最后的雪橇》网页游戏</b></a><br><sub>社区作品 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/zh-CN/last-sleigh-chimney-game.md">查看案例详情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ MiniMax M4 用例库，面向开发者和创意编程读者，收录原始视频
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/zh-CN/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="用 MiniMax M4 回放测试 MFlashKV" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>用 MiniMax M4 回放测试 MFlashKV</b></a><br><sub>社区作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-CN/mflashkv-m4-replay.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/zh-CN/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito 长程编码实测" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito 长程编码实测</b></a><br><sub>社区作品 · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/zh-CN/bito-long-coding-sessions.md">查看案例详情</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/zh-CN/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombai 设计创意评测" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombai 设计创意评测</b></a><br><sub>社区作品 · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/zh-CN/design-creativity-bench.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/zh-CN/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Laravel 小票导入与核验" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Laravel 小票导入与核验</b></a><br><sub>社区作品 · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/zh-CN/laravel-receipt-import-validation.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/zh-CN/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Spring Prompt 商业内容输出实测" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Spring Prompt 商业内容输出实测</b></a><br><sub>社区作品 · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/zh-CN/spring-prompt-business-output-tests.md">查看案例详情</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/zh-CN/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="羊驼羊毛交互测试" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>羊驼羊毛交互测试</b></a><br><sub>社区作品 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/zh-CN/alpaca-wool-interaction-test.md">查看案例详情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/zh-CN/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy 视频工具并发故障" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy 视频工具并发故障</b></a><br><sub>社区作品 · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/zh-CN/workbuddy-video-tool-concurrency.md">查看案例详情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

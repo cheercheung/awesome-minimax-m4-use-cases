@@ -16,7 +16,7 @@
 
 Casos de uso do MiniMax M4 com vídeos originais, demos interativas e notas para quem desenvolve software ou cria com código.
 
-**117** casos · Demo oficial 14 · Casos da comunidade 103
+**127** casos · Demo oficial 14 · Casos da comunidade 113
 
 ### Vídeo de lançamento do MiniMax M4
 
@@ -38,6 +38,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 
 ## Novidades
 
+- **2026-12-09** · Adicionados 10 casos com fontes originais, incluindo testes de fluxos de trabalho, demos interativas e curtas feitos com código.
 - **2026-12-08** · Adicionados 10 casos com fontes originais, incluindo testes de programação e design, demos interativas e curtas feitos com código.
 - **2026-12-07** · Adicionados 10 casos com fontes originais, incluindo testes de GPU, demos interativas e curtas feitos com código.
 - **2026-12-06** · Adicionados 10 casos com fontes originais, incluindo testes de programação, demos interativas e curtas feitos com código.
@@ -53,13 +54,13 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 - [Início rápido](#quick-start)
 - [Novidades](#news)
 - [Índice](#menu)
-- [Vídeo com código](#code-to-video) (31)
+- [Vídeo com código](#code-to-video) (34)
 - [Engenharia de software](#software-engineering) (2)
-- [Modelagem 3D](#3d-modeling) (4)
-- [Sites interativos](#interactive-web) (24)
-- [Jogos](#games) (25)
+- [Modelagem 3D](#3d-modeling) (5)
+- [Sites interativos](#interactive-web) (25)
+- [Jogos](#games) (26)
 - [Visualização de produtos e ciência](#product-visualization) (19)
-- [Fluxos de trabalho e avaliações](#evaluations) (12)
+- [Fluxos de trabalho e avaliações](#evaluations) (16)
 - [Repositórios relacionados](#related-repositories)
 - [Agradecimentos](#acknowledge)
 
@@ -120,6 +121,11 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/pt/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Vídeo em código sobre a contagem de primos" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Vídeo em código sobre a contagem de primos</b></a><br><sub>Caso da comunidade · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/pt/prime-counting-code-explainer.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/pt/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="Formação de um anel planetário com código" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>Formação de um anel planetário com código</b></a><br><sub>Caso da comunidade · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/pt/planetary-ring-formation-animation.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/pt/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="Sete eras em uma ampulheta" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>Sete eras em uma ampulheta</b></a><br><sub>Caso da comunidade · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/pt/hourglass-civilization-film.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/pt/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova programa e joga Breakout" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova programa e joga Breakout</b></a><br><sub>Caso da comunidade · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/pt/nova-builds-breakout-film.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/pt/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Telescópio espacial Hubble" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Telescópio espacial Hubble</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/pt/hubble-space-telescope.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/pt/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Uma cena xianxia a partir de uma imagem" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Uma cena xianxia a partir de uma imagem</b></a><br><sub>Caso da comunidade · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/pt/single-image-xianxia-gaussian-splats.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/pt/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Oceano em uma garrafa com controle de clima" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Oceano em uma garrafa com controle de clima</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/pt/bottled-ocean-weather-controls.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/pt/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Passeio pela Acrópole no navegador" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Passeio pela Acrópole no navegador</b></a><br><sub>Caso da comunidade · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/pt/acropolis-browser-walkthrough.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/pt/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Passeio por After the Bell com gaussian splatting" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Passeio por After the Bell com gaussian splatting</b></a><br><sub>Caso da comunidade · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/pt/after-the-bell-gaussian-splats.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/pt/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Passeio por Budapeste com transporte e clima" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Passeio por Budapeste com transporte e clima</b></a><br><sub>Caso da comunidade · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/pt/budapest-transport-and-weather.md">Ver o caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/pt/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Jogo lunar no mesmo ambiente" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Jogo lunar no mesmo ambiente</b></a><br><sub>Caso da comunidade · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/pt/moon-game-same-harness-comparison.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/pt/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh, um jogo de navegador" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh, um jogo de navegador</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/pt/last-sleigh-chimney-game.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/pt/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Teste de MFlashKV com SSD no MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Teste de MFlashKV com SSD no MiniMax M4</b></a><br><sub>Caso da comunidade · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/pt/mflashkv-m4-replay.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/pt/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Teste da Bito de sessões longas de programação" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Teste da Bito de sessões longas de programação</b></a><br><sub>Caso da comunidade · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/pt/bito-long-coding-sessions.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/pt/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Teste de criatividade em design da Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Teste de criatividade em design da Kombai</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/pt/design-creativity-bench.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/pt/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Importação e validação de recibos em Laravel" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Importação e validação de recibos em Laravel</b></a><br><sub>Caso da comunidade · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/pt/laravel-receipt-import-validation.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/pt/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Testes de produção de conteúdo empresarial da Spring Prompt" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Testes de produção de conteúdo empresarial da Spring Prompt</b></a><br><sub>Caso da comunidade · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/pt/spring-prompt-business-output-tests.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/pt/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="Teste de interação com a lã de alpaca" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>Teste de interação com a lã de alpaca</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/pt/alpaca-wool-interaction-test.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/pt/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Falha nas chamadas simultâneas de vídeo no WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Falha nas chamadas simultâneas de vídeo no WorkBuddy</b></a><br><sub>Caso da comunidade · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/pt/workbuddy-video-tool-concurrency.md">Ver o caso</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

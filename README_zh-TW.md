@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**117** 個案例 · 官方展示 14 · 社群案例 103
+**127** 個案例 · 官方展示 14 · 社群案例 113
 
 ### MiniMax M4 上線宣傳片
 
@@ -38,6 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
+- **2026-12-09** · 新增 10 個附原始出處的案例，涵蓋工作流程實測、互動展示與程式碼短片。
 - **2026-12-08** · 新增 10 個附原始出處的案例，涵蓋程式與設計實測、互動展示與程式碼短片。
 - **2026-12-07** · 新增 10 個附原始出處的案例，涵蓋GPU 實測、互動展示與程式碼短片。
 - **2026-12-06** · 新增 10 個附原始出處的案例，涵蓋程式實測、互動展示與程式碼短片。
@@ -53,13 +54,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (31)
+- [程式碼生成影片](#code-to-video) (34)
 - [軟體工程](#software-engineering) (2)
-- [3D 建模](#3d-modeling) (4)
-- [互動網站](#interactive-web) (24)
-- [遊戲](#games) (25)
+- [3D 建模](#3d-modeling) (5)
+- [互動網站](#interactive-web) (25)
+- [遊戲](#games) (26)
 - [產品與科學視覺化](#product-visualization) (19)
-- [工作任務與同題評測](#evaluations) (12)
+- [工作任務與同題評測](#evaluations) (16)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -120,6 +121,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/zh-TW/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="用程式碼製作質數計數科普短片" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>用程式碼製作質數計數科普短片</b></a><br><sub>社群作品 · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/zh-TW/prime-counting-code-explainer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/zh-TW/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="行星環形成的程式碼動畫對照" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>行星環形成的程式碼動畫對照</b></a><br><sub>社群作品 · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/zh-TW/planetary-ring-formation-animation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/zh-TW/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="沙漏裡的七個時代" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>沙漏裡的七個時代</b></a><br><sub>社群作品 · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/zh-TW/hourglass-civilization-film.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/zh-TW/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova 編寫並試玩打磚塊" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova 編寫並試玩打磚塊</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/nova-builds-breakout-film.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/zh-TW/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="哈伯太空望遠鏡" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>哈伯太空望遠鏡</b></a><br><sub>官方展示 · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/zh-TW/hubble-space-telescope.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/zh-TW/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="單張影像轉仙俠三維場景" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>單張影像轉仙俠三維場景</b></a><br><sub>社群作品 · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/zh-TW/single-image-xianxia-gaussian-splats.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/zh-TW/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="可調天氣的瓶中海洋" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>可調天氣的瓶中海洋</b></a><br><sub>社群作品 · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/zh-TW/bottled-ocean-weather-controls.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/zh-TW/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="雅典衛城的瀏覽器漫遊" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>雅典衛城的瀏覽器漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/zh-TW/acropolis-browser-walkthrough.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/zh-TW/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="《After the Bell》高斯潑濺漫遊" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>《After the Bell》高斯潑濺漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/zh-TW/after-the-bell-gaussian-splats.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/zh-TW/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="布達佩斯交通與天氣漫遊" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>布達佩斯交通與天氣漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-TW/budapest-transport-and-weather.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/zh-TW/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同一工具環境下的月球遊戲對照" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同一工具環境下的月球遊戲對照</b></a><br><sub>社群作品 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/zh-TW/moon-game-same-harness-comparison.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/zh-TW/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="《最後的雪橇》網頁遊戲" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>《最後的雪橇》網頁遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/zh-TW/last-sleigh-chimney-game.md">查看案例詳情</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/zh-TW/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="用 MiniMax M4 回放測試 MFlashKV" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>用 MiniMax M4 回放測試 MFlashKV</b></a><br><sub>社群作品 · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/zh-TW/mflashkv-m4-replay.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/zh-TW/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito 長程編碼實測" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito 長程編碼實測</b></a><br><sub>社群作品 · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/zh-TW/bito-long-coding-sessions.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/zh-TW/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombai 設計創意評測" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombai 設計創意評測</b></a><br><sub>社群作品 · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/zh-TW/design-creativity-bench.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/zh-TW/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Laravel 小票匯入與核驗" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Laravel 小票匯入與核驗</b></a><br><sub>社群作品 · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/zh-TW/laravel-receipt-import-validation.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/zh-TW/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Spring Prompt 商業內容輸出實測" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Spring Prompt 商業內容輸出實測</b></a><br><sub>社群作品 · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/zh-TW/spring-prompt-business-output-tests.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/zh-TW/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="羊駝羊毛互動測試" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>羊駝羊毛互動測試</b></a><br><sub>社群作品 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/zh-TW/alpaca-wool-interaction-test.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/zh-TW/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy 影片工具併發故障" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy 影片工具併發故障</b></a><br><sub>社群作品 · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/zh-TW/workbuddy-video-tool-concurrency.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

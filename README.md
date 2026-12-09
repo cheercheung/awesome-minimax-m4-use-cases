@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**117** cases · Official showcase 14 · Community cases 103
+**127** cases · Official showcase 14 · Community cases 113
 
 ### MiniMax M4 launch film
 
@@ -38,6 +38,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 
 ## News
 
+- **2026-12-09** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-08** · Added 10 cases with original sources, including coding and design benchmarks, interactive demos and code-made films.
 - **2026-12-07** · Added 10 cases with original sources, including GPU benchmarks, interactive demos and code-made films.
 - **2026-12-06** · Added 10 cases with original sources, including coding tests, interactive demos and code-made films.
@@ -53,13 +54,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (31)
+- [Code to Video](#code-to-video) (34)
 - [Software Engineering](#software-engineering) (2)
-- [3D Modeling](#3d-modeling) (4)
-- [Interactive Websites](#interactive-web) (24)
-- [Games](#games) (25)
+- [3D Modeling](#3d-modeling) (5)
+- [Interactive Websites](#interactive-web) (25)
+- [Games](#games) (26)
 - [Product and Science Visualization](#product-visualization) (19)
-- [Workflows and Evaluations](#evaluations) (12)
+- [Workflows and Evaluations](#evaluations) (16)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -120,6 +121,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Prime Counting Explainer Made with Code" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Prime Counting Explainer Made with Code</b></a><br><sub>Community case · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/prime-counting-code-explainer.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="Planetary Ring Formation in Code" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>Planetary Ring Formation in Code</b></a><br><sub>Community case · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/planetary-ring-formation-animation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="Seven Eras in an Hourglass" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>Seven Eras in an Hourglass</b></a><br><sub>Community case · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/hourglass-civilization-film.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova Builds and Plays Breakout" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova Builds and Plays Breakout</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/nova-builds-breakout-film.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Hubble Space Telescope" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Hubble Space Telescope</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/hubble-space-telescope.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="A Xianxia Scene from One Image" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>A Xianxia Scene from One Image</b></a><br><sub>Community case · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/single-image-xianxia-gaussian-splats.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Bottled Ocean with Weather Controls" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Bottled Ocean with Weather Controls</b></a><br><sub>Community case · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/bottled-ocean-weather-controls.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Browser Walkthrough of the Acropolis" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Browser Walkthrough of the Acropolis</b></a><br><sub>Community case · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/acropolis-browser-walkthrough.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="After the Bell Gaussian Splat Walkthrough" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>After the Bell Gaussian Splat Walkthrough</b></a><br><sub>Community case · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/after-the-bell-gaussian-splats.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Budapest Transport and Weather Explorer" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Budapest Transport and Weather Explorer</b></a><br><sub>Community case · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/budapest-transport-and-weather.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Moon Game in the Same Harness" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Moon Game in the Same Harness</b></a><br><sub>Community case · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/moon-game-same-harness-comparison.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh Browser Game" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh Browser Game</b></a><br><sub>Community case · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/last-sleigh-chimney-game.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MFlashKV SSD Replay on MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MFlashKV SSD Replay on MiniMax M4</b></a><br><sub>Community case · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/mflashkv-m4-replay.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bito Long Coding Session Benchmark" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bito Long Coding Session Benchmark</b></a><br><sub>Community case · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/bito-long-coding-sessions.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Design Creativity Bench" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Design Creativity Bench</b></a><br><sub>Community case · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/design-creativity-bench.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Laravel Receipt Import and Validation" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Laravel Receipt Import and Validation</b></a><br><sub>Community case · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/laravel-receipt-import-validation.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Spring Prompt Business Output Tests" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Spring Prompt Business Output Tests</b></a><br><sub>Community case · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/spring-prompt-business-output-tests.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="The Alpaca Wool Interaction Test" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>The Alpaca Wool Interaction Test</b></a><br><sub>Community case · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/alpaca-wool-interaction-test.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy Video Tool Concurrency Failure" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy Video Tool Concurrency Failure</b></a><br><sub>Community case · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/workbuddy-video-tool-concurrency.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

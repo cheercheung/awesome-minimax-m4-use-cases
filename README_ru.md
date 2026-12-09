@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**117** примеров · Официальное демо 14 · Примеры сообщества 103
+**127** примеров · Официальное демо 14 · Примеры сообщества 113
 
 ### Ролик о запуске MiniMax M4
 
@@ -38,6 +38,7 @@
 
 ## Обновления
 
+- **2026-12-09** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-08** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования и дизайна, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-07** · Добавлено 10 примеров с оригинальными источниками, включая тесты GPU, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-06** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования, интерактивные демоверсии и короткометражки, созданные кодом.
@@ -53,13 +54,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (31)
+- [Видео из кода](#code-to-video) (34)
 - [Разработка ПО](#software-engineering) (2)
-- [3D-моделирование](#3d-modeling) (4)
-- [Интерактивные сайты](#interactive-web) (24)
-- [Игры](#games) (25)
+- [3D-моделирование](#3d-modeling) (5)
+- [Интерактивные сайты](#interactive-web) (25)
+- [Игры](#games) (26)
 - [Визуализация продуктов и научных идей](#product-visualization) (19)
-- [Рабочие процессы и оценки](#evaluations) (12)
+- [Рабочие процессы и оценки](#evaluations) (16)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -120,6 +121,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/ru/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Ролик о подсчёте простых чисел, созданный кодом" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Ролик о подсчёте простых чисел, созданный кодом</b></a><br><sub>Пример сообщества · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/ru/prime-counting-code-explainer.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/ru/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="Формирование планетарного кольца в коде" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>Формирование планетарного кольца в коде</b></a><br><sub>Пример сообщества · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/ru/planetary-ring-formation-animation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/ru/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="Семь эпох в песочных часах" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>Семь эпох в песочных часах</b></a><br><sub>Пример сообщества · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/ru/hourglass-civilization-film.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/ru/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova пишет Breakout и играет в него" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova пишет Breakout и играет в него</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/nova-builds-breakout-film.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/ru/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Космический телескоп Хаббл" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Космический телескоп Хаббл</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/hubble-space-telescope.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/ru/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Сцена в жанре сянься из одного изображения" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Сцена в жанре сянься из одного изображения</b></a><br><sub>Пример сообщества · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/ru/single-image-xianxia-gaussian-splats.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/ru/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Океан в бутылке с настройками погоды" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Океан в бутылке с настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/ru/bottled-ocean-weather-controls.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/ru/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Прогулка по Акрополю в браузере" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Прогулка по Акрополю в браузере</b></a><br><sub>Пример сообщества · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/ru/acropolis-browser-walkthrough.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/ru/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Прогулка по After the Bell с гауссовым сплаттингом" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Прогулка по After the Bell с гауссовым сплаттингом</b></a><br><sub>Пример сообщества · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/ru/after-the-bell-gaussian-splats.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/ru/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Будапешт с транспортом и настройками погоды" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Будапешт с транспортом и настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/budapest-transport-and-weather.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ru/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Сравнение игры о Луне в одной среде" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Сравнение игры о Луне в одной среде</b></a><br><sub>Пример сообщества · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ru/moon-game-same-harness-comparison.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/ru/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="Браузерная игра The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>Браузерная игра The Last Sleigh</b></a><br><sub>Пример сообщества · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ru/last-sleigh-chimney-game.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/ru/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Испытание MFlashKV на SSD с MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Испытание MFlashKV на SSD с MiniMax M4</b></a><br><sub>Пример сообщества · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/ru/mflashkv-m4-replay.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/ru/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Тест Bito на длинных сеансах программирования" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Тест Bito на длинных сеансах программирования</b></a><br><sub>Пример сообщества · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/ru/bito-long-coding-sessions.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/ru/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Тест дизайнерской креативности Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Тест дизайнерской креативности Kombai</b></a><br><sub>Пример сообщества · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/ru/design-creativity-bench.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/ru/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Импорт и проверка чеков в Laravel" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Импорт и проверка чеков в Laravel</b></a><br><sub>Пример сообщества · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/ru/laravel-receipt-import-validation.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/ru/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Тесты Spring Prompt на деловых задачах" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Тесты Spring Prompt на деловых задачах</b></a><br><sub>Пример сообщества · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/ru/spring-prompt-business-output-tests.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/ru/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="Проверка взаимодействия с шерстью альпаки" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>Проверка взаимодействия с шерстью альпаки</b></a><br><sub>Пример сообщества · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ru/alpaca-wool-interaction-test.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/ru/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Сбой при параллельном вызове видеоинструментов WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Сбой при параллельном вызове видеоинструментов WorkBuddy</b></a><br><sub>Пример сообщества · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/ru/workbuddy-video-tool-concurrency.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

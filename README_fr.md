@@ -16,7 +16,7 @@
 
 Des cas d’usage de MiniMax M4 accompagnés de vidéos originales, de démos interactives et de notes pour les développeurs et les créateurs.
 
-**117** cas · Démo officielle 14 · Cas de la communauté 103
+**127** cas · Démo officielle 14 · Cas de la communauté 113
 
 ### Vidéo de lancement de MiniMax M4
 
@@ -38,6 +38,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 
 ## Actualités
 
+- **2026-12-09** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de processus de travail, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-08** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de programmation et de design, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-07** · Ajout de 10 cas avec leurs sources d’origine, dont des tests GPU, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-06** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de programmation, des démos interactives et des courts métrages réalisés en code.
@@ -53,13 +54,13 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 - [Démarrage rapide](#quick-start)
 - [Actualités](#news)
 - [Sommaire](#menu)
-- [Vidéo par le code](#code-to-video) (31)
+- [Vidéo par le code](#code-to-video) (34)
 - [Génie logiciel](#software-engineering) (2)
-- [Modélisation 3D](#3d-modeling) (4)
-- [Sites web interactifs](#interactive-web) (24)
-- [Jeux](#games) (25)
+- [Modélisation 3D](#3d-modeling) (5)
+- [Sites web interactifs](#interactive-web) (25)
+- [Jeux](#games) (26)
 - [Visualisation de produits et de sciences](#product-visualization) (19)
-- [Flux de travail et évaluations](#evaluations) (12)
+- [Flux de travail et évaluations](#evaluations) (16)
 - [Dépôts associés](#related-repositories)
 - [Remerciements](#acknowledge)
 
@@ -120,6 +121,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/fr/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Vidéo en code sur le comptage des nombres premiers" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Vidéo en code sur le comptage des nombres premiers</b></a><br><sub>Cas de la communauté · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/fr/prime-counting-code-explainer.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/fr/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="Formation d’un anneau planétaire animée en code" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>Formation d’un anneau planétaire animée en code</b></a><br><sub>Cas de la communauté · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/fr/planetary-ring-formation-animation.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/fr/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="Sept époques dans un sablier" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>Sept époques dans un sablier</b></a><br><sub>Cas de la communauté · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/fr/hourglass-civilization-film.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/fr/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova programme Breakout et y joue" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova programme Breakout et y joue</b></a><br><sub>Cas de la communauté · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/fr/nova-builds-breakout-film.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/fr/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Télescope spatial Hubble" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Télescope spatial Hubble</b></a><br><sub>Démo officielle · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/fr/hubble-space-telescope.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/fr/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Une scène xianxia à partir d’une image" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Une scène xianxia à partir d’une image</b></a><br><sub>Cas de la communauté · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/fr/single-image-xianxia-gaussian-splats.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/fr/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Océan en bouteille avec réglages météo" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Océan en bouteille avec réglages météo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/fr/bottled-ocean-weather-controls.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/fr/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Visite de l’Acropole dans le navigateur" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Visite de l’Acropole dans le navigateur</b></a><br><sub>Cas de la communauté · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/fr/acropolis-browser-walkthrough.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/fr/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Visite d’After the Bell par splatting gaussien" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Visite d’After the Bell par splatting gaussien</b></a><br><sub>Cas de la communauté · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/fr/after-the-bell-gaussian-splats.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/fr/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Explorer Budapest avec ses transports et sa météo" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Explorer Budapest avec ses transports et sa météo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/fr/budapest-transport-and-weather.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/fr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Jeu lunaire dans le même environnement de test" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Jeu lunaire dans le même environnement de test</b></a><br><sub>Cas de la communauté · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/fr/moon-game-same-harness-comparison.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/fr/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh, un jeu sur navigateur" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh, un jeu sur navigateur</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/fr/last-sleigh-chimney-game.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/fr/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="Test de MFlashKV sur SSD avec MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>Test de MFlashKV sur SSD avec MiniMax M4</b></a><br><sub>Cas de la communauté · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/fr/mflashkv-m4-replay.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/fr/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Test Bito de longues sessions de programmation" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Test Bito de longues sessions de programmation</b></a><br><sub>Cas de la communauté · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/fr/bito-long-coding-sessions.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/fr/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Évaluation de la créativité en design de Kombai" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Évaluation de la créativité en design de Kombai</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/fr/design-creativity-bench.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/fr/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Importation et validation de reçus dans Laravel" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Importation et validation de reçus dans Laravel</b></a><br><sub>Cas de la communauté · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/fr/laravel-receipt-import-validation.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/fr/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Tests de production de contenus professionnels par Spring Prompt" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Tests de production de contenus professionnels par Spring Prompt</b></a><br><sub>Cas de la communauté · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/fr/spring-prompt-business-output-tests.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/fr/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="Test d’interaction avec la laine d’un alpaga" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>Test d’interaction avec la laine d’un alpaga</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/fr/alpaca-wool-interaction-test.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/fr/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Échec d’appels simultanés aux outils vidéo de WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Échec d’appels simultanés aux outils vidéo de WorkBuddy</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/fr/workbuddy-video-tool-concurrency.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

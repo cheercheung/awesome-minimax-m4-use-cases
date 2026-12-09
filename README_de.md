@@ -16,7 +16,7 @@
 
 Anwendungsbeispiele für MiniMax M4 mit Originalvideos, interaktiven Demos und Notizen für Entwickler und kreative Programmierer.
 
-**117** Beispiele · Offizielle Demo 14 · Community-Beispiele 103
+**127** Beispiele · Offizielle Demo 14 · Community-Beispiele 113
 
 ### MiniMax-M4-Startvideo
 
@@ -38,6 +38,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 
 ## Neuigkeiten
 
+- **2026-12-09** · 10 Beispiele mit Originalquellen ergänzt, darunter Tests von Arbeitsabläufen, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-08** · 10 Beispiele mit Originalquellen ergänzt, darunter Programmier- und Design-Benchmarks, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-07** · 10 Beispiele mit Originalquellen ergänzt, darunter GPU-Benchmarks, interaktive Demos und mit Code erstellte Kurzfilme.
 - **2026-12-06** · 10 Beispiele mit Originalquellen ergänzt, darunter Programmiertests, interaktive Demos und mit Code erstellte Kurzfilme.
@@ -53,13 +54,13 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 - [Schnellstart](#quick-start)
 - [Neuigkeiten](#news)
 - [Inhalt](#menu)
-- [Video mit Code](#code-to-video) (31)
+- [Video mit Code](#code-to-video) (34)
 - [Softwareentwicklung](#software-engineering) (2)
-- [3D-Modellierung](#3d-modeling) (4)
-- [Interaktive Websites](#interactive-web) (24)
-- [Spiele](#games) (25)
+- [3D-Modellierung](#3d-modeling) (5)
+- [Interaktive Websites](#interactive-web) (25)
+- [Spiele](#games) (26)
 - [Produkt- und Wissenschaftsvisualisierung](#product-visualization) (19)
-- [Arbeitsabläufe und Evaluationen](#evaluations) (12)
+- [Arbeitsabläufe und Evaluationen](#evaluations) (16)
 - [Verwandte Repositorys](#related-repositories)
 - [Danksagung](#acknowledge)
 
@@ -120,6 +121,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-114"></a><a href="cases/de/prime-counting-code-explainer.md"><img src="assets/prime-counting-code-explainer.gif" alt="Erklärfilm zur Anzahl von Primzahlen" width="100%"></a><br><a href="https://x.com/lb1800/status/2129833978257678453"><b>Erklärfilm zur Anzahl von Primzahlen</b></a><br><sub>Community-Beispiel · <a href="https://x.com/lb1800">lb1800</a></sub><br><a href="cases/de/prime-counting-code-explainer.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="cases/de/planetary-ring-formation-animation.md"><img src="assets/planetary-ring-formation-animation.gif" alt="Entstehung eines Planetenrings als Codeanimation" width="100%"></a><br><a href="https://x.com/VeknQAQ/status/2129398917817381027"><b>Entstehung eines Planetenrings als Codeanimation</b></a><br><sub>Community-Beispiel · <a href="https://x.com/VeknQAQ">VeknQAQ</a></sub><br><a href="cases/de/planetary-ring-formation-animation.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="cases/de/hourglass-civilization-film.md"><img src="assets/hourglass-civilization-film.gif" alt="Sieben Epochen in einer Sanduhr" width="100%"></a><br><a href="https://x.com/MinLiBuilds/status/2130231856775987212"><b>Sieben Epochen in einer Sanduhr</b></a><br><sub>Community-Beispiel · <a href="https://x.com/MinLiBuilds">MinLiBuilds</a></sub><br><a href="cases/de/hourglass-civilization-film.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="cases/de/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova programmiert und spielt Breakout" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova programmiert und spielt Breakout</b></a><br><sub>Community-Beispiel · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/de/nova-builds-breakout-film.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -149,7 +155,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/de/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Hubble-Weltraumteleskop" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Hubble-Weltraumteleskop</b></a><br><sub>Offizielle Demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/de/hubble-space-telescope.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="cases/de/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Eine Xianxia-Szene aus einem Bild" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Eine Xianxia-Szene aus einem Bild</b></a><br><sub>Community-Beispiel · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/de/single-image-xianxia-gaussian-splats.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -198,6 +204,11 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <td width="33%" valign="top"><a id="case-96"></a><a href="cases/de/bottled-ocean-weather-controls.md"><img src="assets/bottled-ocean-weather-controls.gif" alt="Ozean in der Flasche mit Wettersteuerung" width="100%"></a><br><a href="https://x.com/Zyphorrl/status/2129311247438876872"><b>Ozean in der Flasche mit Wettersteuerung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Zyphorrl">Zyphorrl</a></sub><br><a href="cases/de/bottled-ocean-weather-controls.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-101"></a><a href="cases/de/acropolis-browser-walkthrough.md"><img src="assets/acropolis-browser-walkthrough.gif" alt="Rundgang durch die Akropolis im Browser" width="100%"></a><br><a href="https://x.com/whoisnilo/status/2129253636588867631"><b>Rundgang durch die Akropolis im Browser</b></a><br><sub>Community-Beispiel · <a href="https://x.com/whoisnilo">whoisnilo</a></sub><br><a href="cases/de/acropolis-browser-walkthrough.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="cases/de/after-the-bell-gaussian-splats.md"><img src="assets/after-the-bell-gaussian-splats.gif" alt="Rundgang durch After the Bell mit Gaussian Splatting" width="100%"></a><br><a href="https://x.com/codedailyML/status/2129893373221929067"><b>Rundgang durch After the Bell mit Gaussian Splatting</b></a><br><sub>Community-Beispiel · <a href="https://x.com/codedailyML">codedailyML</a></sub><br><a href="cases/de/after-the-bell-gaussian-splats.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-120"></a><a href="cases/de/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Budapest mit Verkehrsmitteln und Wettersteuerung" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Budapest mit Verkehrsmitteln und Wettersteuerung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/de/budapest-transport-and-weather.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -248,7 +259,7 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/de/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Mondspiel in derselben Testumgebung" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Mondspiel in derselben Testumgebung</b></a><br><sub>Community-Beispiel · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/de/moon-game-same-harness-comparison.md">Fallbeschreibung ansehen</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="cases/de/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh als Browserspiel" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh als Browserspiel</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/de/last-sleigh-chimney-game.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -319,6 +330,16 @@ Durchsuche die Karten. Die Vorschau öffnet die Fallbeschreibung, der Titel füh
 <td width="33%" valign="top"><a id="case-105"></a><a href="cases/de/mflashkv-m4-replay.md"><img src="assets/mflashkv-m4-replay.webp" alt="MFlashKV-SSD-Test mit MiniMax M4" width="100%"></a><br><a href="https://x.com/RyanLeeMiniMax/status/2129608621751505135"><b>MFlashKV-SSD-Test mit MiniMax M4</b></a><br><sub>Community-Beispiel · <a href="https://x.com/RyanLeeMiniMax">RyanLeeMiniMax</a></sub><br><a href="cases/de/mflashkv-m4-replay.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-108"></a><a href="cases/de/bito-long-coding-sessions.md"><img src="assets/bito-long-coding-sessions.webp" alt="Bitos Benchmark für lange Programmiersitzungen" width="100%"></a><br><a href="https://bito.ai/blog/minimax-m4-benchmark-vs-claude-opus-sonnet-haiku/"><b>Bitos Benchmark für lange Programmiersitzungen</b></a><br><sub>Community-Beispiel · <a href="https://bito.ai/">Bito</a></sub><br><a href="cases/de/bito-long-coding-sessions.md">Fallbeschreibung ansehen</a></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="cases/de/design-creativity-bench.md"><img src="assets/design-creativity-bench.webp" alt="Kombais Benchmark für Designkreativität" width="100%"></a><br><a href="https://x.com/Kombaico/status/2129918098816012331"><b>Kombais Benchmark für Designkreativität</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Kombaico">Kombaico</a></sub><br><a href="cases/de/design-creativity-bench.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-118"></a><a href="cases/de/laravel-receipt-import-validation.md"><img src="assets/laravel-receipt-import-validation.webp" alt="Belege in Laravel importieren und prüfen" width="100%"></a><br><a href="https://news.sulat.com/2026/12/04/minimax-m4/"><b>Belege in Laravel importieren und prüfen</b></a><br><sub>Community-Beispiel · <a href="https://news.sulat.com/">JP Caparas</a></sub><br><a href="cases/de/laravel-receipt-import-validation.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="cases/de/spring-prompt-business-output-tests.md"><img src="assets/spring-prompt-business-output-tests.webp" alt="Spring-Prompt-Tests für Geschäftsinhalte" width="100%"></a><br><a href="https://springprompt.com/blog/minimax-m4-review"><b>Spring-Prompt-Tests für Geschäftsinhalte</b></a><br><sub>Community-Beispiel · <a href="https://springprompt.com/">Spring Prompt</a></sub><br><a href="cases/de/spring-prompt-business-output-tests.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="cases/de/alpaca-wool-interaction-test.md"><img src="assets/alpaca-wool-interaction-test.gif" alt="Interaktionstest mit Alpakawolle" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2130378941437247693"><b>Interaktionstest mit Alpakawolle</b></a><br><sub>Community-Beispiel · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/de/alpaca-wool-interaction-test.md">Fallbeschreibung ansehen</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-125"></a><a href="cases/de/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Fehler bei parallelen Video-Toolaufrufen in WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Fehler bei parallelen Video-Toolaufrufen in WorkBuddy</b></a><br><sub>Community-Beispiel · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/de/workbuddy-video-tool-concurrency.md">Fallbeschreibung ansehen</a></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
