@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**127** примеров · Официальное демо 14 · Примеры сообщества 113
+**137** примеров · Официальное демо 14 · Примеры сообщества 123
 
 ### Ролик о запуске MiniMax M4
 
@@ -38,6 +38,7 @@
 
 ## Обновления
 
+- **2026-12-10** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-09** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-08** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования и дизайна, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-07** · Добавлено 10 примеров с оригинальными источниками, включая тесты GPU, интерактивные демоверсии и короткометражки, созданные кодом.
@@ -54,13 +55,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (34)
-- [Разработка ПО](#software-engineering) (2)
-- [3D-моделирование](#3d-modeling) (5)
-- [Интерактивные сайты](#interactive-web) (25)
-- [Игры](#games) (26)
+- [Видео из кода](#code-to-video) (36)
+- [Разработка ПО](#software-engineering) (3)
+- [3D-моделирование](#3d-modeling) (7)
+- [Интерактивные сайты](#interactive-web) (26)
+- [Игры](#games) (27)
 - [Визуализация продуктов и научных идей](#product-visualization) (19)
-- [Рабочие процессы и оценки](#evaluations) (16)
+- [Рабочие процессы и оценки](#evaluations) (19)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -126,8 +127,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/ru/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova пишет Breakout и играет в него" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova пишет Breakout и играет в него</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/nova-builds-breakout-film.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/ru/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="История космоса в туннеле из слов" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>История космоса в туннеле из слов</b></a><br><sub>Пример сообщества · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/ru/cosmos-typography-tunnel-film.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/ru/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Миниатюрное приключение на рабочем столе" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Миниатюрное приключение на рабочем столе</b></a><br><sub>Пример сообщества · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/ru/miniature-desk-adventure.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/ru/rust-browser.md"><img src="assets/rust-browser.gif" alt="Настольный браузер на Rust" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Настольный браузер на Rust</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/rust-browser.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/ru/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="От Земли к статуе Свободы" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>От Земли к статуе Свободы</b></a><br><sub>Ранний доступ сообщества · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/ru/statue-of-liberty-zoom.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/ru/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="Доработка существующей игры по «Путешествию на Запад»" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>Доработка существующей игры по «Путешествию на Запад»</b></a><br><sub>Пример сообщества · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/ru/journey-west-existing-game-refactor.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/ru/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Космический телескоп Хаббл" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Космический телескоп Хаббл</b></a><br><sub>Официальное демо · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ru/hubble-space-telescope.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/ru/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Сцена в жанре сянься из одного изображения" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Сцена в жанре сянься из одного изображения</b></a><br><sub>Пример сообщества · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/ru/single-image-xianxia-gaussian-splats.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/ru/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Сравнение освещения и текстур в Blender" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Сравнение освещения и текстур в Blender</b></a><br><sub>Пример сообщества · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/ru/blaise-blender-lighting-textures.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/ru/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Заснеженная пиксельная сторожевая башня" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Заснеженная пиксельная сторожевая башня</b></a><br><sub>Пример сообщества · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/ru/snowy-pixel-watchtower.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/ru/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Будапешт с транспортом и настройками погоды" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Будапешт с транспортом и настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/budapest-transport-and-weather.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/ru/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="Город с магазинами на данных OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>Город с магазинами на данных OpenStreetMap</b></a><br><sub>Пример сообщества · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/ru/openstreetmap-shop-city.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ru/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Сравнение игры о Луне в одной среде" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Сравнение игры о Луне в одной среде</b></a><br><sub>Пример сообщества · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ru/moon-game-same-harness-comparison.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/ru/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="Браузерная игра The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>Браузерная игра The Last Sleigh</b></a><br><sub>Пример сообщества · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ru/last-sleigh-chimney-game.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/ru/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="Велосипедная игра The Water Road" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>Велосипедная игра The Water Road</b></a><br><sub>Пример сообщества · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/ru/the-water-road-bicycle-game.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/ru/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Сбой при параллельном вызове видеоинструментов WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Сбой при параллельном вызове видеоинструментов WorkBuddy</b></a><br><sub>Пример сообщества · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/ru/workbuddy-video-tool-concurrency.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/ru/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Тест Plotly по анализу данных" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Тест Plotly по анализу данных</b></a><br><sub>Пример сообщества · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/ru/plotly-data-analysis-benchmark.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/ru/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="Сравнение желейных островов в режиме XHigh" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>Сравнение желейных островов в режиме XHigh</b></a><br><sub>Пример сообщества · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/ru/jelly-island-xhigh-comparison.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/ru/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Один чекпойнт M4 в восьми агентных средах" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Один чекпойнт M4 в восьми агентных средах</b></a><br><sub>Пример сообщества · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/ru/minimax-code-same-m4-harness-benchmark.md">Открыть описание</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

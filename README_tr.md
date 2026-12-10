@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**127** örnek · Resmî demo 14 · Topluluk örnekleri 113
+**137** örnek · Resmî demo 14 · Topluluk örnekleri 123
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-10** · İş akışı testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-09** · İş akışı testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-08** · Kodlama ve tasarım testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-07** · GPU testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
@@ -54,13 +55,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (34)
-- [Yazılım mühendisliği](#software-engineering) (2)
-- [3B modelleme](#3d-modeling) (5)
-- [Etkileşimli web siteleri](#interactive-web) (25)
-- [Oyunlar](#games) (26)
+- [Kodla video](#code-to-video) (36)
+- [Yazılım mühendisliği](#software-engineering) (3)
+- [3B modelleme](#3d-modeling) (7)
+- [Etkileşimli web siteleri](#interactive-web) (26)
+- [Oyunlar](#games) (27)
 - [Ürün ve Bilim Görselleştirmesi](#product-visualization) (19)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (16)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (19)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -126,8 +127,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/tr/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova Breakout yazıyor ve oynuyor" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova Breakout yazıyor ve oynuyor</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/nova-builds-breakout-film.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/tr/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="Bir kelime tünelinde evrenin tarihi" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>Bir kelime tünelinde evrenin tarihi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/tr/cosmos-typography-tunnel-film.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/tr/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Masa üzerinde minyatür bir macera" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Masa üzerinde minyatür bir macera</b></a><br><sub>Topluluk örneği · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/tr/miniature-desk-adventure.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/tr/rust-browser.md"><img src="assets/rust-browser.gif" alt="Rust Masaüstü Tarayıcısı" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Rust Masaüstü Tarayıcısı</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/rust-browser.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/tr/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="Dünya’dan Özgürlük Heykeli’ne Yakınlaşma" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>Dünya’dan Özgürlük Heykeli’ne Yakınlaşma</b></a><br><sub>Topluluk erken erişimi · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/tr/statue-of-liberty-zoom.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/tr/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="Mevcut bir Batıya Yolculuk oyununu geliştirmek" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>Mevcut bir Batıya Yolculuk oyununu geliştirmek</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/tr/journey-west-existing-game-refactor.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/tr/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Hubble Uzay Teleskobu" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Hubble Uzay Teleskobu</b></a><br><sub>Resmî demo · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/tr/hubble-space-telescope.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/tr/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Tek görüntüden bir xianxia sahnesi" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Tek görüntüden bir xianxia sahnesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/tr/single-image-xianxia-gaussian-splats.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/tr/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Blender’da aydınlatma ve doku karşılaştırması" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Blender’da aydınlatma ve doku karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/tr/blaise-blender-lighting-textures.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/tr/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Karda piksel sanatlı bir gözetleme kulesi" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Karda piksel sanatlı bir gözetleme kulesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/tr/snowy-pixel-watchtower.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/tr/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Ulaşım ve hava seçenekleriyle Budapeşte gezintisi" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Ulaşım ve hava seçenekleriyle Budapeşte gezintisi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/tr/budapest-transport-and-weather.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/tr/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="OpenStreetMap verilerinden dükkânlarla dolu bir şehir" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>OpenStreetMap verilerinden dükkânlarla dolu bir şehir</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/tr/openstreetmap-shop-city.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/tr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Aynı çalışma ortamında Ay oyunu karşılaştırması" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Aynı çalışma ortamında Ay oyunu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/tr/moon-game-same-harness-comparison.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/tr/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="Tarayıcı oyunu The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>Tarayıcı oyunu The Last Sleigh</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/tr/last-sleigh-chimney-game.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/tr/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="Bisiklet oyunu The Water Road" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>Bisiklet oyunu The Water Road</b></a><br><sub>Topluluk örneği · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/tr/the-water-road-bicycle-game.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/tr/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy’de eşzamanlı video aracı çağrılarının başarısızlığı" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy’de eşzamanlı video aracı çağrılarının başarısızlığı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/tr/workbuddy-video-tool-concurrency.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/tr/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Plotly veri analizi değerlendirmesi" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Plotly veri analizi değerlendirmesi</b></a><br><sub>Topluluk örneği · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/tr/plotly-data-analysis-benchmark.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/tr/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="XHigh düzeyinde jöle adası karşılaştırması" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>XHigh düzeyinde jöle adası karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/tr/jelly-island-xhigh-comparison.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/tr/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Sekiz ajan ortamında aynı M4 kontrol noktası" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Sekiz ajan ortamında aynı M4 kontrol noktası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/tr/minimax-code-same-m4-harness-benchmark.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

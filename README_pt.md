@@ -16,7 +16,7 @@
 
 Casos de uso do MiniMax M4 com vídeos originais, demos interativas e notas para quem desenvolve software ou cria com código.
 
-**127** casos · Demo oficial 14 · Casos da comunidade 113
+**137** casos · Demo oficial 14 · Casos da comunidade 123
 
 ### Vídeo de lançamento do MiniMax M4
 
@@ -38,6 +38,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 
 ## Novidades
 
+- **2026-12-10** · Adicionados 10 casos com fontes originais, incluindo testes de fluxos de trabalho, demos interativas e curtas feitos com código.
 - **2026-12-09** · Adicionados 10 casos com fontes originais, incluindo testes de fluxos de trabalho, demos interativas e curtas feitos com código.
 - **2026-12-08** · Adicionados 10 casos com fontes originais, incluindo testes de programação e design, demos interativas e curtas feitos com código.
 - **2026-12-07** · Adicionados 10 casos com fontes originais, incluindo testes de GPU, demos interativas e curtas feitos com código.
@@ -54,13 +55,13 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 - [Início rápido](#quick-start)
 - [Novidades](#news)
 - [Índice](#menu)
-- [Vídeo com código](#code-to-video) (34)
-- [Engenharia de software](#software-engineering) (2)
-- [Modelagem 3D](#3d-modeling) (5)
-- [Sites interativos](#interactive-web) (25)
-- [Jogos](#games) (26)
+- [Vídeo com código](#code-to-video) (36)
+- [Engenharia de software](#software-engineering) (3)
+- [Modelagem 3D](#3d-modeling) (7)
+- [Sites interativos](#interactive-web) (26)
+- [Jogos](#games) (27)
 - [Visualização de produtos e ciência](#product-visualization) (19)
-- [Fluxos de trabalho e avaliações](#evaluations) (16)
+- [Fluxos de trabalho e avaliações](#evaluations) (19)
 - [Repositórios relacionados](#related-repositories)
 - [Agradecimentos](#acknowledge)
 
@@ -126,8 +127,8 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/pt/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova programa e joga Breakout" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova programa e joga Breakout</b></a><br><sub>Caso da comunidade · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/pt/nova-builds-breakout-film.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/pt/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="A história do cosmos num túnel de palavras" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>A história do cosmos num túnel de palavras</b></a><br><sub>Caso da comunidade · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/pt/cosmos-typography-tunnel-film.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/pt/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Uma aventura em miniatura sobre a mesa" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Uma aventura em miniatura sobre a mesa</b></a><br><sub>Caso da comunidade · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/pt/miniature-desk-adventure.md">Ver o caso</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/pt/rust-browser.md"><img src="assets/rust-browser.gif" alt="Navegador de desktop em Rust" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Navegador de desktop em Rust</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/pt/rust-browser.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/pt/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="Da Terra à Estátua da Liberdade" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>Da Terra à Estátua da Liberdade</b></a><br><sub>Acesso antecipado da comunidade · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/pt/statue-of-liberty-zoom.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/pt/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="Como dar continuidade a um jogo de Jornada ao Oeste" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>Como dar continuidade a um jogo de Jornada ao Oeste</b></a><br><sub>Caso da comunidade · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/pt/journey-west-existing-game-refactor.md">Ver o caso</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/pt/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Telescópio espacial Hubble" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Telescópio espacial Hubble</b></a><br><sub>Demo oficial · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/pt/hubble-space-telescope.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/pt/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Uma cena xianxia a partir de uma imagem" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Uma cena xianxia a partir de uma imagem</b></a><br><sub>Caso da comunidade · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/pt/single-image-xianxia-gaussian-splats.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/pt/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Comparação de iluminação e texturas no Blender" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Comparação de iluminação e texturas no Blender</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/pt/blaise-blender-lighting-textures.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/pt/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Uma torre de vigia nevada em pixel art" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Uma torre de vigia nevada em pixel art</b></a><br><sub>Caso da comunidade · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/pt/snowy-pixel-watchtower.md">Ver o caso</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/pt/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Passeio por Budapeste com transporte e clima" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Passeio por Budapeste com transporte e clima</b></a><br><sub>Caso da comunidade · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/pt/budapest-transport-and-weather.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/pt/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="Uma cidade de lojas a partir do OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>Uma cidade de lojas a partir do OpenStreetMap</b></a><br><sub>Caso da comunidade · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/pt/openstreetmap-shop-city.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/pt/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Jogo lunar no mesmo ambiente" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Jogo lunar no mesmo ambiente</b></a><br><sub>Caso da comunidade · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/pt/moon-game-same-harness-comparison.md">Ver o caso</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/pt/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh, um jogo de navegador" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh, um jogo de navegador</b></a><br><sub>Caso da comunidade · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/pt/last-sleigh-chimney-game.md">Ver o caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/pt/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="The Water Road, um jogo de bicicleta" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>The Water Road, um jogo de bicicleta</b></a><br><sub>Caso da comunidade · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/pt/the-water-road-bicycle-game.md">Ver o caso</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@ Explore os cartões. Abra a prévia para ler o caso ou selecione o título para 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/pt/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Falha nas chamadas simultâneas de vídeo no WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Falha nas chamadas simultâneas de vídeo no WorkBuddy</b></a><br><sub>Caso da comunidade · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/pt/workbuddy-video-tool-concurrency.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/pt/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Teste de análise de dados do Plotly" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Teste de análise de dados do Plotly</b></a><br><sub>Caso da comunidade · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/pt/plotly-data-analysis-benchmark.md">Ver o caso</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/pt/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="Uma ilha de gelatina em XHigh" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>Uma ilha de gelatina em XHigh</b></a><br><sub>Caso da comunidade · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/pt/jelly-island-xhigh-comparison.md">Ver o caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/pt/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="O mesmo M4 em oito ambientes de agentes" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>O mesmo M4 em oito ambientes de agentes</b></a><br><sub>Caso da comunidade · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/pt/minimax-code-same-m4-harness-benchmark.md">Ver o caso</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**127** cases · Official showcase 14 · Community cases 113
+**137** cases · Official showcase 14 · Community cases 123
 
 ### MiniMax M4 launch film
 
@@ -38,6 +38,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 
 ## News
 
+- **2026-12-10** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-09** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-08** · Added 10 cases with original sources, including coding and design benchmarks, interactive demos and code-made films.
 - **2026-12-07** · Added 10 cases with original sources, including GPU benchmarks, interactive demos and code-made films.
@@ -54,13 +55,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (34)
-- [Software Engineering](#software-engineering) (2)
-- [3D Modeling](#3d-modeling) (5)
-- [Interactive Websites](#interactive-web) (25)
-- [Games](#games) (26)
+- [Code to Video](#code-to-video) (36)
+- [Software Engineering](#software-engineering) (3)
+- [3D Modeling](#3d-modeling) (7)
+- [Interactive Websites](#interactive-web) (26)
+- [Games](#games) (27)
 - [Product and Science Visualization](#product-visualization) (19)
-- [Workflows and Evaluations](#evaluations) (16)
+- [Workflows and Evaluations](#evaluations) (19)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -126,8 +127,8 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova Builds and Plays Breakout" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova Builds and Plays Breakout</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/nova-builds-breakout-film.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="A History of the Cosmos in a Text Tunnel" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>A History of the Cosmos in a Text Tunnel</b></a><br><sub>Community case · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/cosmos-typography-tunnel-film.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="A Miniature Adventure on a Desk" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>A Miniature Adventure on a Desk</b></a><br><sub>Community case · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/miniature-desk-adventure.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/rust-browser.md"><img src="assets/rust-browser.gif" alt="Rust Desktop Browser" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Rust Desktop Browser</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/rust-browser.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="Earth-to-Statue of Liberty Zoom" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>Earth-to-Statue of Liberty Zoom</b></a><br><sub>Community early access · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/statue-of-liberty-zoom.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="Extending an Existing Journey to the West Game" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>Extending an Existing Journey to the West Game</b></a><br><sub>Community case · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/journey-west-existing-game-refactor.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Hubble Space Telescope" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Hubble Space Telescope</b></a><br><sub>Official showcase · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/hubble-space-telescope.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="A Xianxia Scene from One Image" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>A Xianxia Scene from One Image</b></a><br><sub>Community case · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/single-image-xianxia-gaussian-splats.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Blender Lighting and Texture Comparison" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Blender Lighting and Texture Comparison</b></a><br><sub>Community case · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/blaise-blender-lighting-textures.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="A Pixel-Art Watchtower in Snow" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>A Pixel-Art Watchtower in Snow</b></a><br><sub>Community case · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/snowy-pixel-watchtower.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Budapest Transport and Weather Explorer" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Budapest Transport and Weather Explorer</b></a><br><sub>Community case · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/budapest-transport-and-weather.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="A Shop-Filled City from OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>A Shop-Filled City from OpenStreetMap</b></a><br><sub>Community case · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/openstreetmap-shop-city.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Moon Game in the Same Harness" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Moon Game in the Same Harness</b></a><br><sub>Community case · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/moon-game-same-harness-comparison.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh Browser Game" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh Browser Game</b></a><br><sub>Community case · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/last-sleigh-chimney-game.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="The Water Road Bicycle Game" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>The Water Road Bicycle Game</b></a><br><sub>Community case · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/the-water-road-bicycle-game.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy Video Tool Concurrency Failure" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy Video Tool Concurrency Failure</b></a><br><sub>Community case · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/workbuddy-video-tool-concurrency.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Plotly’s Data Analysis Benchmark" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Plotly’s Data Analysis Benchmark</b></a><br><sub>Community case · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/plotly-data-analysis-benchmark.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="Jelly Island at XHigh" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>Jelly Island at XHigh</b></a><br><sub>Community case · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/jelly-island-xhigh-comparison.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Same M4 Checkpoint Across Eight Harnesses" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Same M4 Checkpoint Across Eight Harnesses</b></a><br><sub>Community case · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/minimax-code-same-m4-harness-benchmark.md">Open case details</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

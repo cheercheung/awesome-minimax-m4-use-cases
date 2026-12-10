@@ -16,7 +16,7 @@
 
 開発者とクリエイティブコーダーに向けた MiniMax M4 の活用事例集です。元の動画、操作できるデモ、制作者の記録を掲載しています。
 
-**127** 件の事例 · 公式デモ 14 · コミュニティ事例 113
+**137** 件の事例 · 公式デモ 14 · コミュニティ事例 123
 
 ### MiniMax M4 リリース動画
 
@@ -38,6 +38,7 @@
 
 ## 更新情報
 
+- **2026-12-10** · 出典付きの事例を 10 件追加しました。実務フローの検証、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-09** · 出典付きの事例を 10 件追加しました。実務フローの検証、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-08** · 出典付きの事例を 10 件追加しました。コーディングとデザインの評価、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-07** · 出典付きの事例を 10 件追加しました。GPU評価、操作できるデモ、コードで作った短編映像を収録しています。
@@ -54,13 +55,13 @@
 - [クイックスタート](#quick-start)
 - [更新情報](#news)
 - [目次](#menu)
-- [コードによる動画制作](#code-to-video) (34)
-- [ソフトウェア開発](#software-engineering) (2)
-- [3D モデリング](#3d-modeling) (5)
-- [インタラクティブなウェブサイト](#interactive-web) (25)
-- [ゲーム](#games) (26)
+- [コードによる動画制作](#code-to-video) (36)
+- [ソフトウェア開発](#software-engineering) (3)
+- [3D モデリング](#3d-modeling) (7)
+- [インタラクティブなウェブサイト](#interactive-web) (26)
+- [ゲーム](#games) (27)
 - [製品・科学のビジュアライゼーション](#product-visualization) (19)
-- [作業フローと評価](#evaluations) (16)
+- [作業フローと評価](#evaluations) (19)
 - [関連リポジトリ](#related-repositories)
 - [謝辞](#acknowledge)
 
@@ -126,8 +127,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/ja/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova が Breakout を作って遊ぶ" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova が Breakout を作って遊ぶ</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ja/nova-builds-breakout-film.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/ja/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="文字のトンネルで描く宇宙史" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>文字のトンネルで描く宇宙史</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/ja/cosmos-typography-tunnel-film.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/ja/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="机の上のミニチュア冒険" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>机の上のミニチュア冒険</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/ja/miniature-desk-adventure.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/ja/rust-browser.md"><img src="assets/rust-browser.gif" alt="Rust 製デスクトップブラウザー" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Rust 製デスクトップブラウザー</b></a><br><sub>公式デモ · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ja/rust-browser.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/ja/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="地球から自由の女神像へのズーム" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>地球から自由の女神像へのズーム</b></a><br><sub>コミュニティの先行利用 · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/ja/statue-of-liberty-zoom.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/ja/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="既存の『西遊記』ゲームを改修" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>既存の『西遊記』ゲームを改修</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/ja/journey-west-existing-game-refactor.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/ja/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="ハッブル宇宙望遠鏡" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>ハッブル宇宙望遠鏡</b></a><br><sub>公式デモ · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/ja/hubble-space-telescope.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/ja/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="画像1枚から作る仙侠の3Dシーン" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>画像1枚から作る仙侠の3Dシーン</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/ja/single-image-xianxia-gaussian-splats.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/ja/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Blender で光と質感を比較" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Blender で光と質感を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/ja/blaise-blender-lighting-textures.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/ja/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="雪に包まれたピクセルアートの物見やぐら" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>雪に包まれたピクセルアートの物見やぐら</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/ja/snowy-pixel-watchtower.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/ja/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="交通機関と天気を選べるブダペスト散策" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>交通機関と天気を選べるブダペスト散策</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ja/budapest-transport-and-weather.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/ja/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="OpenStreetMap から作る商店街のある都市" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>OpenStreetMap から作る商店街のある都市</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/ja/openstreetmap-shop-city.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ja/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同じ実行環境で作った月面ゲームの比較" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同じ実行環境で作った月面ゲームの比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ja/moon-game-same-harness-comparison.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/ja/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="ブラウザーゲーム「The Last Sleigh」" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>ブラウザーゲーム「The Last Sleigh」</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ja/last-sleigh-chimney-game.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/ja/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="自転車ゲーム「The Water Road」" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>自転車ゲーム「The Water Road」</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/ja/the-water-road-bicycle-game.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/ja/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="WorkBuddy の動画ツール並列実行で起きた障害" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>WorkBuddy の動画ツール並列実行で起きた障害</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/ja/workbuddy-video-tool-concurrency.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/ja/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Plotly のデータ分析ベンチマーク" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Plotly のデータ分析ベンチマーク</b></a><br><sub>コミュニティ事例 · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/ja/plotly-data-analysis-benchmark.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/ja/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="XHigh でゼリーの島を比較" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>XHigh でゼリーの島を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/ja/jelly-island-xhigh-comparison.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/ja/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="同じ M4 を八つの実行環境で比較" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>同じ M4 を八つの実行環境で比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/ja/minimax-code-same-m4-harness-benchmark.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

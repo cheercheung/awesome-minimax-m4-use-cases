@@ -16,7 +16,7 @@
 
 Des cas d’usage de MiniMax M4 accompagnés de vidéos originales, de démos interactives et de notes pour les développeurs et les créateurs.
 
-**127** cas · Démo officielle 14 · Cas de la communauté 113
+**137** cas · Démo officielle 14 · Cas de la communauté 123
 
 ### Vidéo de lancement de MiniMax M4
 
@@ -38,6 +38,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 
 ## Actualités
 
+- **2026-12-10** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de processus de travail, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-09** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de processus de travail, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-08** · Ajout de 10 cas avec leurs sources d’origine, dont des tests de programmation et de design, des démos interactives et des courts métrages réalisés en code.
 - **2026-12-07** · Ajout de 10 cas avec leurs sources d’origine, dont des tests GPU, des démos interactives et des courts métrages réalisés en code.
@@ -54,13 +55,13 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 - [Démarrage rapide](#quick-start)
 - [Actualités](#news)
 - [Sommaire](#menu)
-- [Vidéo par le code](#code-to-video) (34)
-- [Génie logiciel](#software-engineering) (2)
-- [Modélisation 3D](#3d-modeling) (5)
-- [Sites web interactifs](#interactive-web) (25)
-- [Jeux](#games) (26)
+- [Vidéo par le code](#code-to-video) (36)
+- [Génie logiciel](#software-engineering) (3)
+- [Modélisation 3D](#3d-modeling) (7)
+- [Sites web interactifs](#interactive-web) (26)
+- [Jeux](#games) (27)
 - [Visualisation de produits et de sciences](#product-visualization) (19)
-- [Flux de travail et évaluations](#evaluations) (16)
+- [Flux de travail et évaluations](#evaluations) (19)
 - [Dépôts associés](#related-repositories)
 - [Remerciements](#acknowledge)
 
@@ -126,8 +127,8 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-127"></a><a href="cases/fr/nova-builds-breakout-film.md"><img src="assets/nova-builds-breakout-film.gif" alt="Nova programme Breakout et y joue" width="100%"></a><br><a href="https://x.com/karankendre/status/2130220134216442012"><b>Nova programme Breakout et y joue</b></a><br><sub>Cas de la communauté · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/fr/nova-builds-breakout-film.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="cases/fr/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="L’histoire du cosmos dans un tunnel de mots" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>L’histoire du cosmos dans un tunnel de mots</b></a><br><sub>Cas de la communauté · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/fr/cosmos-typography-tunnel-film.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-136"></a><a href="cases/fr/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Une aventure miniature sur un bureau" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Une aventure miniature sur un bureau</b></a><br><sub>Cas de la communauté · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/fr/miniature-desk-adventure.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -139,7 +140,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-4"></a><a href="cases/fr/rust-browser.md"><img src="assets/rust-browser.gif" alt="Navigateur de bureau en Rust" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Navigateur de bureau en Rust</b></a><br><sub>Démo officielle · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/fr/rust-browser.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-5"></a><a href="cases/fr/statue-of-liberty-zoom.md"><img src="assets/statue-of-liberty-zoom.gif" alt="De la Terre à la statue de la Liberté" width="100%"></a><br><a href="https://x.com/analogalok/status/2128403657976905948"><b>De la Terre à la statue de la Liberté</b></a><br><sub>Accès anticipé de la communauté · <a href="https://x.com/analogalok">Alok</a></sub><br><a href="cases/fr/statue-of-liberty-zoom.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="cases/fr/journey-west-existing-game-refactor.md"><img src="assets/journey-west-existing-game-refactor.gif" alt="Prolonger un jeu existant inspiré du Voyage en Occident" width="100%"></a><br><a href="https://x.com/alin_zone/status/2130592865105678654"><b>Prolonger un jeu existant inspiré du Voyage en Occident</b></a><br><sub>Cas de la communauté · <a href="https://x.com/alin_zone">alin_zone</a></sub><br><a href="cases/fr/journey-west-existing-game-refactor.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -156,6 +157,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-9"></a><a href="cases/fr/hubble-space-telescope.md"><img src="assets/hubble-space-telescope.gif" alt="Télescope spatial Hubble" width="100%"></a><br><a href="https://www.minimax.io/blog/m4"><b>Télescope spatial Hubble</b></a><br><sub>Démo officielle · <a href="https://www.minimax.io/">MiniMax</a></sub><br><a href="cases/fr/hubble-space-telescope.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-124"></a><a href="cases/fr/single-image-xianxia-gaussian-splats.md"><img src="assets/single-image-xianxia-gaussian-splats.gif" alt="Une scène xianxia à partir d’une image" width="100%"></a><br><a href="https://x.com/elidlicom/status/2130286481898111131"><b>Une scène xianxia à partir d’une image</b></a><br><sub>Cas de la communauté · <a href="https://x.com/elidlicom">elidlicom</a></sub><br><a href="cases/fr/single-image-xianxia-gaussian-splats.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="cases/fr/blaise-blender-lighting-textures.md"><img src="assets/blaise-blender-lighting-textures.gif" alt="Comparaison de l’éclairage et des textures dans Blender" width="100%"></a><br><a href="https://x.com/Blaise_works/status/2130646559909904792"><b>Comparaison de l’éclairage et des textures dans Blender</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Blaise_works">Blaise_works</a></sub><br><a href="cases/fr/blaise-blender-lighting-textures.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="cases/fr/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Une tour de guet enneigée en pixel art" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Une tour de guet enneigée en pixel art</b></a><br><sub>Cas de la communauté · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/fr/snowy-pixel-watchtower.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -207,7 +213,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/fr/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Explorer Budapest avec ses transports et sa météo" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Explorer Budapest avec ses transports et sa météo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/fr/budapest-transport-and-weather.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="cases/fr/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="Une ville commerçante à partir d’OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>Une ville commerçante à partir d’OpenStreetMap</b></a><br><sub>Cas de la communauté · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/fr/openstreetmap-shop-city.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -260,7 +266,7 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 <tr>
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/fr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Jeu lunaire dans le même environnement de test" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Jeu lunaire dans le même environnement de test</b></a><br><sub>Cas de la communauté · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/fr/moon-game-same-harness-comparison.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/fr/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh, un jeu sur navigateur" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh, un jeu sur navigateur</b></a><br><sub>Cas de la communauté · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/fr/last-sleigh-chimney-game.md">Ouvrir la fiche</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="cases/fr/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="The Water Road, un jeu de vélo" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>The Water Road, un jeu de vélo</b></a><br><sub>Cas de la communauté · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/fr/the-water-road-bicycle-game.md">Ouvrir la fiche</a></td>
 </tr>
 </table>
 
@@ -338,6 +344,11 @@ Parcourez les cartes. Ouvrez l’aperçu pour lire la fiche ou choisissez le tit
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-125"></a><a href="cases/fr/workbuddy-video-tool-concurrency.md"><img src="assets/workbuddy-video-tool-concurrency.webp" alt="Échec d’appels simultanés aux outils vidéo de WorkBuddy" width="100%"></a><br><a href="https://x.com/leaf_sanren/status/2130267647661199550"><b>Échec d’appels simultanés aux outils vidéo de WorkBuddy</b></a><br><sub>Cas de la communauté · <a href="https://x.com/leaf_sanren">leaf_sanren</a></sub><br><a href="cases/fr/workbuddy-video-tool-concurrency.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="cases/fr/plotly-data-analysis-benchmark.md"><img src="assets/plotly-data-analysis-benchmark.webp" alt="Évaluation de Plotly en analyse de données" width="100%"></a><br><a href="https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"><b>Évaluation de Plotly en analyse de données</b></a><br><sub>Cas de la communauté · <a href="https://plotly.com/">Plotly</a></sub><br><a href="cases/fr/plotly-data-analysis-benchmark.md">Ouvrir la fiche</a></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="cases/fr/jelly-island-xhigh-comparison.md"><img src="assets/jelly-island-xhigh-comparison.gif" alt="Une île en gelée au niveau XHigh" width="100%"></a><br><a href="https://x.com/vib3coded/status/2130625902057070867"><b>Une île en gelée au niveau XHigh</b></a><br><sub>Cas de la communauté · <a href="https://x.com/vib3coded">vib3coded</a></sub><br><a href="cases/fr/jelly-island-xhigh-comparison.md">Ouvrir la fiche</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-137"></a><a href="cases/fr/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Le même M4 dans huit environnements d’agents" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Le même M4 dans huit environnements d’agents</b></a><br><sub>Cas de la communauté · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/fr/minimax-code-same-m4-harness-benchmark.md">Ouvrir la fiche</a></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
