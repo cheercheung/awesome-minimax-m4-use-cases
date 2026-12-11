@@ -16,7 +16,7 @@
 
 개발자와 크리에이티브 코더를 위한 MiniMax M4 활용 사례 모음입니다. 원본 영상, 인터랙티브 데모와 제작자 기록을 볼 수 있습니다.
 
-**137** 개 사례 · 공식 데모 14 · 커뮤니티 사례 123
+**147** 개 사례 · 공식 데모 14 · 커뮤니티 사례 133
 
 ### MiniMax M4 출시 영상
 
@@ -38,6 +38,7 @@
 
 ## 업데이트
 
+- **2026-12-11** · 원본 출처가 있는 사례 10개를 추가했습니다. 작업 흐름 검증 사례, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-10** · 원본 출처가 있는 사례 10개를 추가했습니다. 작업 흐름 검증 사례, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-09** · 원본 출처가 있는 사례 10개를 추가했습니다. 작업 흐름 검증 사례, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
 - **2026-12-08** · 원본 출처가 있는 사례 10개를 추가했습니다. 코드 작성 및 디자인 벤치마크, 인터랙티브 데모, 코드로 만든 단편 영상을 담았습니다.
@@ -55,13 +56,13 @@
 - [빠른 시작](#quick-start)
 - [업데이트](#news)
 - [목차](#menu)
-- [코드로 영상 제작](#code-to-video) (36)
+- [코드로 영상 제작](#code-to-video) (38)
 - [소프트웨어 엔지니어링](#software-engineering) (3)
-- [3D 모델링](#3d-modeling) (7)
-- [인터랙티브 웹사이트](#interactive-web) (26)
-- [게임](#games) (27)
+- [3D 모델링](#3d-modeling) (9)
+- [인터랙티브 웹사이트](#interactive-web) (27)
+- [게임](#games) (30)
 - [제품과 과학의 시각화](#product-visualization) (19)
-- [워크플로와 평가](#evaluations) (19)
+- [워크플로와 평가](#evaluations) (21)
 - [관련 저장소](#related-repositories)
 - [감사의 말](#acknowledge)
 
@@ -130,6 +131,11 @@
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/ko/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="글자 터널로 보는 우주의 역사" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>글자 터널로 보는 우주의 역사</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/ko/cosmos-typography-tunnel-film.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/ko/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="책상 위의 미니어처 모험" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>책상 위의 미니어처 모험</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/ko/miniature-desk-adventure.md">사례 상세 보기</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/ko/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="브라우저 게임과 출시 예고편" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>브라우저 게임과 출시 예고편</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/ko/browser-game-and-launch-trailer.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/ko/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="RTX 3050으로 렌더링한 Blender 단편" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>RTX 3050으로 렌더링한 Blender 단편</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ko/blender-rtx3050-render.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/ko/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="눈 내린 픽셀 아트 망루" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>눈 내린 픽셀 아트 망루</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/ko/snowy-pixel-watchtower.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/ko/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="Blender에서 Three.js로 옮긴 제트스키 캐릭터" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>Blender에서 Three.js로 옮긴 제트스키 캐릭터</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ko/jet-ski-blender-to-threejs.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/ko/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="코드로 만든 빛의 대성당" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>코드로 만든 빛의 대성당</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/ko/cathedral-of-living-light.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/ko/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="교통수단과 날씨를 바꿔 둘러보는 부다페스트" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>교통수단과 날씨를 바꿔 둘러보는 부다페스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ko/budapest-transport-and-weather.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/ko/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="OpenStreetMap으로 만든 상점 도시" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>OpenStreetMap으로 만든 상점 도시</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/ko/openstreetmap-shop-city.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/ko/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="브라우저 속 음향 부상 실험실" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>브라우저 속 음향 부상 실험실</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/ko/acoustic-levitation-browser-lab.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ko/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="같은 실행 환경에서 만든 달 게임 비교" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>같은 실행 환경에서 만든 달 게임 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ko/moon-game-same-harness-comparison.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/ko/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="브라우저 게임 The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>브라우저 게임 The Last Sleigh</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ko/last-sleigh-chimney-game.md">사례 상세 보기</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/ko/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="자전거 게임 The Water Road" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>자전거 게임 The Water Road</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/ko/the-water-road-bicycle-game.md">사례 상세 보기</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/ko/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="주간 예산이 있는 섬 도시 건설 게임" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>주간 예산이 있는 섬 도시 건설 게임</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ko/island-city-builder-economy.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/ko/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="복엽기 게임 Mochi and the Lantern Hills" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>복엽기 게임 Mochi and the Lantern Hills</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/ko/mochi-lantern-hills-flight.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/ko/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="셀 셰이딩 호버크래프트 레이싱" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>셀 셰이딩 호버크래프트 레이싱</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/ko/cel-shaded-hovercraft-racer.md">사례 상세 보기</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/ko/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="여덟 실행 환경에서 같은 M4 비교" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>여덟 실행 환경에서 같은 M4 비교</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/ko/minimax-code-same-m4-harness-benchmark.md">사례 상세 보기</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/ko/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="긴 컨텍스트에서 결제 내역 검색과 합산" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>긴 컨텍스트에서 결제 내역 검색과 합산</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/ko/long-context-payment-totals.md">사례 상세 보기</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/ko/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="비단잉어 연못의 카메라와 조명 테스트" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>비단잉어 연못의 카메라와 조명 테스트</b></a><br><sub>커뮤니티 사례 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ko/koi-pond-camera-and-lighting-test.md">사례 상세 보기</a></td>
 </tr>
 </table>
 

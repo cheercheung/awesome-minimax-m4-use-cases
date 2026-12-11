@@ -16,7 +16,7 @@
 
 Примеры применения MiniMax M4 с оригинальными видео, интерактивными демо и заметками для разработчиков и творческих программистов.
 
-**137** примеров · Официальное демо 14 · Примеры сообщества 123
+**147** примеров · Официальное демо 14 · Примеры сообщества 133
 
 ### Ролик о запуске MiniMax M4
 
@@ -38,6 +38,7 @@
 
 ## Обновления
 
+- **2026-12-11** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-10** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-09** · Добавлено 10 примеров с оригинальными источниками, включая проверки рабочих процессов, интерактивные демоверсии и короткометражки, созданные кодом.
 - **2026-12-08** · Добавлено 10 примеров с оригинальными источниками, включая тесты программирования и дизайна, интерактивные демоверсии и короткометражки, созданные кодом.
@@ -55,13 +56,13 @@
 - [Быстрый старт](#quick-start)
 - [Обновления](#news)
 - [Содержание](#menu)
-- [Видео из кода](#code-to-video) (36)
+- [Видео из кода](#code-to-video) (38)
 - [Разработка ПО](#software-engineering) (3)
-- [3D-моделирование](#3d-modeling) (7)
-- [Интерактивные сайты](#interactive-web) (26)
-- [Игры](#games) (27)
+- [3D-моделирование](#3d-modeling) (9)
+- [Интерактивные сайты](#interactive-web) (27)
+- [Игры](#games) (30)
 - [Визуализация продуктов и научных идей](#product-visualization) (19)
-- [Рабочие процессы и оценки](#evaluations) (19)
+- [Рабочие процессы и оценки](#evaluations) (21)
 - [Связанные репозитории](#related-repositories)
 - [Благодарности](#acknowledge)
 
@@ -130,6 +131,11 @@
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/ru/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="История космоса в туннеле из слов" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>История космоса в туннеле из слов</b></a><br><sub>Пример сообщества · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/ru/cosmos-typography-tunnel-film.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/ru/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Миниатюрное приключение на рабочем столе" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Миниатюрное приключение на рабочем столе</b></a><br><sub>Пример сообщества · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/ru/miniature-desk-adventure.md">Открыть описание</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/ru/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="Браузерная игра и её трейлер" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>Браузерная игра и её трейлер</b></a><br><sub>Пример сообщества · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/ru/browser-game-and-launch-trailer.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/ru/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="Короткий ролик Blender, отрендеренный на RTX 3050" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>Короткий ролик Blender, отрендеренный на RTX 3050</b></a><br><sub>Пример сообщества · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ru/blender-rtx3050-render.md">Открыть описание</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/ru/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Заснеженная пиксельная сторожевая башня" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Заснеженная пиксельная сторожевая башня</b></a><br><sub>Пример сообщества · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/ru/snowy-pixel-watchtower.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/ru/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="Водитель гидроцикла от Blender до Three.js" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>Водитель гидроцикла от Blender до Three.js</b></a><br><sub>Пример сообщества · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ru/jet-ski-blender-to-threejs.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/ru/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="Собор живого света" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>Собор живого света</b></a><br><sub>Пример сообщества · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/ru/cathedral-of-living-light.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/ru/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Будапешт с транспортом и настройками погоды" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Будапешт с транспортом и настройками погоды</b></a><br><sub>Пример сообщества · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ru/budapest-transport-and-weather.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/ru/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="Город с магазинами на данных OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>Город с магазинами на данных OpenStreetMap</b></a><br><sub>Пример сообщества · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/ru/openstreetmap-shop-city.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/ru/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="Лаборатория акустической левитации в браузере" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>Лаборатория акустической левитации в браузере</b></a><br><sub>Пример сообщества · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/ru/acoustic-levitation-browser-lab.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ru/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Сравнение игры о Луне в одной среде" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Сравнение игры о Луне в одной среде</b></a><br><sub>Пример сообщества · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ru/moon-game-same-harness-comparison.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/ru/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="Браузерная игра The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>Браузерная игра The Last Sleigh</b></a><br><sub>Пример сообщества · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ru/last-sleigh-chimney-game.md">Открыть описание</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/ru/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="Велосипедная игра The Water Road" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>Велосипедная игра The Water Road</b></a><br><sub>Пример сообщества · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/ru/the-water-road-bicycle-game.md">Открыть описание</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/ru/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="Градостроительная игра на острове с недельным бюджетом" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>Градостроительная игра на острове с недельным бюджетом</b></a><br><sub>Пример сообщества · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ru/island-city-builder-economy.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/ru/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="Mochi and the Lantern Hills" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>Mochi and the Lantern Hills</b></a><br><sub>Пример сообщества · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/ru/mochi-lantern-hills-flight.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/ru/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="Гонки на судах на воздушной подушке с сел-шейдингом" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>Гонки на судах на воздушной подушке с сел-шейдингом</b></a><br><sub>Пример сообщества · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/ru/cel-shaded-hovercraft-racer.md">Открыть описание</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/ru/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Один чекпойнт M4 в восьми агентных средах" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Один чекпойнт M4 в восьми агентных средах</b></a><br><sub>Пример сообщества · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/ru/minimax-code-same-m4-harness-benchmark.md">Открыть описание</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/ru/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="Поиск и суммирование платежей в длинном контексте" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>Поиск и суммирование платежей в длинном контексте</b></a><br><sub>Пример сообщества · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/ru/long-context-payment-totals.md">Открыть описание</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/ru/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="Проверка камеры и света у пруда с карпами кои" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>Проверка камеры и света у пруда с карпами кои</b></a><br><sub>Пример сообщества · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ru/koi-pond-camera-and-lighting-test.md">Открыть описание</a></td>
 </tr>
 </table>
 

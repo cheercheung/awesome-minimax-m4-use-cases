@@ -16,7 +16,7 @@
 
 Casos de uso de MiniMax M4 con vídeos originales, demos interactivas y notas para quienes desarrollan software o crean con código.
 
-**137** casos · Demo oficial 14 · Casos de la comunidad 123
+**147** casos · Demo oficial 14 · Casos de la comunidad 133
 
 ### Vídeo de lanzamiento de MiniMax M4
 
@@ -38,6 +38,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 
 ## Novedades
 
+- **2026-12-11** · Añadidos 10 casos con fuentes originales, entre pruebas de flujos de trabajo, demos interactivas y cortos hechos con código.
 - **2026-12-10** · Añadidos 10 casos con fuentes originales, entre pruebas de flujos de trabajo, demos interactivas y cortos hechos con código.
 - **2026-12-09** · Añadidos 10 casos con fuentes originales, entre pruebas de flujos de trabajo, demos interactivas y cortos hechos con código.
 - **2026-12-08** · Añadidos 10 casos con fuentes originales, entre pruebas de programación y diseño, demos interactivas y cortos hechos con código.
@@ -55,13 +56,13 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 - [Inicio rápido](#quick-start)
 - [Novedades](#news)
 - [Índice](#menu)
-- [Vídeo con código](#code-to-video) (36)
+- [Vídeo con código](#code-to-video) (38)
 - [Ingeniería de software](#software-engineering) (3)
-- [Modelado 3D](#3d-modeling) (7)
-- [Sitios web interactivos](#interactive-web) (26)
-- [Juegos](#games) (27)
+- [Modelado 3D](#3d-modeling) (9)
+- [Sitios web interactivos](#interactive-web) (27)
+- [Juegos](#games) (30)
 - [Visualización de productos y ciencia](#product-visualization) (19)
-- [Flujos de trabajo y evaluaciones](#evaluations) (19)
+- [Flujos de trabajo y evaluaciones](#evaluations) (21)
 - [Repositorios relacionados](#related-repositories)
 - [Agradecimientos](#acknowledge)
 
@@ -130,6 +131,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/es/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="La historia del cosmos en un túnel de palabras" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>La historia del cosmos en un túnel de palabras</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/es/cosmos-typography-tunnel-film.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/es/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Una aventura en miniatura en un escritorio" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Una aventura en miniatura en un escritorio</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/es/miniature-desk-adventure.md">Ver el caso</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/es/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="Un juego de navegador y su tráiler de lanzamiento" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>Un juego de navegador y su tráiler de lanzamiento</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/es/browser-game-and-launch-trailer.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/es/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="Un corto de Blender renderizado en una RTX 3050" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>Un corto de Blender renderizado en una RTX 3050</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/es/blender-rtx3050-render.md">Ver el caso</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/es/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Una torre de vigilancia nevada en pixel art" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Una torre de vigilancia nevada en pixel art</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/es/snowy-pixel-watchtower.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/es/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="De Blender a Three.js con un piloto de moto acuática" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>De Blender a Three.js con un piloto de moto acuática</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/es/jet-ski-blender-to-threejs.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/es/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="La catedral de la luz viva" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>La catedral de la luz viva</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/es/cathedral-of-living-light.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/es/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Budapest con transporte y clima regulable" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Budapest con transporte y clima regulable</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/es/budapest-transport-and-weather.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/es/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="Una ciudad de comercios con OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>Una ciudad de comercios con OpenStreetMap</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/es/openstreetmap-shop-city.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/es/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="Un laboratorio de levitación acústica en el navegador" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>Un laboratorio de levitación acústica en el navegador</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/es/acoustic-levitation-browser-lab.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/es/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Juego lunar en el mismo entorno de ejecución" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Juego lunar en el mismo entorno de ejecución</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/es/moon-game-same-harness-comparison.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/es/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh, un juego de navegador" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh, un juego de navegador</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/es/last-sleigh-chimney-game.md">Ver el caso</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/es/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="The Water Road, un juego de ciclismo" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>The Water Road, un juego de ciclismo</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/es/the-water-road-bicycle-game.md">Ver el caso</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/es/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="Construcción de una ciudad insular con presupuesto semanal" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>Construcción de una ciudad insular con presupuesto semanal</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/es/island-city-builder-economy.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/es/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="Mochi and the Lantern Hills" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>Mochi and the Lantern Hills</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/es/mochi-lantern-hills-flight.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/es/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="Carrera de aerodeslizadores con sombreado cel" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>Carrera de aerodeslizadores con sombreado cel</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/es/cel-shaded-hovercraft-racer.md">Ver el caso</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@ Explora las tarjetas. Abre la vista previa para leer el caso o pulsa su título 
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/es/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="El mismo M4 en ocho entornos de agentes" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>El mismo M4 en ocho entornos de agentes</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/es/minimax-code-same-m4-harness-benchmark.md">Ver el caso</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/es/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="Búsquedas y sumas de pagos en contextos largos" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>Búsquedas y sumas de pagos en contextos largos</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/es/long-context-payment-totals.md">Ver el caso</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/es/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="Prueba de cámara e iluminación en un estanque de carpas koi" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>Prueba de cámara e iluminación en un estanque de carpas koi</b></a><br><sub>Caso de la comunidad · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/es/koi-pond-camera-and-lighting-test.md">Ver el caso</a></td>
 </tr>
 </table>
 

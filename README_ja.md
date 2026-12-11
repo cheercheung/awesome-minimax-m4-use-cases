@@ -16,7 +16,7 @@
 
 開発者とクリエイティブコーダーに向けた MiniMax M4 の活用事例集です。元の動画、操作できるデモ、制作者の記録を掲載しています。
 
-**137** 件の事例 · 公式デモ 14 · コミュニティ事例 123
+**147** 件の事例 · 公式デモ 14 · コミュニティ事例 133
 
 ### MiniMax M4 リリース動画
 
@@ -38,6 +38,7 @@
 
 ## 更新情報
 
+- **2026-12-11** · 出典付きの事例を 10 件追加しました。実務フローの検証、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-10** · 出典付きの事例を 10 件追加しました。実務フローの検証、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-09** · 出典付きの事例を 10 件追加しました。実務フローの検証、操作できるデモ、コードで作った短編映像を収録しています。
 - **2026-12-08** · 出典付きの事例を 10 件追加しました。コーディングとデザインの評価、操作できるデモ、コードで作った短編映像を収録しています。
@@ -55,13 +56,13 @@
 - [クイックスタート](#quick-start)
 - [更新情報](#news)
 - [目次](#menu)
-- [コードによる動画制作](#code-to-video) (36)
+- [コードによる動画制作](#code-to-video) (38)
 - [ソフトウェア開発](#software-engineering) (3)
-- [3D モデリング](#3d-modeling) (7)
-- [インタラクティブなウェブサイト](#interactive-web) (26)
-- [ゲーム](#games) (27)
+- [3D モデリング](#3d-modeling) (9)
+- [インタラクティブなウェブサイト](#interactive-web) (27)
+- [ゲーム](#games) (30)
 - [製品・科学のビジュアライゼーション](#product-visualization) (19)
-- [作業フローと評価](#evaluations) (19)
+- [作業フローと評価](#evaluations) (21)
 - [関連リポジトリ](#related-repositories)
 - [謝辞](#acknowledge)
 
@@ -130,6 +131,11 @@
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/ja/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="文字のトンネルで描く宇宙史" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>文字のトンネルで描く宇宙史</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/ja/cosmos-typography-tunnel-film.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/ja/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="机の上のミニチュア冒険" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>机の上のミニチュア冒険</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/ja/miniature-desk-adventure.md">事例の詳細を見る</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/ja/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="ブラウザーゲームとその予告編" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>ブラウザーゲームとその予告編</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/ja/browser-game-and-launch-trailer.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/ja/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="RTX 3050 でレンダリングした Blender 短編" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>RTX 3050 でレンダリングした Blender 短編</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/ja/blender-rtx3050-render.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/ja/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="雪に包まれたピクセルアートの物見やぐら" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>雪に包まれたピクセルアートの物見やぐら</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/ja/snowy-pixel-watchtower.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/ja/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="Blender から Three.js へ水上バイクの乗り手を移す" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>Blender から Three.js へ水上バイクの乗り手を移す</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/ja/jet-ski-blender-to-threejs.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/ja/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="コードで作った光の大聖堂" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>コードで作った光の大聖堂</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/ja/cathedral-of-living-light.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/ja/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="交通機関と天気を選べるブダペスト散策" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>交通機関と天気を選べるブダペスト散策</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/ja/budapest-transport-and-weather.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/ja/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="OpenStreetMap から作る商店街のある都市" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>OpenStreetMap から作る商店街のある都市</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/ja/openstreetmap-shop-city.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/ja/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="ブラウザーの音響浮揚実験室" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>ブラウザーの音響浮揚実験室</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/ja/acoustic-levitation-browser-lab.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/ja/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同じ実行環境で作った月面ゲームの比較" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同じ実行環境で作った月面ゲームの比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/ja/moon-game-same-harness-comparison.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/ja/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="ブラウザーゲーム「The Last Sleigh」" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>ブラウザーゲーム「The Last Sleigh」</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/ja/last-sleigh-chimney-game.md">事例の詳細を見る</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/ja/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="自転車ゲーム「The Water Road」" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>自転車ゲーム「The Water Road」</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/ja/the-water-road-bicycle-game.md">事例の詳細を見る</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/ja/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="週次予算のある島の街づくり" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>週次予算のある島の街づくり</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/ja/island-city-builder-economy.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/ja/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="複葉機で飛ぶ「Mochi and the Lantern Hills」" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>複葉機で飛ぶ「Mochi and the Lantern Hills」</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/ja/mochi-lantern-hills-flight.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/ja/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="セル調のホバークラフトレース" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>セル調のホバークラフトレース</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/ja/cel-shaded-hovercraft-racer.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/ja/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="同じ M4 を八つの実行環境で比較" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>同じ M4 を八つの実行環境で比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/ja/minimax-code-same-m4-harness-benchmark.md">事例の詳細を見る</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/ja/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="長いコンテキストでの支払い検索と集計" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>長いコンテキストでの支払い検索と集計</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/ja/long-context-payment-totals.md">事例の詳細を見る</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/ja/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="錦鯉の池でカメラと照明を比較" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>錦鯉の池でカメラと照明を比較</b></a><br><sub>コミュニティ事例 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/ja/koi-pond-camera-and-lighting-test.md">事例の詳細を見る</a></td>
 </tr>
 </table>
 

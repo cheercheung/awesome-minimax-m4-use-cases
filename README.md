@@ -16,7 +16,7 @@
 
 MiniMax M4 use cases with original clips, live demos and creator notes for developers and creative coders.
 
-**137** cases · Official showcase 14 · Community cases 123
+**147** cases · Official showcase 14 · Community cases 133
 
 ### MiniMax M4 launch film
 
@@ -38,6 +38,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 
 ## News
 
+- **2026-12-11** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-10** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-09** · Added 10 cases with original sources, including workflow tests, interactive demos and code-made films.
 - **2026-12-08** · Added 10 cases with original sources, including coding and design benchmarks, interactive demos and code-made films.
@@ -55,13 +56,13 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 - [Quick Start](#quick-start)
 - [News](#news)
 - [Menu](#menu)
-- [Code to Video](#code-to-video) (36)
+- [Code to Video](#code-to-video) (38)
 - [Software Engineering](#software-engineering) (3)
-- [3D Modeling](#3d-modeling) (7)
-- [Interactive Websites](#interactive-web) (26)
-- [Games](#games) (27)
+- [3D Modeling](#3d-modeling) (9)
+- [Interactive Websites](#interactive-web) (27)
+- [Games](#games) (30)
 - [Product and Science Visualization](#product-visualization) (19)
-- [Workflows and Evaluations](#evaluations) (19)
+- [Workflows and Evaluations](#evaluations) (21)
 - [Related Repositories](#related-repositories)
 - [Acknowledge](#acknowledge)
 
@@ -130,6 +131,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="A History of the Cosmos in a Text Tunnel" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>A History of the Cosmos in a Text Tunnel</b></a><br><sub>Community case · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/cosmos-typography-tunnel-film.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="A Miniature Adventure on a Desk" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>A Miniature Adventure on a Desk</b></a><br><sub>Community case · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/miniature-desk-adventure.md">Open case details</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="A Browser Game and Its Launch Trailer" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>A Browser Game and Its Launch Trailer</b></a><br><sub>Community case · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/browser-game-and-launch-trailer.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="A Blender Short Rendered on an RTX 3050" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>A Blender Short Rendered on an RTX 3050</b></a><br><sub>Community case · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/blender-rtx3050-render.md">Open case details</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="A Pixel-Art Watchtower in Snow" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>A Pixel-Art Watchtower in Snow</b></a><br><sub>Community case · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/snowy-pixel-watchtower.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="Jet Ski Rider from Blender to Three.js" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>Jet Ski Rider from Blender to Three.js</b></a><br><sub>Community case · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/jet-ski-blender-to-threejs.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="Cathedral of Living Light" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>Cathedral of Living Light</b></a><br><sub>Community case · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/cathedral-of-living-light.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Budapest Transport and Weather Explorer" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Budapest Transport and Weather Explorer</b></a><br><sub>Community case · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/budapest-transport-and-weather.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="A Shop-Filled City from OpenStreetMap" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>A Shop-Filled City from OpenStreetMap</b></a><br><sub>Community case · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/openstreetmap-shop-city.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="An Acoustic Levitation Lab in the Browser" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>An Acoustic Levitation Lab in the Browser</b></a><br><sub>Community case · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/acoustic-levitation-browser-lab.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Moon Game in the Same Harness" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Moon Game in the Same Harness</b></a><br><sub>Community case · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/moon-game-same-harness-comparison.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="The Last Sleigh Browser Game" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>The Last Sleigh Browser Game</b></a><br><sub>Community case · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/last-sleigh-chimney-game.md">Open case details</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="The Water Road Bicycle Game" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>The Water Road Bicycle Game</b></a><br><sub>Community case · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/the-water-road-bicycle-game.md">Open case details</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="An Island City Builder with a Weekly Budget" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>An Island City Builder with a Weekly Budget</b></a><br><sub>Community case · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/island-city-builder-economy.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="Mochi and the Lantern Hills" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>Mochi and the Lantern Hills</b></a><br><sub>Community case · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/mochi-lantern-hills-flight.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="A Cel-Shaded Hovercraft Racer" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>A Cel-Shaded Hovercraft Racer</b></a><br><sub>Community case · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/cel-shaded-hovercraft-racer.md">Open case details</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@ Browse the gallery. Open a preview for the case notes, or follow its title to th
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Same M4 Checkpoint Across Eight Harnesses" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Same M4 Checkpoint Across Eight Harnesses</b></a><br><sub>Community case · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/minimax-code-same-m4-harness-benchmark.md">Open case details</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="Long-Context Payment Totals and Retrieval" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>Long-Context Payment Totals and Retrieval</b></a><br><sub>Community case · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/long-context-payment-totals.md">Open case details</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="Koi Pond Camera and Lighting Test" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>Koi Pond Camera and Lighting Test</b></a><br><sub>Community case · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/koi-pond-camera-and-lighting-test.md">Open case details</a></td>
 </tr>
 </table>
 

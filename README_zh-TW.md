@@ -16,7 +16,7 @@
 
 MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，適合開發者與創意程式設計讀者。
 
-**137** 個案例 · 官方展示 14 · 社群案例 123
+**147** 個案例 · 官方展示 14 · 社群案例 133
 
 ### MiniMax M4 上線宣傳片
 
@@ -38,6 +38,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 
 ## 更新
 
+- **2026-12-11** · 新增 10 個附原始出處的案例，涵蓋工作流程實測、互動展示與程式碼短片。
 - **2026-12-10** · 新增 10 個附原始出處的案例，涵蓋工作流程實測、互動展示與程式碼短片。
 - **2026-12-09** · 新增 10 個附原始出處的案例，涵蓋工作流程實測、互動展示與程式碼短片。
 - **2026-12-08** · 新增 10 個附原始出處的案例，涵蓋程式與設計實測、互動展示與程式碼短片。
@@ -55,13 +56,13 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 - [快速開始](#quick-start)
 - [更新](#news)
 - [目錄](#menu)
-- [程式碼生成影片](#code-to-video) (36)
+- [程式碼生成影片](#code-to-video) (38)
 - [軟體工程](#software-engineering) (3)
-- [3D 建模](#3d-modeling) (7)
-- [互動網站](#interactive-web) (26)
-- [遊戲](#games) (27)
+- [3D 建模](#3d-modeling) (9)
+- [互動網站](#interactive-web) (27)
+- [遊戲](#games) (30)
 - [產品與科學視覺化](#product-visualization) (19)
-- [工作任務與同題評測](#evaluations) (19)
+- [工作任務與同題評測](#evaluations) (21)
 - [相關儲存庫](#related-repositories)
 - [致謝](#acknowledge)
 
@@ -130,6 +131,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/zh-TW/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="三維文字隧道里的宇宙史" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>三維文字隧道里的宇宙史</b></a><br><sub>社群作品 · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/zh-TW/cosmos-typography-tunnel-film.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/zh-TW/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="書桌上的微縮冒險" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>書桌上的微縮冒險</b></a><br><sub>社群作品 · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/zh-TW/miniature-desk-adventure.md">查看案例詳情</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/zh-TW/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="網頁遊戲和它的上線預告片" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>網頁遊戲和它的上線預告片</b></a><br><sub>社群作品 · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/zh-TW/browser-game-and-launch-trailer.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/zh-TW/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="RTX 3050 上渲染的 Blender 短片" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>RTX 3050 上渲染的 Blender 短片</b></a><br><sub>社群作品 · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/zh-TW/blender-rtx3050-render.md">查看案例詳情</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/zh-TW/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="雪中畫素風瞭望塔" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>雪中畫素風瞭望塔</b></a><br><sub>社群作品 · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/zh-TW/snowy-pixel-watchtower.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/zh-TW/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="摩托艇角色從 Blender 到 Three.js" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>摩托艇角色從 Blender 到 Three.js</b></a><br><sub>社群作品 · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/zh-TW/jet-ski-blender-to-threejs.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/zh-TW/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="程式碼生成的光之教堂" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>程式碼生成的光之教堂</b></a><br><sub>社群作品 · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/zh-TW/cathedral-of-living-light.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/zh-TW/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="布達佩斯交通與天氣漫遊" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>布達佩斯交通與天氣漫遊</b></a><br><sub>社群作品 · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/zh-TW/budapest-transport-and-weather.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/zh-TW/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="用 OpenStreetMap 資料生成商鋪城市" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>用 OpenStreetMap 資料生成商鋪城市</b></a><br><sub>社群作品 · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/zh-TW/openstreetmap-shop-city.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/zh-TW/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="瀏覽器裡的聲懸浮實驗室" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>瀏覽器裡的聲懸浮實驗室</b></a><br><sub>社群作品 · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/zh-TW/acoustic-levitation-browser-lab.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/zh-TW/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="同一工具環境下的月球遊戲對照" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>同一工具環境下的月球遊戲對照</b></a><br><sub>社群作品 · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/zh-TW/moon-game-same-harness-comparison.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/zh-TW/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="《最後的雪橇》網頁遊戲" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>《最後的雪橇》網頁遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/zh-TW/last-sleigh-chimney-game.md">查看案例詳情</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/zh-TW/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="《水路》腳踏車網頁遊戲" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>《水路》腳踏車網頁遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/zh-TW/the-water-road-bicycle-game.md">查看案例詳情</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/zh-TW/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="帶每週預算的島嶼城市建造遊戲" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>帶每週預算的島嶼城市建造遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/zh-TW/island-city-builder-economy.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/zh-TW/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="《Mochi 與燈籠山谷》飛行遊戲" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>《Mochi 與燈籠山谷》飛行遊戲</b></a><br><sub>社群作品 · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/zh-TW/mochi-lantern-hills-flight.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/zh-TW/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="賽璐珞風懸浮艇競速" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>賽璐珞風懸浮艇競速</b></a><br><sub>社群作品 · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/zh-TW/cel-shaded-hovercraft-racer.md">查看案例詳情</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@ MiniMax M4 使用案例，收錄原始影片、互動展示和創作者紀錄，
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/zh-TW/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="八種工具框架使用同一個 M4 檢查點的對照" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>八種工具框架使用同一個 M4 檢查點的對照</b></a><br><sub>社群作品 · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/zh-TW/minimax-code-same-m4-harness-benchmark.md">查看案例詳情</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/zh-TW/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="長上下文中的付款彙總與檢索" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>長上下文中的付款彙總與檢索</b></a><br><sub>社群作品 · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/zh-TW/long-context-payment-totals.md">查看案例詳情</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/zh-TW/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="錦鯉池鏡頭與光照測試" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>錦鯉池鏡頭與光照測試</b></a><br><sub>社群作品 · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/zh-TW/koi-pond-camera-and-lighting-test.md">查看案例詳情</a></td>
 </tr>
 </table>
 

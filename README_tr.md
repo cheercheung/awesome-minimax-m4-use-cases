@@ -16,7 +16,7 @@
 
 Geliştiriciler ve yaratıcı kod yazarları için özgün videolar, etkileşimli demolar ve üretici notlarıyla MiniMax M4 kullanım örnekleri.
 
-**137** örnek · Resmî demo 14 · Topluluk örnekleri 123
+**147** örnek · Resmî demo 14 · Topluluk örnekleri 133
 
 ### MiniMax M4 lansman filmi
 
@@ -38,6 +38,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 
 ## Yenilikler
 
+- **2026-12-11** · İş akışı testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-10** · İş akışı testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-09** · İş akışı testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
 - **2026-12-08** · Kodlama ve tasarım testleri, etkileşimli demolar ve kodla üretilen kısa filmler dâhil, özgün kaynaklarıyla 10 örnek eklendi.
@@ -55,13 +56,13 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 - [Hızlı başlangıç](#quick-start)
 - [Yenilikler](#news)
 - [İçindekiler](#menu)
-- [Kodla video](#code-to-video) (36)
+- [Kodla video](#code-to-video) (38)
 - [Yazılım mühendisliği](#software-engineering) (3)
-- [3B modelleme](#3d-modeling) (7)
-- [Etkileşimli web siteleri](#interactive-web) (26)
-- [Oyunlar](#games) (27)
+- [3B modelleme](#3d-modeling) (9)
+- [Etkileşimli web siteleri](#interactive-web) (27)
+- [Oyunlar](#games) (30)
 - [Ürün ve Bilim Görselleştirmesi](#product-visualization) (19)
-- [İş Akışları ve Değerlendirmeler](#evaluations) (19)
+- [İş Akışları ve Değerlendirmeler](#evaluations) (21)
 - [İlgili depolar](#related-repositories)
 - [Teşekkürler](#acknowledge)
 
@@ -130,6 +131,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-135"></a><a href="cases/tr/cosmos-typography-tunnel-film.md"><img src="assets/cosmos-typography-tunnel-film.gif" alt="Bir kelime tünelinde evrenin tarihi" width="100%"></a><br><a href="https://x.com/ErickSky/status/2130303684252696599"><b>Bir kelime tünelinde evrenin tarihi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ErickSky">ErickSky</a></sub><br><a href="cases/tr/cosmos-typography-tunnel-film.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-136"></a><a href="cases/tr/miniature-desk-adventure.md"><img src="assets/miniature-desk-adventure.gif" alt="Masa üzerinde minyatür bir macera" width="100%"></a><br><a href="https://x.com/sorenxet/status/2130643178273259891"><b>Masa üzerinde minyatür bir macera</b></a><br><sub>Topluluk örneği · <a href="https://x.com/sorenxet">sorenxet</a></sub><br><a href="cases/tr/miniature-desk-adventure.md">Örnek ayrıntılarını aç</a></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="cases/tr/browser-game-and-launch-trailer.md"><img src="assets/browser-game-and-launch-trailer.gif" alt="Bir tarayıcı oyunu ve tanıtım fragmanı" width="100%"></a><br><a href="https://x.com/trikcode/status/2130924038344110271"><b>Bir tarayıcı oyunu ve tanıtım fragmanı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/trikcode">trikcode</a></sub><br><a href="cases/tr/browser-game-and-launch-trailer.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="cases/tr/blender-rtx3050-render.md"><img src="assets/blender-rtx3050-render.gif" alt="RTX 3050’de görüntülenen bir Blender kısa filmi" width="100%"></a><br><a href="https://x.com/kunal_twts/status/2129819202500575437"><b>RTX 3050’de görüntülenen bir Blender kısa filmi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/kunal_twts">kunal_twts</a></sub><br><a href="cases/tr/blender-rtx3050-render.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="software-engineering"></a>
@@ -161,8 +167,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-134"></a><a href="cases/tr/snowy-pixel-watchtower.md"><img src="assets/snowy-pixel-watchtower.gif" alt="Karda piksel sanatlı bir gözetleme kulesi" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2130694359674986915"><b>Karda piksel sanatlı bir gözetleme kulesi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ItsmeAjayKV">ItsmeAjayKV</a></sub><br><a href="cases/tr/snowy-pixel-watchtower.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="cases/tr/jet-ski-blender-to-threejs.md"><img src="assets/jet-ski-blender-to-threejs.gif" alt="Blender’dan Three.js’e bir jet ski sürücüsü" width="100%"></a><br><a href="https://x.com/badboyfoxy/status/2131022079998750979"><b>Blender’dan Three.js’e bir jet ski sürücüsü</b></a><br><sub>Topluluk örneği · <a href="https://x.com/badboyfoxy">badboyfoxy</a></sub><br><a href="cases/tr/jet-ski-blender-to-threejs.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-144"></a><a href="cases/tr/cathedral-of-living-light.md"><img src="assets/cathedral-of-living-light.gif" alt="Yaşayan Işık Katedrali" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2130960103780004312"><b>Yaşayan Işık Katedrali</b></a><br><sub>Topluluk örneği · <a href="https://x.com/marcthecreatorr">marcthecreatorr</a></sub><br><a href="cases/tr/cathedral-of-living-light.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -214,7 +220,7 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <tr>
 <td width="33%" valign="top"><a id="case-120"></a><a href="cases/tr/budapest-transport-and-weather.md"><img src="assets/budapest-transport-and-weather.gif" alt="Ulaşım ve hava seçenekleriyle Budapeşte gezintisi" width="100%"></a><br><a href="https://x.com/alannnfx/status/2129925204910731555"><b>Ulaşım ve hava seçenekleriyle Budapeşte gezintisi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/alannnfx">alannnfx</a></sub><br><a href="cases/tr/budapest-transport-and-weather.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-130"></a><a href="cases/tr/openstreetmap-shop-city.md"><img src="assets/openstreetmap-shop-city.gif" alt="OpenStreetMap verilerinden dükkânlarla dolu bir şehir" width="100%"></a><br><a href="https://x.com/karminski3/status/2130560146921382267"><b>OpenStreetMap verilerinden dükkânlarla dolu bir şehir</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karminski3">karminski3</a></sub><br><a href="cases/tr/openstreetmap-shop-city.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="cases/tr/acoustic-levitation-browser-lab.md"><img src="assets/acoustic-levitation-browser-lab.gif" alt="Tarayıcıda akustik levitasyon laboratuvarı" width="100%"></a><br><a href="https://x.com/superalesha/status/2131142819850912015"><b>Tarayıcıda akustik levitasyon laboratuvarı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/superalesha">superalesha</a></sub><br><a href="cases/tr/acoustic-levitation-browser-lab.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -267,6 +273,11 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 <td width="33%" valign="top"><a id="case-117"></a><a href="cases/tr/moon-game-same-harness-comparison.md"><img src="assets/moon-game-same-harness-comparison.gif" alt="Aynı çalışma ortamında Ay oyunu karşılaştırması" width="100%"></a><br><a href="https://x.com/One2xDatalab/status/2129851794641838087"><b>Aynı çalışma ortamında Ay oyunu karşılaştırması</b></a><br><sub>Topluluk örneği · <a href="https://x.com/One2xDatalab">One2xDatalab</a></sub><br><a href="cases/tr/moon-game-same-harness-comparison.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-123"></a><a href="cases/tr/last-sleigh-chimney-game.md"><img src="assets/last-sleigh-chimney-game.gif" alt="Tarayıcı oyunu The Last Sleigh" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2130360088762204360"><b>Tarayıcı oyunu The Last Sleigh</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Cranefomo">Cranefomo</a></sub><br><a href="cases/tr/last-sleigh-chimney-game.md">Örnek ayrıntılarını aç</a></td>
 <td width="33%" valign="top"><a id="case-129"></a><a href="cases/tr/the-water-road-bicycle-game.md"><img src="assets/the-water-road-bicycle-game.gif" alt="Bisiklet oyunu The Water Road" width="100%"></a><br><a href="https://x.com/buildwithsid/status/2130680102354858048"><b>Bisiklet oyunu The Water Road</b></a><br><sub>Topluluk örneği · <a href="https://x.com/buildwithsid">buildwithsid</a></sub><br><a href="cases/tr/the-water-road-bicycle-game.md">Örnek ayrıntılarını aç</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="cases/tr/island-city-builder-economy.md"><img src="assets/island-city-builder-economy.gif" alt="Haftalık bütçeli ada şehri kurma oyunu" width="100%"></a><br><a href="https://x.com/karankendre/status/2130989693009580464"><b>Haftalık bütçeli ada şehri kurma oyunu</b></a><br><sub>Topluluk örneği · <a href="https://x.com/karankendre">karankendre</a></sub><br><a href="cases/tr/island-city-builder-economy.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-142"></a><a href="cases/tr/mochi-lantern-hills-flight.md"><img src="assets/mochi-lantern-hills-flight.gif" alt="Mochi and the Lantern Hills" width="100%"></a><br><a href="https://x.com/0x_fokki/status/2131012058183540812"><b>Mochi and the Lantern Hills</b></a><br><sub>Topluluk örneği · <a href="https://x.com/0x_fokki">0x_fokki</a></sub><br><a href="cases/tr/mochi-lantern-hills-flight.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="cases/tr/cel-shaded-hovercraft-racer.md"><img src="assets/cel-shaded-hovercraft-racer.gif" alt="Çizgi gölgelendirmeli hovercraft yarışı" width="100%"></a><br><a href="https://x.com/cfenghub/status/2131171855386194138"><b>Çizgi gölgelendirmeli hovercraft yarışı</b></a><br><sub>Topluluk örneği · <a href="https://x.com/cfenghub">cfenghub</a></sub><br><a href="cases/tr/cel-shaded-hovercraft-racer.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
@@ -349,8 +360,8 @@ Kartlara göz atın. Örnek notları için önizlemeyi, özgün kaynak için ba�
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-137"></a><a href="cases/tr/minimax-code-same-m4-harness-benchmark.md"><img src="assets/minimax-code-same-m4-harness-benchmark.webp" alt="Sekiz ajan ortamında aynı M4 kontrol noktası" width="100%"></a><br><a href="https://x.com/MiniMax_AI/status/2130561610251149464"><b>Sekiz ajan ortamında aynı M4 kontrol noktası</b></a><br><sub>Topluluk örneği · <a href="https://x.com/MiniMax_AI">MiniMax_AI</a></sub><br><a href="cases/tr/minimax-code-same-m4-harness-benchmark.md">Örnek ayrıntılarını aç</a></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="cases/tr/long-context-payment-totals.md"><img src="assets/long-context-payment-totals.gif" alt="Uzun bağlamda ödeme arama ve toplama" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131002623843016789"><b>Uzun bağlamda ödeme arama ve toplama</b></a><br><sub>Topluluk örneği · <a href="https://x.com/ViktorKav">ViktorKav</a></sub><br><a href="cases/tr/long-context-payment-totals.md">Örnek ayrıntılarını aç</a></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="cases/tr/koi-pond-camera-and-lighting-test.md"><img src="assets/koi-pond-camera-and-lighting-test.gif" alt="Koi göletinde kamera ve ışık testi" width="100%"></a><br><a href="https://x.com/Tetriss112/status/2131091284915863890"><b>Koi göletinde kamera ve ışık testi</b></a><br><sub>Topluluk örneği · <a href="https://x.com/Tetriss112">Tetriss112</a></sub><br><a href="cases/tr/koi-pond-camera-and-lighting-test.md">Örnek ayrıntılarını aç</a></td>
 </tr>
 </table>
 
